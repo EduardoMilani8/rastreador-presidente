@@ -1,11 +1,12 @@
 name: Capturar página para teste
-# Baixa páginas https://www.gov.br/... (ou matérias https://www.aosfatos.org/noticias/...) e grava o HTML numa branch
+# Baixa páginas https://www.gov.br/..., matérias https://www.aosfatos.org/noticias/... ou edições do DOU
+# (https://www.in.gov.br/leiturajornal?data=DD-MM-AAAA&secao=do1 ou do1e, e a capa https://www.in.gov.br/) e grava o HTML numa branch
 # captura/<execução>, para virar fixture de teste (fora do Actions não há acesso a esses sites). Não toca no main nem em data/.
 on:
   workflow_dispatch:
     inputs:
       enderecos:
-        description: 'Endereços https://www.gov.br/... ou https://www.aosfatos.org/noticias/... separados por espaço (aceita ?b_start:int=N)'
+        description: 'Endereços https://www.gov.br/..., https://www.aosfatos.org/noticias/... ou https://www.in.gov.br/leiturajornal?data=DD-MM-AAAA&secao=do1, separados por espaço'
         type: string
         required: true
 
@@ -25,18 +26,19 @@ jobs:
           RAMO: captura/${{ github.run_id }}
           UA: 'Mozilla/5.0 (X11; Linux x86_64) RastreadorPresidente/0.1 (+${{ github.server_url }}/${{ github.repository }})'
         run: |
-          permitido='^(https://www\.gov\.br/[A-Za-z0-9._~/@+%=:-]*(\?b_start:int=[0-9]+)?|https://www\.aosfatos\.org/noticias/[a-z0-9-]+/)$'
+          permitido='^(https://www\.gov\.br/[A-Za-z0-9._~/@+%=:-]*(\?b_start:int=[0-9]+)?|https://www\.aosfatos\.org/noticias/[a-z0-9-]+/|https://www\.in\.gov\.br/(leiturajornal\?data=[0-9]{2}-[0-9]{2}-[0-9]{4}&secao=do1e?)?)$'
           git switch -q --orphan "$RAMO"
           mkdir -p captura
           n=0
           for u in $ENDERECOS; do
             if ! [[ "$u" =~ $permitido ]]; then
-              echo "Ignorado: só https://www.gov.br/... (parâmetro aceito: ?b_start:int=N) ou https://www.aosfatos.org/noticias/...: $u"
+              echo "Ignorado: só https://www.gov.br/... (parâmetro aceito: ?b_start:int=N), https://www.aosfatos.org/noticias/... ou edição do DOU: $u"
               continue
             fi
             n=$((n + 1))
             arq="captura/$n.html"
-            curl -sS -L -m 30 -A "$UA" -H 'Accept: text/html' -o "$arq" \
+            # Os cabeçalhos ajudam a entender respostas estranhas (404, redirecionamento, bloqueio do CDN).
+            curl -sS -L -m 30 -A "$UA" -H 'Accept: text/html' -D "captura/$n.cabecalhos.txt" -o "$arq" \
               -w "$n | HTTP %{http_code} | %{content_type} | final: %{url_effective} | $u\n" "$u" | tee -a captura/indice.txt
             sleep 1
           done
