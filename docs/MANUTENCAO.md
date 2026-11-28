@@ -47,6 +47,10 @@ O GitHub avisa por e-mail quando uma execução do workflow falha. Aqui isso aco
     - Notícias publicadas até 27/09/2026 não entram (`INICIO_PAGINA_PLANALTO`): até ali os comunicados vieram do
       feed, quase sempre como avisos de pauta, e a notícia do mesmo evento repetiria o registro.
   - `HTTP 404` no DOU ou `Redirecionamento inesperado`: o endereço da fonte mudou; é preciso ajustar o coletor.
+    Fora do Actions o CDN do in.gov.br costuma bloquear o acesso (403): para ver a página, use **Actions → Capturar
+    página para teste** com `https://www.in.gov.br/leiturajornal?data=DD-MM-AAAA&secao=do1` (ou `do1e`, ou a capa
+    `https://www.in.gov.br/`); a captura grava também os cabeçalhos da resposta. Caso aberto em 28/11/2026:
+    [notas/2026-11-28-dou-404.md](notas/2026-11-28-dou-404.md).
 - **Não há mandato configurado para a data de hoje** (ver abaixo). A coleta para por completo até a configuração ser
   atualizada; depois de 24 horas sem mudança nos dados, o site passa a mostrar "Última alteração nos dados: ...".
 - **A publicação falhou** (job "publicar", passo `deploy-pages`, mensagem `No artifacts named "github-pages"`). É uma
