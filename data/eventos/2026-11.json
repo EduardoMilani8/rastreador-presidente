@@ -3559,5 +3559,62 @@
     ],
     "confirmadoPor": [],
     "historico": []
+  },
+  {
+    "id": "agenda:2026-11-30:09:30:1",
+    "tipo": "agenda",
+    "data": "2026-11-30",
+    "hora": "09:30",
+    "titulo": "Ministro das Relações Exteriores, Mauro Vieira",
+    "local": "Palácio da Alvorada",
+    "status": "agendado",
+    "fontes": [
+      {
+        "nome": "agenda-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-11-30",
+        "coletadoEm": "2026-11-30T11:10:25.570Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
+    "id": "agenda:2026-11-30:14:40:1",
+    "tipo": "agenda",
+    "data": "2026-11-30",
+    "hora": "14:40",
+    "titulo": "Secretário Especial para Assuntos Jurídicos da Casa Civil, Marcelo Weick",
+    "local": "Palácio do Planalto",
+    "status": "agendado",
+    "fontes": [
+      {
+        "nome": "agenda-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-11-30",
+        "coletadoEm": "2026-11-30T11:10:25.570Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
+    "id": "agenda:2026-11-30:15:00:1",
+    "tipo": "agenda",
+    "data": "2026-11-30",
+    "hora": "15:00",
+    "titulo": "Ato Brasil pela Igualdade Racial",
+    "local": "Palácio do Planalto",
+    "status": "agendado",
+    "fontes": [
+      {
+        "nome": "agenda-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-11-30",
+        "coletadoEm": "2026-11-30T11:10:25.570Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
   }
 ]
