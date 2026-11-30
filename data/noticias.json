@@ -1,5 +1,21 @@
 [
   {
+    "id": "google-news:3f31fcf4300f",
+    "titulo": "Alckmin vai comandar o ministério da Segurança Pública",
+    "veiculo": "Agência Brasil",
+    "data": "2026-11-30T22:45:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUmdtdjNpbmY2RDduMU5ub0ZVNy12S0ZRVUc2WUoyUEp3LXBLbTVla0laTG95c3l5R2JKZWxwMVY4ZHQyelN6bjBfZzkwdkxpNXNacEpMN0x0dUFGUjFhMUFRU3F3RVJScjJfNHRTblNMOEZ4S0haaVAyeGRiVVhjdDUzd1F5b0F1TVpnOTItZjgwcF9keTFNUjhHNUpjRWRmcEwzNEoxMktJYW1ITnVqaFhn?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:763fda962d4a",
+    "titulo": "Lula regulariza terras e anuncia casas para quilombolas",
+    "veiculo": "Agência Brasil",
+    "data": "2026-11-30T22:42:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQlJrbXRHTXR2SDVhVDFhSFBqaHJENWdSaDdQSkhYNU9ja3Z2YkFjQ09xS3BBR1dPVjJWVDBXaVFqamlCRlJzS3dKZDc3ZVZqWGJZeFBuNnlTM0JLODdjUy1IazRrQm9wVVd0SkNRRDJsa1J4aVJUMjJkdDJ6c1NRLXZGbVQyQjRMVFN3NkwwTkNZTFRta3EyZWtKQ3hvY3VYOWlISUdoLXVmMGtaWFNzRFhHZlhwYWFncDZmNTcwOVVMZlNWajdnUm9OX05qUQ?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:35cf03ace195",
     "titulo": "O presidente Lula (PT) anunciou nesta segunda-feira (30) que o vice-presidente Geraldo Alckmin comandará o novo Ministério da Segurança Pública. Lula havia condicionado a criação da pasta à aprovação da PEC (proposta de emenda à Constituição) da",
     "veiculo": "Instagram",
@@ -13,6 +29,14 @@
     "veiculo": "Brasil de Fato",
     "data": "2026-11-30T22:33:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONGlsSzVwUE1ORU1Zb2FuV2hpa3lObm1XUHZnX2JSOTU3bF9XeTluM3E1akVWZExKY2QxdVVReTlpc0dXb3ViSm5ZV0x2T3VPNnJnZ01JLWVnNXVCaWcwZjZsMnhSRTV5ekVoU0NCc2g2eTV5R29FaE96MEk4MUo2Tk0xc2IwYzJxb1MteENYYzEybHhlMW9WaUt6ZnkyZkNOSkVaU2VRV2tCd0k0aTEtXzk0TGV6R3F1aDhONlA0Z2VjaXM5bV9HNHp6NUh4ekxqTDRZ?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:ce5b14c9d66a",
+    "titulo": "Lula confirma escolha de Alckmin ao Ministério da Segurança Pública",
+    "veiculo": "Congresso em Foco",
+    "data": "2026-11-30T22:29:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOGhnX1pZM0cwczdtSURLeXQzdlJUNnpZNkVHcnR3a2locHdncDY4cG1OU0hDUEZXbG1OY2tiazFaUF80RzQtRG43SDJrNHVyZUtycUxvZy1lRUdmcFdNRWVtbXRKQUVld1IxblJnOFU5NWdqMGFPck91U3FNRlo0WElfRmR3bVJsVm5VV2pYWUg1aUNvRjUwUnlUZEVqYWZYMThWNW42Ty1NU2xMZVZXQlVfLTNHWHhW?oc=5",
     "origem": "google-news"
   },
   {
@@ -38,6 +62,14 @@
     "data": "2026-11-30T22:15:00.000Z",
     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-entrega-titulos-de-dominio-17-comunidades-quilombolas",
     "origem": "agencia-brasil"
+  },
+  {
+    "id": "google-news:9ecb8b655e8c",
+    "titulo": "Lula confirma Alckmin para ministro da Segurança Pública",
+    "veiculo": "Estadão",
+    "data": "2026-11-30T22:14:59.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeXVBQldEV2tHZ2R4WjlOVXpmUGV1eTIzdDJvbmF4X3h5b00xT0ZwNlZiX0tPN1AySDlwSFJfeklLMDN2Q2R1cTJrR2tKQ3NSN3dEWVBibkYzakVDazNGM1M1NXg3TDhwaGg0YWhVZEtJdTJEV1NmejVvZHJFQS1Ra0tKaE00RlQ1c19ybnFIZnZncVAtUUZYZ9IBngFBVV95cUxQOXBDUkt5OUtIUjhqYS1GVTNraThhZGFveURrNkhxWHB0U0RpR1RHMzBxLXJLckJJSDBUalBFM2l6LWNKcWFncDE4TjJfNmhxb0FBeDBib2pPYnhsRk95NDFEaGhrSmZiZlVpYzV3eEdvTU9ncWF2MU9BWHFuR1YxVWdfaHFranZKZUd5TkotNmY5S0dZOHlXcF9GUGNuQQ?oc=5",
+    "origem": "google-news"
   },
   {
     "id": "google-news:8476034f51d8",
@@ -93,6 +125,14 @@
     "veiculo": "O GLOBO",
     "data": "2026-11-30T21:48:16.000Z",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZko5d2k2Qy1Rc2FTVjBjOVVlX1ViaFRCRWVHay1PWnBsRnhHLWlsaHBXbDZQUFBrQWlfUnF3SjNuaUo4NS15ZmdwS3BrV29zVVktWlQ5QzFQWlB4Q1dhS3VpVm10Y1dzS2k4TmhmbFJQMU8tOXFyTHVxQ3pINUhFSnBXcmkySjJ2OVZlbE5McWFGa3BDTGtGTDVGaUJsa0EzUUctU1V6NTBvWmtnaTczZGRIbWltTnJFcHN30gHKAUFVX3lxTE52aGlfaHZ6SXlBQVo4b1RzRVh2UzFQUUlJdlhGSTkyMlFmeXlRZDhEc0hwX2RVQ0Y3czJMeGtyMkpoNUw5UFkyd2tfR1JmLVFCZUNKZ3VYM0RqZGNYUXVqV0FiMXM5YkVjbGYzNHJVN2w1OWMwejZrRnNYS2ZVQU9MQUxydzBTb1RaUWNIaW1odHJSUkplVDd3enNyRHdNeEVVUFBMVkNITFVqSWxIVWItLWdleHBCbmFDNDhKZE85b2oycUtRR0FrU0E?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:7018c92ff822",
+    "titulo": "Lula diz que ruralistas têm ‘raiva do PT’ por demarcar terras que ‘achavam que eram deles’",
+    "veiculo": "CartaCapital",
+    "data": "2026-11-30T21:15:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ3FnRi1wRUpvaEFXNHBHNlJDRzBVV0Zzd0hrd05MSHNJdUhpV3BWWG5OYm1qb1R0ZDA3bVFuekNkQ0N2eWgwVWRBOHQ0bFlvZ1VvcXcydGhFaXgtZjFZM2tTSGxvbktnSmZ4VXRjNGNvazNINlU0MmdfUWJNR0JGVG45TmlDSF92SFZ6bkJhYjE2TmdJd0tXWDc0d1NtYkhicTNIUnNkcE9zUnV0QlF6UmVMU1pUdkI3OXlwNmh2TXVhM3ljdEVz?oc=5",
     "origem": "google-news"
   },
   {
