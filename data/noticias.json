@@ -1,10 +1,26 @@
 [
   {
+    "id": "google-news:88cb508f7a1b",
+    "titulo": "#OPINIÃO 📝 Lara Mesquita | Lula começará o quarto mandato diante de uma Câmara mais conservadora. Ainda assim, o crescimento do PL pode ajudá-lo a montar uma maioria. 📲 Leia mais na #Folha: folha.com/opiniao 📷 Pedro Ladeira/Folhapress ✍️ Lar",
+    "veiculo": "Instagram",
+    "data": "2026-11-30T16:08:30.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LS1FBMnFsem1WSWRYY0FhZnp0bVQ0bDNIcmlzMEJpLVBTLVczX2h3Ylh1Ylgyb2s4NUlPQnBYYmFKenQ3aEhiaUhIc3RMelVIOGc?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:4933b026b990",
     "titulo": "Lula parabeniza Alberto Nuñez Jeijóo após vitória da direita espanhola",
     "veiculo": "Agência Brasil",
     "data": "2026-11-30T15:26:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbUQ3VkZfNWNFUWFEeUotaF9BMVNfdUVMR2RwOVlLTHJUNThDaG81LUdkYXB3WlZNc0o0UTh0TUROTGxsd0JJSVNwaEE3WVFUYnBvQnJhU3dNREstUm4zRkg0NUs2MmJYN21lM0tHUzZ0QmpkV0h2R3h1Zjk4cVExTXA2cThnOXE2dmtUY3h4ZVlJOUJjT3ZvTVE1UVdrU3JuSE9wLWgwdHhtbUlaY1AzRl9oY3pzZE1xYlV3R1ZWMHhORXEyR0JEc0JyMkRSQQ?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:366a9ad3e3c5",
+    "titulo": "Após derrota de Sánchez, Lula parabeniza presidente do PP, de centro-direita, por vitória na Espanha",
+    "veiculo": "G1",
+    "data": "2026-11-30T14:47:46.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOVhRQ05LVUxzMXcwTmNjd0tNSTRLX3NSSDUwako1MlNkT3VTak9ha0ItY1p4NjNYX1VocVB3NzJtTTlQZTRXWURjcV9sRmd3QkpvdF9CS3VnT3YtUHY2RUdJOVVmSUtGemNuQ1VObldSWDlqcGxjbHdVSzYySmpWTElJYUV6RHNBUEJ1VEFlN3ZpcE9CczI4MmRYbUEyUV9JaDFQNHR0QkxtcjBZajBjd2hjVmgxOTM3UjBTYzJYZS1nSFJNd1V2UXRn0gHYAUFVX3lxTFA3bjV1azRjSWtlUGJRRVU4eEpIdXZCTFBSbnFtRVRPdnJhOTA0TkoyN283LTdvektsWHFrMmlGLUkxdkV4T05JcElEcUg1NG1XcHpibko3cDUyODZzOGNZNDdBb1o5UEhrbU5TUmhHOVI1NWZaZDA2NlRsLVlhaGZBeVhrWk9JWExCamE3V1c5TmFQN3hmeWhVeWVrR0d2TnAyV0ZPNXZTWjFDbXBGdXlDS1FCOTVOekhLRThJWjRRMzc3N09kMHRScjBVOTdZWVJ6NEJjWUVnUQ?oc=5",
     "origem": "google-news"
   },
   {
@@ -109,6 +125,14 @@
     "veiculo": "Brasil de Fato",
     "data": "2026-11-30T09:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQejFDejRpd1p2YjZZaTllQXlpV0E0bTlXTVFINy0tVTd2cVUyVFN1MW5PT25SWk5PS2ZoNVRCZFc5Wncyd1JSY0lGWUh0Y2VTbmVjYWlqRjVReGFWclR0MjZ3VHloa2hETHV2ZGp5Vi1yajc4cERfTm9tYzBhUklxUTJ5YV9mTFFyTmt5bkZfc004bktjX3k1S21EdXJfQk1NUGlHbzlRZ253ZE5OOXp4OW1VcU5sWFJZVUVidGJsbnI2aWVsTmRlcHlQcw?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:97a30f165043",
+    "titulo": "Luiz Carlos Trabuco ministro da Fazenda: dá para comparar a escolha de Lula com a de Dilma na crise de 2015?",
+    "veiculo": "BBC",
+    "data": "2026-11-30T08:55:57.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtemhMQTZOT2hib1NMRGt3S0s1dEJaWmM2SGtFcV9iUU1XSEl3M0o2d3RRN1pSdGJ3b3pyYlJ0aXFNYXJEYkRGQWZfdFRGTEdfMVl6UjJjTFp5XzB0UGJtZ1U0MNIBaEFVX3lxTE1OVFpLbS1qMzZjRWVXQjhXYUI3MEVzbVZfQ052OTFRbjlZYlVIazhYQmR4TFRfWFR3UG1wN19Ybk9mR1hqemlZeHhpY3RZWVhDYTJMS20zeXNkbWlXQVBEeTF5LVRtVURy?oc=5",
     "origem": "google-news"
   },
   {
