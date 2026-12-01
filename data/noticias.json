@@ -1,5 +1,21 @@
 [
   {
+    "id": "google-news:51f454dbe523",
+    "titulo": "Velório de Eunício Oliveira reúne Davi, Motta e Lula no Salão Negro do Congresso",
+    "veiculo": "Senado Federal",
+    "data": "2026-12-01T17:24:19.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeC1aUTROTWFhMnBUUXRISGZTNHoxYVhjUDFQbDZ1Q1N6MDlxeDJxbzlOZnZsUUhZR3pVUERZUVVsU0puZTJvRk9ReWg0ZWpIZVpBLTd2SG9HcF9fMEdfY0NGbW1tNER1MG0tNmpMZTNMMURMQjFrUmFSaXNKektfTlptVi1VNHRuTEU0dC1hZTB0TmlzbVdaNENlbVFjX3QxeGJ1TUd2Nl9LQ2N1OEdOaGh5N1E2OWhTVDFkWW1oZEc1WlFxMkVpT3YyNGZYaUxfM3c?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:ea23f6e37b5d",
+    "titulo": "Presidente do conselho da Febraban defende recuperar grau de investimento como meta do Lula 4",
+    "veiculo": "Folha de S.Paulo",
+    "data": "2026-12-01T16:49:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ3lMRTNHOEx0eUhMajdyMjd3eWhvOUZ2QS15MXNUVFE0SGd4R2xVSi1UbXZFT2ppRHhjS3R4TW1lT1Z6M3ZNOGVfcHFBNVJkR1B6VEZ4Z1dfN3RUOXVmcHFqUGNVMnJlblV3TWZyQVFaQWpPN25SUDR2MmtyeTBqbDNhTDZicm5BazVabzJrQndzcDVHR3NYU2hubTJNN0JCZGhLX1BfMEhqVHlmNkVIcmNWVnFkVFhMWU1NelJuUlBWZmdFMjRxM1c2OFVCRWNPUFNGb1FkSmNTQzNmWmc?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:3b9460502b0d",
     "titulo": "O impasse principal que Lula vide hoje na indicação ao STF",
     "veiculo": "O GLOBO",
@@ -69,6 +85,14 @@
     "veiculo": "UOL Notícias",
     "data": "2026-12-01T14:05:43.000Z",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbnNUZW5Gd29yLTlxZV9INExaX29mVFJDSFNjVmtqYXNZQzFJU2RBTlJKZnNnNGQ4Qnk3M3dyMC1zQWRWMURCWkFPOTl2SldWckRmUl9BOGJ1U1QzSTRyRGMwUmthRjF1Tk45aGhPQ3d5eWtCWnFfWkJqcV9NZ3VFTS0zblN5TFFmdjU0aFhJVVJiNEZYd00zU1BwX3QxZk9OdExHUjVXZUczeHA2X3VQNEg5MWVTek9yaEtFUExKMkE1dndHTHZWTVhJa3h5Rzlp?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:491e5191fd6b",
+    "titulo": "Lula, parlamentares e ministros participam de velório de Eunício no Congresso Nacional",
+    "veiculo": "G1",
+    "data": "2026-12-01T13:46:58.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeTlhY2lGUS1VaDktSXZLT0ZfOHVKTU8zRHJUZnZJWDFUQ3VETmtNWHkwUndTTkVhWXpsLVpoT1AtYWNURXBsZTVRX0pzcE9vZjExNk55TVVWVWRlMGNwNW1MMzFQX3NZajFWM3RQdWV3MlByZDYzbmxqN0JHMTZlb3JKcjNueEhYdURtaExyR1ZMSEI0dTA4c1EyRDRVU2RGc083MFdZQmd2WExvdFNlTkJremU5Vjg5djJPQWZ4ZC04R2Z2NXlYMi1kNTRtWGlqU2FVZkFuRdIB5gFBVV95cUxPX0RlVE53SEQ0RTNJUnpTLWRlRmdrMUhCRzU0RVNPQzdrWlNvSVBNdGNKSHZpNEc5UUI0SDZqN2RUSC1veDEwcUo2endLLV83OTY2LW1GT3ozNzVXbnFkS21UYTFXN01HaHVYamNQZjlCT2UxMU9kLUhBaUxINnYzMFVVNFVfSFAzSzhIeThUNUFGTjlLZXJUTmN6X1o5MDYzU3pjdUptY2lUbDZkdmNWaDB4dGU0V3ZHUTdNVnFHZ01oVnFJVWUzTHB4RTJua2p5Z1BicGtPZTdwNmxFTnpNYzBsX1pSdw?oc=5",
     "origem": "google-news"
   },
   {
@@ -901,6 +925,14 @@
     "veiculo": "Valor Econômico",
     "data": "2026-11-30T08:00:01.000Z",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQUtPbVpjMGUwNzJEQU1VbUUwRTVSUWJDWnloXzVOZHdmZ2RhYzRRTW8wbzRJMU9xVzUzM2t3aFZBTmdxZ2g5b1JZRUpkcVg4aXFkRURWcVNPS0JFdXdpZDdUN2lWY0xLWEt3aGVBdGIzTW1yYXE1SUNWVXluc05MVWUzQ2lkR3hCSjdmRkplc3hEdVJ3bXR0V2ptTXY4S0E2NFFfMDNNOXZIamk10gG7AUFVX3lxTFBtb0ZOTnRwOVJsQ1ZpNjh1TVkxSE0tNnZ2bjVWVzJ6cGdoeVVmbEdSMXlFRDZJV0ZpNTJON2tORjJUQkhKWlVuVnhQWmF6RDZmX3Z0aDlfWVZtc2ktelBOSFNVVnRfYzBTYzd4ME02WTRTUmdMYW5SQzNTVzlkN244ZUVhOHAyc0ZXelFoVk1OQmVoZkxnZ3pIZnhwenpxbGxIVmZ4aTV1a193MGIwTzF6aExsRnlYZjVfa2c?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:323d255cf15d",
+    "titulo": "Auditoria Cidadã da Dívida entrega Carta Aberta ao presidente Lula",
+    "veiculo": "Senge RJ",
+    "data": "2026-11-30T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMVdpZFQ2bksyV3hybmdoQzBfZ05LVDM5cXgzTFhvOTV6M3VCSW5XTGpzdzZIUGV0MGx4TFNDYVZTNXBHWm95dmliVU1ETkJRaWVpeExOSmVOMkNRb3A1NjFTWV9iZ1VUS29ObVdwVDVJQXR6dXZrVGRnSWtoellyMG5oNXRGcElGVEkzQmlnZzM5alRC?oc=5",
     "origem": "google-news"
   },
   {
