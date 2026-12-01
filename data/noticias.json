@@ -1,10 +1,26 @@
 [
   {
+    "id": "google-news:e476705ff2bf",
+    "titulo": "Lula: as razões da vitória",
+    "veiculo": "Diplomatique",
+    "data": "2026-12-01T18:02:20.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xRmJ1RU5SWWpETkZ0MWFBNlE1NkVqSmRVeXpDLVBzV3p2Wjk5YzV3V3F2NTVnVzdYSTcwV3Jia0R6eHoxbDVCdjlRakZwc3BocHRXS01mOFA5b3pabVBIeHM3S1A?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:51f454dbe523",
     "titulo": "Velório de Eunício Oliveira reúne Davi, Motta e Lula no Salão Negro do Congresso",
     "veiculo": "Senado Federal",
     "data": "2026-12-01T17:24:19.000Z",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeC1aUTROTWFhMnBUUXRISGZTNHoxYVhjUDFQbDZ1Q1N6MDlxeDJxbzlOZnZsUUhZR3pVUERZUVVsU0puZTJvRk9ReWg0ZWpIZVpBLTd2SG9HcF9fMEdfY0NGbW1tNER1MG0tNmpMZTNMMURMQjFrUmFSaXNKektfTlptVi1VNHRuTEU0dC1hZTB0TmlzbVdaNENlbVFjX3QxeGJ1TUd2Nl9LQ2N1OEdOaGh5N1E2OWhTVDFkWW1oZEc1WlFxMkVpT3YyNGZYaUxfM3c?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:3b657b2bea8e",
+    "titulo": "Acordos regionais, acesso a recursos e interesse em cargos: o que move deputados do PL a se aproximarem do governo Lula",
+    "veiculo": "O GLOBO",
+    "data": "2026-12-01T17:08:52.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQVGdwTTF1c2F3RnBOeFJsUEM3cnRYeEkxT2dZenBMd1YtZXowNGVVVFFMTVJuZURCSmhEeDVoSVc0a2ticjdDTzhGVkR5VzVpQjdjTnhFMXJpMFZqamdPaVNteUt4a3pjZFZjVWxFVkhrdUlWV2lsaFVkV3k5bWNtTU5aSVlpSm4wREowUzUwd0dlaGVoaVRHUWVtNFoyR0lIeXVBSU03bmpTMHJzZnBGUjFDUVFOSnh0d3I3VVFsLU9WR0VGdmRfY29CY0xZTXhJNHN1V3ZQQjVkVzlCUzNVcnFnOFg1UHZaS1NHaU9icHZkX0RRUG1nbldialQzZzlhU0N0OW1kUdIBlgJBVV95cUxNcDRsSnFnVnc5QmNrTTF5RlZrSkVtY3dBZXN1aDRxbWNCeU8tZENtZkZ2dmpwU2VnNE8wZk9OYzd0UmxJWjllaGZDT3V1ckpEbjNLbHdoNG1BbHhHZ2NwbHZUeUYtUFJwNHgwTS1ySDRpNjNqYlRuMkRvYTdiOUdYX0dIZUlWSE9fMV9ldjgycnpRSW04aEhTeUJTaTl3elhCdVZRdFRXMkNtS0ZnTmwyVGxaci1lTHhCU2JuMm40QXUtWDVjdGdidUJ3NlpneXpBRXBCTmk1cUs5bXVQYVFGd0luUS10ckFLWFNKTXdFblJ4cWxWaXRlY2pSdnlRUUFvX05IMV9mdEx0RWtDREVDQVpXMEd5dw?oc=5",
     "origem": "google-news"
   },
   {
@@ -245,6 +261,14 @@
     "veiculo": "G1",
     "data": "2026-12-01T01:10:18.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcEQ0RlpyN2JMaWFhUm85ekUwM1hPcHZaaEM4dllYNE1oMjFIUWZMN2h2eWRJRVZWUUVSODQzQ2piNlN3TWFYVXpYS0pGamZtS3h6RU1WWThGNVhHcXM2V05SSS1CUzFTS3R2YlNlaXhBMkV3S0RtdHlJMjZicmpDUjZBNkcySVU3VmZEVzlYSXNwd3MtQVZGeGg0Zi14TnphRjBWaFVXYTNXcmZ5QzNPc1VMVER5SFpiYVlhR1ZrYVJZQkdTUFg2aUdhdU1QUkVNVjc3UEs2eFRUQURLSHljdWlB0gHwAUFVX3lxTE1SLTVRN0RzZ1JwUDd5YnpZMDR2MTBBZHZrQzZpalpTY3NZRHZWVFlkcmdQZVhkVl9NMWpoYWU0UXRLQV9VSVVwRkYwcE8wYjNRVVdqbHVRZ0dXOWFGN1VfazhIcjRkaVYyU2VmMGdyekdfSXJWMkhoaWg4NUxaQW5GdzRZdW81TnBsXzJoZ2NsTU5VMWFLWk1zZnhITzdBQWpfNmY2TVVWWHBsMGUtcGYyQzZPc1E1N285eXEyY2w1YVZHNTdCblZSeGpTdzZKMUpxXzZvSjVfODBoZ0xPLUlqZkxmd3VjM19KOXFnOW9BOA?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:5a0ef8caf145",
+    "titulo": "A polêmica com Lula que despertou o ‘grande temor dos bolsonaristas’ sobre o PL",
+    "veiculo": "VEJA",
+    "data": "2026-12-01T01:05:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcEpueUlfVjgybklyWDFFVHZOamZPYlFuSkpFZDNkTlUzbTV5U003R21LSGhnUmRJWUZ3MUV4aFV5ZTI0Si1pbXhibHJiakZPa3NibUtZMDJDY2VwWnZJX0diRkg3YjJOQkV6dlRrOVNZT25xcnBUX3NST21pZEt3MHpoUGJIMHNmWmFZR05TNHJULTBIMHJKNlQ1MGlGTXhyb0tzeThuSHAxTURCNHJpSW1xUQ?oc=5",
     "origem": "google-news"
   },
   {
