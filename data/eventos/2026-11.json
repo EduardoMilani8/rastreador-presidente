@@ -3585,7 +3585,7 @@
     "hora": "09:30",
     "titulo": "Ministro das Relações Exteriores, Mauro Vieira",
     "local": "Palácio da Alvorada",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -3604,7 +3604,7 @@
     "hora": "14:40",
     "titulo": "Secretário Especial para Assuntos Jurídicos da Casa Civil, Marcelo Weick",
     "local": "Palácio do Planalto",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -3623,7 +3623,7 @@
     "hora": "15:00",
     "titulo": "Ato Brasil pela Igualdade Racial",
     "local": "Palácio do Planalto",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -3662,7 +3662,7 @@
     "hora": "17:30",
     "titulo": "Ministra da Cultura, Margareth Menezes",
     "local": "Palácio do Planalto",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -3681,7 +3681,7 @@
     "hora": "18:00",
     "titulo": "Vice-Presidente da República Geraldo Alckmin",
     "local": "Palácio do Planalto",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -3700,7 +3700,7 @@
     "hora": "18:30",
     "titulo": "Ministro da Fazenda, Dario Durigan",
     "local": "Palácio do Planalto",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
