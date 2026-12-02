@@ -121,6 +121,24 @@
     "historico": []
   },
   {
+    "id": "planalto:presidente-lula-assina-projeto-de-lei-que-cria-o-processo-administrativo-antifaccao",
+    "tipo": "comunicado",
+    "data": "2026-12-02",
+    "titulo": "Presidente Lula assina projeto de lei que cria o Processo Administrativo Antifacção",
+    "status": "publicado",
+    "ementa": "Iniciativa visa identificar vínculos de empresas com o crime organizado e impedir o acesso a contratos, benefícios e recursos públicos em todos os entes da Federação",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/11/presidente-lula-assina-projeto-de-lei-que-cria-o-processo-administrativo-antifaccao",
+        "coletadoEm": "2026-12-02T21:00:30.495Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
     "id": "agenda:2026-12-02:10:00:1",
     "tipo": "agenda",
     "data": "2026-12-02",
