@@ -1,10 +1,50 @@
 [
   {
+    "id": "google-news:5a6c04ab80e2",
+    "titulo": "Impasse faz Lula adiar para 2027 indicação ao STF",
+    "veiculo": "Valor Econômico",
+    "data": "2026-12-02T16:23:29.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQU1pNmlpenZ4UGx6eUFRSXFTX2w3cUFyNUVOM1h6SFluZ1c3NEVzZzNOVDZXTzYtRk9Ca3VBbmVfXzg1TDJKTzVkaXFjMHdsT3ZJMGtZS0VwTkpxdzVyRFEzdFV5MVA3bmNZTGZINzVBaW9hT2JJTVZnQTVhbXZiNzhTVmEwSHY3bXlqNE9KTjhFXzhrR1FCOTd4c0dUY1l1UDBVdHJPa25TaDTSAboBQVVfeXFMTXYtVHVKMW9hM1duQnR0Z2xaY25oWE40QWQwdUlpV1lycWUtbUJFVWlmMkxYZ0QtQ19YQ3d0QnNKYm0zbWYzWlBBcEVzVU5OemxoR1o3aDRvdFNNdmZVSTdlYlV4bXowMXdfYXY2SmxfUHNDN1pnME5KZndMaTNiS3B5WVkybURnbzNoOVR5WDRKVkp1U3ZnUGZmVF9NQXM2allpUHN2UTM3anpicUpzNk5DbC12N09xelRn?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:fe389e6b22f0",
+    "titulo": "Durigan diz que Lula deve decidir até quinta-feira sobre nova proposta de ajuste",
+    "veiculo": "JOTA Info",
+    "data": "2026-12-02T16:18:36.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZk9DRk5LaFdfbWxDTUVnb3NUOHMzZmFRenI0cnd1R2JsYjBlRHNOQXo4UmplX0hYUE5JeUpNbk9aLW1INWd1dzhSWVM2YWxxS05iUmh0aWsxRDhGMzRIbEpUeWl6dEJJRGJSN3NwV1pUVW9Ed3J1VzJQb3Y3Qjd5dzdlY1hhRGdBUjduQ2laa2c3TmVqRE4teWo2RllQMWtvNERmcnRVOE1UcDFmb19naGdB?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:9acd87ac42d1",
+    "titulo": "Participação como método de governo: cinco diretrizes para Lula 4",
+    "veiculo": "Diplomatique",
+    "data": "2026-12-02T16:18:17.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUGtQQ2tHY0JlRkxGV0NBdGN5QWZJTHdldG1Sd19wVW41V2FuZTc5XzYxZFFsa1FLVGlua0Y0XzVudENiSWxzMW1rRTdlRU9hSTJnVkpYV3dfRzR2ZTdpQUFjTWs1UUZSZU00NWFtQ1FVUmhTXzUwMG1DZno4ZmFmZGswb1l0NEoyYnhmdEg0Xy1rOUFjMWxPUw?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:a2e60246dc55",
+    "titulo": "Após pressão de ‘aliados’, Lula decide deixar indicação ao STF para 2027",
+    "veiculo": "CartaCapital",
+    "data": "2026-12-02T16:17:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY2RxMnJfYVpSN2dPQ2dBQ0RhRXlPb3dsT09YTjlFMzR5dzU3NktTamVmeWFwalJWaUJtRUtmNUNVaDRWWXFpd0c5NHgxR3NYMllxNUl6QWNoNm1HVFBfTlJORXZiMGR6ZTRtVW1xRnQ1XzFNWEg1TF8xbXFCRHRKalh5X3VOanNtYjlSRzdCZDB6aEdDYjJLQ2pUZ24zMkhLcGFLVXZYVnd5VlFweUdR?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:acb1cc441f30",
     "titulo": "Previdência terá ajustes, mas sem mudança na idade mínima, diz Wolney",
     "veiculo": "Agência Brasil",
     "data": "2026-12-02T15:38:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX00tS2FIRkx6NTF1M05OZXktSVNPSkxGVDNyaExpTXBzcUkya0xmYVZkQ2dXa0dJM3BZVVFqM2F1d3djQnRuS2hrSG9aLWJqaVl4bUdCUjJoRnNySEpJU21Sc2U1YUJpcTJ5MGY1ZTF5WHBhUXNZRldoTlp1Y0l0dGt0QUZBMzNNNmlvN1ZoUTNvM2Z4MDYtUnZ1bUh1Sm55SFUxNmI3NlR3Y2l3VURPbXNadzhrTGlsd1NTWTc4VDNuSFE?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:bda39982d06c",
+    "titulo": "Lula manda avisar Alcolumbre e ministros do STF que deixará indicação para o tribunal para 2027",
+    "veiculo": "G1",
+    "data": "2026-12-02T15:28:20.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN01vbXEzNjB5RWFDT2I4WGtiRGxZMUtIT3FNWGlLUUp0NFNvNlgyWVNpaEZaMkFuWC1WaVpnUGNNNmJDZldITEVDai1UMXRFdEJYY1k5QkZEOVlFdWwtbUxzN2RRdnRhSUJISHJRSW9GZ2M4UmJjTXctUG4xWFE4X3gwZDBTLXFGTS1nNzBWbUVmTmR2MGlIdlZJdm40MFJFejBRaGItS1pjXzEta0dTd21yLU90Q0RDaHF0M21JM0Jvc1Z1Tnk0WDh6SXp2ZU9NNktZMXBlY2FKLUEyNDBrLTFudkhvMEVIX1NqUlViaXdLSktiWFHSAYQCQVVfeXFMUDhKQklqVzRVcTE5YVMxcU9uTDc5MjlzMzFFQkZ5NEJzM29LS3RUVWRpZ0FBZmhfNnVPZmQtQ3BPRVZ6ZkN4aGxaM24ySkVWa0IyTW81ZW9BaHd0NW1zdTQtN1U4MW9fWDREdTkwQTl2RWtsekxoWElIYXdteUZEaTZYeXZ6OFF2TUs4azZzMTRsYWItd0VrN0QyRzNiam1Jell3SHczaFcyanU4MjRENFZCX1pYOWY5Z1JfM2ZPdUdoYlRKb25sM0FlRlNNNGc2NkdodGlyTUY4OEVtWVg0Y0UtN2JoV1QxM200a2tiZFBCczlmN0Fhekt4cC1YYmpZU3FhR2Q?oc=5",
     "origem": "google-news"
   },
   {
