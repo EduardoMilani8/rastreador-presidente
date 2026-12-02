@@ -101,5 +101,62 @@
         "registradoEm": "2026-12-01T18:20:22.868Z"
       }
     ]
+  },
+  {
+    "id": "agenda:2026-12-02:10:00:1",
+    "tipo": "agenda",
+    "data": "2026-12-02",
+    "hora": "10:00",
+    "titulo": "Chefe do Gabinete Pessoal do Presidente da República, Oswaldo Malatesta",
+    "local": "Palácio da Alvorada",
+    "status": "agendado",
+    "fontes": [
+      {
+        "nome": "agenda-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-12-02",
+        "coletadoEm": "2026-12-02T01:00:29.932Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
+    "id": "agenda:2026-12-02:11:00:1",
+    "tipo": "agenda",
+    "data": "2026-12-02",
+    "hora": "11:00",
+    "titulo": "Secretário Especial para Assuntos Jurídicos da Casa Civil, Marcelo Weick",
+    "local": "Palácio da Alvorada",
+    "status": "agendado",
+    "fontes": [
+      {
+        "nome": "agenda-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-12-02",
+        "coletadoEm": "2026-12-02T01:00:29.932Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
+    "id": "agenda:2026-12-02:15:00:1",
+    "tipo": "agenda",
+    "data": "2026-12-02",
+    "hora": "15:00",
+    "titulo": "Assinatura do Projeto de Lei que institui o Processo Administrativo Antifacção no Serviço Público",
+    "local": "Palácio do Planalto",
+    "status": "agendado",
+    "fontes": [
+      {
+        "nome": "agenda-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-12-02",
+        "coletadoEm": "2026-12-02T01:00:29.932Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
   }
 ]
