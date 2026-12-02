@@ -1,5 +1,13 @@
 [
   {
+    "id": "google-news:c00ac9d7f810",
+    "titulo": "Acordo com UE avança, mas tensões entre Lula e Milei desafiam Mercosul",
+    "veiculo": "G1",
+    "data": "2026-12-02T06:00:08.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQjBqQV9UejlpZ2JXUHo2UDZKbnNjbWw1RWY3NDd2MnlGaUc5ZlNlOWJqSWZYZ280WElmckZwdWZwOUNWUXlWZFBzVllibTd1X3Nxb1dTMTFxWmxxVmFYekFzZ3RrYk5vUHVGT2ptU0VhN1c5N0JLYkpCRjFXY01NaU5aM0o2aU9jSjhXRFBsWWhCSWlQTFoyamFMWEE1QVJ3RGxHVms3UjZnVnJUVThCX2lHazlNU0FZSUNQNkln0gHMAUFVX3lxTFBBTXczZHppZXRkVXFYTTcwRnNnc0RVdGtCNW5ZM1d4Q3VnSS14czFEOG9JaUJtaHFtakZGNi1JbVczY2pmMFMyMUV6SmR4NncxUVpBdE80eUNZakJaZExIRmVoZWhtZHJCczc5cHcydHRLTzZ1NHJCd01PdEVENkNOVEc1UlE4c2x3Z0JCMGlIc3BheHFQVi1Pb0I0VGRESkp3SjlvOUlRVjdFMG5PYXd0eXdic3cweG0zX21hS0xCTk1mTDBrZnRDTGx4SA?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:9f055cc963f0",
     "titulo": "Lula 4 terá PT com espaço menor",
     "veiculo": "O GLOBO",
@@ -21,6 +29,14 @@
     "veiculo": "Folha de S.Paulo",
     "data": "2026-12-02T02:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaG5OLVJqNy1QYUJXU3d0d0NhQU5ZV3FMd1lsRkZWR1EtUGdEVWpTbktGeEVJVVpTSnhhUDN1bGkyRkpyRFFwcW8wYnk1aVYxNTExdWQ4VlNEdEpORGJrR2NrS3NMUkJjeUQ1cDRxQ3dPWUlnRkY2OElKZHpWUTZWc052QXhWTnl6MFZXR1FnRTYyVU9KZnhLV2ZJazh5OV9qY3cwWl9pamNKN2llQlJUQVlQb2lIVFFESnNSVmxQYlhtejBUYTczS2xQNUdJcmpZWDJ6TDZ1a1Q3SS11Zm1lU25PSQ?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:26dc05dcf299",
+    "titulo": "TSE decide se mantém veto a vídeo de Lula com crítica à Justiça Eleitoral",
+    "veiculo": "UOL Notícias",
+    "data": "2026-12-01T23:58:20.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTXZKMTJiMlhoSFBzd2dHS2wzT0hBbHc3eTZkVmF4a0I1QnhmTno4cHQ3b2pZMUtyanFjWVdjc0ZzU1RtMXc4cUNnV05aYTU2R0JVQUl2elQta01vdWY4c3FDOTI5MTdHekc4NzRzMU1pb0htaHQ2STJXdWtVdV90WGdQZTBMY09rWmJDQVl4X2s4NFF4cEV6c0F5bUUwMmpKeDFoQldmUEhjQjQ3T0M4clJocnc2OWJMY3JzQ0drMGM?oc=5",
     "origem": "google-news"
   },
   {
@@ -64,6 +80,14 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:296f65176e02",
+    "titulo": "Eleições 2026: TSE vai julgar contas da campanha de Lula e Alckmin à reeleição na sexta",
+    "veiculo": "G1",
+    "data": "2026-12-01T21:39:14.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYnhTWmMwOXFMcnRpZnp0UUJWcUoxN2ZLcTdDRXVXWTZfY1FkSnRka1hMMmFKN3VlMFFYRHRYYnBoRGoxTmdiek55bDNBQjlCUGRlbVd4XzdvMGtJUE1ZMExBeGliVUkyM09DSWxialBjdVVFQ3JnNGJXeXo3dTh0bWdNSXJ2SmVoaWs3MUp6ZS1Kdm5XWTdjckxDWTk0WmxVOElOaEdzM252N2hwa0pwWHZoeE5maEFILTJPX2hsN0x1cFF3MTZCWEFINE4zM2VRbU1UbHdGaEHSAecBQVVfeXFMUDMxcW5NQl9nbEdQVUpCcjlLQV9QWE8zeXNYUzBjUDIyRFIxQWlhbkxTYUFhLUN4U1Z6ek03cHNMNXFoVW9qbW9BeTFaQ3BkeEwxMDNjODFHMXM1QnZiemNnakpMUjJnWUdEU2RTNVo4YnVYbnd4RVRYMG54aXY2bjJlbUdjeUNJY25HUC10aXlydEVZOVdnamtwOWpuSFVpRlZ0M25FZ2xDVkZ5QjBDSnlTUzA5TG1FVXc5dGxWMnF2cE5jMUQ4T09FUm9mY3hWVlZ2MFJScU1GZFFEZm43RkdnUFlSWDN3?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:8ca3aafec26c",
     "titulo": "Lula convida Boulos para continuar na Secretaria-Geral, dizem fontes",
     "veiculo": "Valor Econômico",
@@ -101,6 +125,14 @@
     "veiculo": "G1",
     "data": "2026-12-01T20:10:03.000Z",
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcXRGTVlqdjFWY00tWExFUWp6dDFaU3IxNmZ5UktLUGRaVTZpSkZFMWZTNkJtTDNGejZHOEtOYlRpZFBnVW1lRU5OTms5Qy1PNEVvdWowU1BMT1AyNVZjWjU5OEY5Z094S1RKU045MGdORUpQclZBS1ZVUzExTmxXTm1Felh0U3JMYnBSYndJLVc4di1sdEgwTVRUWGpfRWJpUklRaW1nbDlKTGdtUENFUVVDajhrVThXQy1JbTBmU0o1V3l4eGVZUVIyNGxTb3E5Mm5maXFOTDA0YjNzanZXLVlkUVJUVXFtOHBubjJGZlREQdIBgAJBVV95cUxOZnZUam1UYWk3d1pIS1MxQmdCLXNzMHZ3NHhpWHk3YmR5VXo5YlFxS0RMb3NFVlZLR0lfUjBDMHJvRFpfQ3duZDlpandFbU5UdDBEVWREd1V1SVJZYWtuR2hEYjQ4S0JLaVRmR2JEX3BKTExKX2dSUUltMXFKMGQ2dTJFZW5sTGRWRzNGYjBSZnAwRHFhaHVtMENnSlZORGZwRUVsWGt4Sm5WWkFmVnBJZ2pWcW9veUVLZElFMDdLd3RaYmR0WjB4NzFXc2dlYm9BdmpHd1N5blhLbUlZMlNlbHlrbkFLSk5jd1lfZ25UN3N6OS1KVF9SMkhCME15ZzlF?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:904a01d492c7",
+    "titulo": "PSOL confirma saída de Guilherme Boulos e da deputada eleita Natália Boulos",
+    "veiculo": "G1",
+    "data": "2026-12-01T19:50:15.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV1gxVHB0dkVWUFhDQjgteE5vNFFsYzI5VmlYdjdTYnVOZDJBQmsteEhVX292VGl0MlpSTUF6TmNGME9hdjFDdy1LNUdwRnhtalk0V3hVUWswd3V4Mm91STdLU1dsc1JUS3hvS3o2SkNyZTBfa2pKMVdrZ0dsQWVhU29HVllIMHlFRU9GWGlXRUxybmdReXk0Q2l3LWFIelUxb2RUd2k3QmtqYXZMaDBUVEgxcnV6cVdCRnNLT3VfNFp6WElWNUlFaFdn0gHYAUFVX3lxTE53RDNYWHplRVoxWkNNZnQ4NDB1YWxZRWpUOVk1SkxBYUtRUkFxaXRzNnBUSVZRM2ZhYkdhLUc3dzEyLUhWNzVHaTgtQU9DX09FNHJMa3ZvYUw4U1E1QUlWdFROYThxaFpuTkNYVkFuNE1mWHd0TEgwRVpNNUI2a2RDdTljcXRsclFBM0F3QmI0M0JiU2l0WkcwTUdHMEVCc1o3eGZxLXVaNGlkamZSRGE3QmdDNXI2WW9HSWlCdm5QcU9Tc3JlT01pNFVRZlNIMi1mV3FUUHdFTw?oc=5",
     "origem": "google-news"
   },
   {
@@ -224,6 +256,14 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:b77369ef7cf6",
+    "titulo": "Galípolo vê “pragmatismo” de Lula na escolha de Trabuco",
+    "veiculo": "SBT News",
+    "data": "2026-12-01T16:38:22.000Z",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd09fU2VweUdaX29fUDFHQUY3MlJUb0tYN0lPdXV1ZUVIY0xLcGFwY0VMcnZERlpVQ01oWnBlZC00VHNHc1FYakt5c29ZcGhpTFRtY3ZyMlY0MEFmeDFhYURGRm5ycC1QMnFkSWpBTktZNE5BNHVVSTZUOEI4MHIxaTdMSC10UWd5cVVpQjBScWJZUWpsTG05aU5yZzlsZw?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:3b9460502b0d",
     "titulo": "O impasse principal que Lula vide hoje na indicação ao STF",
     "veiculo": "O GLOBO",
@@ -277,6 +317,14 @@
     "veiculo": "Alma Preta Jornalismo",
     "data": "2026-12-01T14:55:17.000Z",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcFUwQ09jOXhndWdQVXFHU2NZcGdDUkFWREV3dThwNENpWTVnMW5iUnZXM2F6U1d6SlJZMnRiZnFQMURjX1dqVXhRYmhza1hFVXNYcUx5c1cyMWxnWmg0bDFSNk9yOTk5dHhvQkJ1Y3ZUM29HdTAxUnlSMzJGMHFPSENR?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:6fede44e5aba",
+    "titulo": "Um Palácio aberto aos quilombolas: Lula avança em regularização de territórios",
+    "veiculo": "PT no Senado",
+    "data": "2026-12-01T14:46:15.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0JGSUpzaXZKallzOU11LW8tUW1fSWdHdDBRTEU3WVU0Ql9iTFhxLXY4YWtqTlBhZjJOaWliazd6eTVTNGhoS2lkeG9sam5nRmt3enJhMHI0dG1PVl9DQ3l3S19OTWhxUUg3RFpDTHpVNjNNWTduRi1samw3ZXdUYTg4NVkxNXVjYWZjRjFkclRUcnVWTnBUZ1BxV1ctNFRQS0RpN3l3UQ?oc=5",
     "origem": "google-news"
   },
   {
