@@ -6,7 +6,7 @@
     "hora": "10:00",
     "titulo": "Chefe do Gabinete Pessoal do Presidente da República, Oswaldo Malatesta",
     "local": "Palácio da Alvorada",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -25,7 +25,7 @@
     "hora": "10:45",
     "titulo": "Velório do ex-Presidente do Senado Federal, Eunício Oliveira",
     "local": "Congresso Nacional",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -44,7 +44,7 @@
     "hora": "11:30",
     "titulo": "Presidente do Tribunal de Contas da União, Vital do Rêgo Filho, e Ministro do Tribunal de Contas da União, Jorge Oliveira",
     "local": "Palácio da Alvorada",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
