@@ -1,10 +1,26 @@
 [
   {
-    "id": "google-news:d71b26a06e5f",
+    "id": "google-news:d24340cf9912",
+    "titulo": "Mesmo com alta demanda, Lula congela imposto para aluguel de avião em 2027",
+    "veiculo": "UOL Economia",
+    "data": "2026-12-03T19:41:07.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTTJueFZjY19IekFPeVlmZ0VleVZEbHBQRUlmSGU0SzFPcEhrZG94VVZ1QW5nWlAyWEtaYzVqVGVPQjlXRkFxalhmZWlBLWN2dFpYdGtadWlfci1zUUJoU09yNW9wV0NmLTkxQmxVR2VBR3ZkSm5OT1B5N2VmYXJQaXpHTURBbFBvSjFmNlMwUjhFTVU3WEwtMGlWQUtCT0l5UFhkeDl5Nnl2RGtKUzdTQk9XaF9NY0MzRUtZQmVteUI4aHFRNl94Y2Ytcw?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:662cbfe98af6",
+    "titulo": "Lula veta adicional de fronteira para técnicos e professores da educação federal",
+    "veiculo": "Assufrgs",
+    "data": "2026-12-03T19:40:20.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUk50QkViWkhCaFYyYUdjZXBOMWptVGdlWnk2M3ZsSDkyamdmbTZTUlFWYmUwNlZJTkNab29MVEVpbTlfYVF5dmZ6azZYY1NVaTk2TkpxSjJLSS14bms0S2JnWl9zNWRwbUVhbHlMWWhWRGtUT0ZXVUJpbzlVbTNiOGhtUHlINEJpelp4Q0lKaVBxcVV6X1dUMVNhWm50SU1rU2FHSHg4VXZ0MTJ0WVR3bmt3dlRwa28yTUc5Wg?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:765d0a46b639",
     "titulo": "‘Não fui comunicado pelo presidente Lula’, diz Silveira sobre saída do Ministério de Minas e Energia",
     "veiculo": "Estadão",
-    "data": "2026-12-03T19:12:07.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVjFHUjQyQ0IwTktncGh3ZGdDVWV6M0xlOFQ4UkV1aVZqSTRpbkpaLVZvVFJWZGNmclY0WFJRbWJkVm80Q0ZRYjdxUVVmTUp2OVpuRG5HdkRxemphSDN0aFg2V2FhYnlTZDBaOFlzTnVCX2JTTENTU1NpTVNRMjZhYzZDQmlUQ3I5aWFqWDZkZ0l3X2h3VDZiRnVuNnlPMHVMOTJfWFlYYzRWQjJfd1Z5RnRZdEVDM01uTnJfLXBLd1MwQ0wxYTdDUU0ydkRacnN2bktuRjJGSklxdHp1dGNmdA?oc=5",
+    "data": "2026-12-03T19:02:27.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeGliOWlUZkhfaWd2MXI1S2llc010WVhWeFUzc2p3ZGF3UTl2LUk2VkF5a1h2aGdKVXhKbkRlZnRtMjdBcUZQQ0ZXUmFCS0JiNUdfb05sSU9GNm1janFwYVZ6R3l2ekk3TlNqQ3hUY0NQLTBGVG5ITTM2RXA5OXRndVh2amlDczRXeFFsTGpMUEhJYnJxOHVzOXotemNJV0FWREtpT0FfWExXYWJseE10Z3lDeUlremx3UFNnZEYyNm4zeWgzczVwNWNIWXBrV0hnUHpORUNB0gHbAUFVX3lxTE5Fa3VEN1Q4OVdXTDdReVdvZkVjX0JMMFF0MTQ4LXowbDJrVWl3VVZ1T0FKTlh6NmhjTFpYd25fbGprZVpBa2NVU2l5Nm5oYmdKOU51ZnJRLWFaZmhvNEFhRUh5VVBKX1llTFpoUm82Ul9LUnN2UUVxTTFQNWpJRVo3eVV0OXduUTB2YXlIYUdPVVNhcUV1bmpqOUhEZk1OQjI3blhtYnE2aWYyd21rcVo1WmJJd1ZPdFpwU0JTc0xncmpqX3FVQWhXejZTcTZha0JWcVhEeWVjdUhsOA?oc=5",
     "origem": "google-news"
   },
   {
@@ -21,6 +37,14 @@
     "veiculo": "Agência Brasil",
     "data": "2026-12-03T18:26:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWUxlSXVGb0ZncWVGVjlzNFEzMmFUZkx6Smw2TF9oeVBDSGNEQTVIbmhIZjg3eHM5dUVQT2IzMzlCZFdLQ2VhU3h6Mk56ZzRmZTQxT1EwUUx2Tk0zVGdGQ3BLS1djT1NVZk41S1FfMUYwZlJzakVNR3pvQ2s4VldXd0lLQ1NFenUzeXdrR0N1elVHMUZmNndSVWgyZVVmZUZuQWVieFZTYTZqNjgtcHE2bm9QRWkxczNvV0NDaXNQOWpIOW9YQlFuSTJDaw?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:6f2e516edd87",
+    "titulo": "Lula barra mudança em pisos de saúde e educação após impasse na equipe econômica sobre PEC",
+    "veiculo": "Folha de S.Paulo",
+    "data": "2026-12-03T18:10:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUFVtcS1KR1hJbUZuQnJxMVVaaVYtSXJVckRrcnkyZDVtVmNFaTBmcXFWaUxZOWhXU2FPMEdrQUk3MU1XU2p5YTB1bFJuZEtaZFRvRWNGUDZHRVR2Mk1EMXNlQmxzcnZleDMwNjN0ZVJBTmF2NzE3NkRpaTVjSm54LUdpbjBkMXh1SFkwd3B2eXVBVEJVb243TkNXLUNXM2U2Nnc1LTY3ZTMteUhmTzZ1NFlmcWh2OE9Fb3NCdGpsdWo0bHBFLWZuYnZyTWNyd3hqZFNFLWRQbFV1QQ?oc=5",
     "origem": "google-news"
   },
   {
@@ -112,6 +136,14 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:d3536338bb2f",
+    "titulo": "Alcolumbre e Motta exaltam união em cerimônia com Lula que promulgou PEC da Segurança",
+    "veiculo": "InfoMoney",
+    "data": "2026-12-03T16:33:48.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQclROTHkxTG5BUWlTd1NYbEp2RlRpb3NVZS05TFRZdDNsWWxteHROVWN2S3BwSUN6VnYwRVBSeVpQSTZ1bm5MSTFTelpXZC16TWdfWmN2RThBU2NLdGl3Wkl5RW9Gd0JEN1plZkE4S1UyNVRHQmxhd25QalhEMTZzOFNOcVh4MEJ4NEJVNHVfTmxHVHNiVnFjM0RMdElCR1JHd2UzTm1vdlJkTFF4TjFuSXd2dkhpdzBiVEZOYzRBVTNxZ9IBxwFBVV95cUxOYmNpTzFqLVVFZXh2NU1KYlU4dHl0WU1kT2VsMW5DNzd0aXRZcExwcWVwQmlhcGU5WVFRMk5oR3NaVmxDcXB6NzNnWTNrOVJIZUIzd3hteXh6QlV0STBFNVpuZnR4M3JsSDl2a0Q3ZWtpRmhJb1RUSER6anpRWWhHRzlqU3c0TFVyd1pkdHhiTlZReXBwaG9MZWZ2aHVEOER4SUFRbFVSY1RfamFFMnFmM0YwaUFCMVl1dVNrTHdnZG9taTRkVmpv?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:cf855f02be8c",
     "titulo": "Painel: Lula não pretende vetar nomes indicados pelo centrão para comandar ministérios",
     "veiculo": "Folha de S.Paulo",
@@ -200,6 +232,14 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:c64905d53d8a",
+    "titulo": "Roger Waters participará da posse do presidente Lula com cantora palestina Mona Miari",
+    "veiculo": "Brasil 247",
+    "data": "2026-12-03T15:38:36.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPel9WODdyMEJhMGN4QmNLcnljSC1lNm1Yam5aWFNzOWFyNDA5MjJTdGlUTEtRdlQyQTVNTGZOeUhVUGlXT1VxUVRlelN3NlBLY1JBRkoyZW96eTdjb3ZkMkhSQXNsQUFBSmdiWkhkd1hRZktrV2x3LThJOG9ENUpwcjdrVm42NnF1d0U5XzZxMnNnNzhneWllWWMwSHROSUpCTm9XeVZEdWJMdU1OMGgwSDlRRDZwQ1BhYmFjQw?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:d20f574be48c",
     "titulo": "Congresso promulga PEC da Segurança e abre caminho para Lula criar ministério de Alckmin",
     "veiculo": "ICL Notícias",
@@ -221,6 +261,14 @@
     "veiculo": "Valor Econômico",
     "data": "2026-12-03T15:33:53.000Z",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZlhXTE1fUWZ2UW1hRld6SHEwbFVmSXlMdVg5MUROdTVoT3Jxb0VGWWJlSkN0cWFLdWNha2JOWTVsdmJJU1FBNWIxVFA3cFRxSi1TbHlpYWpXNXlQQ3NiLTJIMzAyNkxuRkNlRFdndktLTlRZNjdpMlo3MXFaOExUNTlWSUFRZFBSWXRuRGJGelItNkJ6dnRYNjI5allJamt4eDUtdmY0RlVJSnNGRXM0Y1pzNGs3TlVGMWNqcUxHcXRMQ3dsREVjZG5XdTFlR2dJUjB4ZjMyRGFWQk0xN2lR0gHuAUFVX3lxTE9vY1lhQVJaV0k3VHo3MGEzYWR1b1gwMUpGRUdVUWR4ZWpkUzFsOUxzY3FLRHZRWWtjTHJJV1o1ODZpZzkxTUxVUmFBbnVYVTZERTh6M0UxMzk2SHJWektKUnNralNSZHBDNncxRDAzdndvZzhHWUFCREZJRzJyVTNqNU11OFFjWi1RNUpIczBTQzJiU3R1aFRpMlJqbFRFQXpTdGJhckVPV2xCUnJ3TllCY0Nzb2VDNVlhd3pXeGMteWFFSGJnV1FpUGZrVnZlNTQ4UVZkZzR6amhvT2tFc3V1am1vaUdaZkl1aXctX1E?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:92493ba54329",
+    "titulo": "Lula diz a Motta e Alcolumbre que anunciará ajuste fiscal nesta sexta",
+    "veiculo": "Valor Econômico",
+    "data": "2026-12-03T15:30:22.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSmNTcjlRVTlqd3Rtd3RJa1NMb0RwaVZRdzZsUjFSNzNxa29ISlVULUNmMWQ3Z1FrUFZHSlV5N0ZYajdVMVM2N3g2RURmNWRlczJXM1ZaRWFqYkw1VXM3T2JtUEk1eUxmdkhKVWxNbVVPTWRhMkF3OTZhbUdUN2dRX0dYeEVlS2RWR2pKSkNEalpyWWppWkh6SFI1c29LeWRCaFhid2xwSnNaMUppWU1lb0JWQ3dCeWtIb2NXMVNMTUU5YkJTU3h2bTFUYjQ2amVJd0VuTy03ZC12Zk9pZ0xYUnk3bWJyc01fcXhCc0g3SWHSAf8BQVVfeXFMTWt2dUhiU19IejlKYXlyVk96NGVSUXBBM05vVldrd19xbVI1U2xUTkxWZWtSd2JuSUtvYzhLZXpwc2ExUVZLZ19Zb1RTTWZEaTNLMzg5Wm5wMVZybmVQRW50ZzRFaW96cU5ISW1QM0NsaF9SSTBTcnFEUGtONmFndEpGTVpIZk8yZTFOdlNscEh5WG1CUy1BcU1XWTBGbWlrN3NfckJ2REF2Vk5XTW5xdkFBVjR3d0xfT1o1UFJQZzhjd0RqSkNRZTcxZGdQbTV2cEdYMFhicU8xSG50TmV2TnVLR3NFNjg1cnZsS1hQWUV4OFNuWUFVYnJ3RTZXenpv?oc=5",
     "origem": "google-news"
   },
   {
@@ -424,6 +472,14 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:ab06589f09b6",
+    "titulo": "Ajuste fiscal: nova votação no Congresso vai testar negociações de Lula com Centrão e Frente Ampla",
+    "veiculo": "G1",
+    "data": "2026-12-03T12:21:23.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQ08tTWYzMjZyVzZreGhrQ0E2ODRTbU5ZMUYyWHRwQjZpbFJVWlpSMlRRUkljVU9YM3Z1dUhreG5kdmcwRVd4NTlEcjJDS3N3TXJnRTdOVi13dUtFQmFxWXZTMEp6dWoyaEplZkdHT2ctNHJZU2pGb1plYUFwZzBmR3JpWjlLbWZSUFVmRnJRX3NMMDI2YXpySl9tcjlPQUFXY1NRcHBqS2VJMGY4NG5JNGdnLW43M3pMLW80bmlZS0ZfSG1pTjlYNDJnSWNWbmx6YWFhcmd1WFBzeEVYMnEzZlpaRFAwOTlQemlUNnk0bXRqdnhMajZKZNIBhwJBVV95cUxQbEFjN1BEeTFOcjUzUDNOOENHYTJoUDJ1Qms0Tk41dUctTDJEekpkbURQcXFsQVpYQ3JOMC1fdFl2dnV6OG1icjJxSENtNG1HVWwwdTNsUDVnQ3A3OHNOdzV1STBRSWh6NmU4NHlRQi1kaklrYVB6bXhydGpxS3Q1bTdiQTJhOEZpNm9IblhQSnB5RWM4bjI5a3k5dHlud2pXTHpQamQ4QTF4S0VTMnQ3emZ1YkVIcW5rdnRIRkl0THp4QWF3QU5MeGtEMzF1Rms4S1k1b2hHUkNBUjAzZ1FXUHhOaXV1SkNEX3dHYjlrQVJNcF9HRklDTkx2UXdYZ3pPaVJwQmV2TQ?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:087e867e7493",
     "titulo": "COLUNA DO ESTADÃO | Entorno de Lula considera decisão da primeira-dama ‘desprestígio’ com chefes de Estado que virão para a cerimônia, que ocorre em 5 de janeiro; procurada, Janja disse que mudança foi pensada para ‘proporcionar mais conforto e",
     "veiculo": "Instagram",
@@ -453,6 +509,14 @@
     "veiculo": "Congresso em Foco",
     "data": "2026-12-03T10:17:03.000Z",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRFAySEQ3MWRDbGNUMEltWlBMUlJrN2ZCVWlxV25aWmtGT1R5VWhzRmVHMDQxc2ZjRWtER2drVFdQZy1LY3pLOU03dEJGZ2g3Yzdsc2VvT3JzaWxzUERpaVlkQVMyY3hKdzFjZTF2SWNRcEkta2tUTmxkcFhSMllhOGJydHBNRnY2SlV5VTlxTVF0LS11cU94SlN2QWJnVDkyRzZtVGlNdGV3bTNLcEd1blFha1lCUXJN?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:03c6556e51fb",
+    "titulo": "Governo Lula deve anunciar novo pacote de ajuste fiscal nesta quinta (3)",
+    "veiculo": "CBN",
+    "data": "2026-12-03T09:27:06.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMUtwM0pGbFpqQjZJV3Rib3g2WkNWQ2s1YTBMV1ZJdGZtVkpQcnVvemltcnlCLUItbXVUM09mV2hzNTgxS3UwN1JXNV80NHZPT3hic0dQSDRIU0xOVEJteXlhazJXMkw3dV82X2RtaFVZWlR4eGRyelRGTmpVNGkxdXhEUHplTjQ3YkRXRlpqUXd0WDdrNGhUUGFIUmNpbUpCXzFVUnJwenYya0ZVclhnWjcyVUduVnU4SkcwYThrTXlPeFd50gHTAUFVX3lxTE95NEQ0aGJXVzl6c2RuUnZQa01BcjRwbERZdVpla0xrdEFhejVXemJyUGVqOHhtbXdJT29wTVJFNkpHdUZjMGViN01yVjZqby1pblk1clB3Z2NZQUFDLWZaSG1JN21qMjhsbjE2R1FnN1NzR2tKSE1LUWlFYl85X2hJYzFkWkEyQl9zVEZFcHJmX2lPOFV5R1VfeWR1UkxDRVpnb2tEdkR4eGNMN1FENEJuQ0JDTmdmdUpiX1BWSXhnVGNUMGU4SlNNN3Zyb0pZdWRWQmc?oc=5",
     "origem": "google-news"
   },
   {
@@ -509,6 +573,22 @@
     "veiculo": "brasilagro.com.br",
     "data": "2026-12-03T08:13:14.000Z",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUWhfTVh5cnIwZkpsSGlSeXEtNHdkQ1ZWYVFweU5jT1pUZ3c1Vjl2UnJkaElKVXRJdU5RQmt1MmxGWUtHU3doZmQ5V2VGSUx3SlBpMkpEUlFHWDRJVGFkYVJQSi14ZWRtNDJXWFFEa1p2MmUwZXRDcHpFRmZpUkFHMkdXR1ZJN3JnYmFlQXlEWlZmLWRVa2Nya09iaXowY1BRdU1QMXJZMmlLMFQyRjBXQ3lNYk5mYWlo?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:98d6760ca5a4",
+    "titulo": "Lula define ministros do Centrão, e MDB terá pasta no Planalto",
+    "veiculo": "Valor Econômico",
+    "data": "2026-12-03T08:00:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbklXWTdJWlN4OGNXeWxySjJ3ZGZjSFZLWkxrQ3h1WlBFZmRHd1k4RGZhNFRhTXE4VDgyM2hERnZkRS10aWhORzZBbnYzT2I0NWpqc0lLcGZ0YlFPY2ltTWdoc3FCVVNHYTI0RFMyUzlFSG9UNnhOYzJINUZpUG8wN19reXhXWllLVnJ1TENLZ19RelFFbWlOdHcxTzlXWkxhRXNXY043RzhOT3JsWVBvdVRfM3NGbFBjeG5F0gHKAUFVX3lxTFBRZDA1UHRTSjhQRHd1dnFjWUFldnliYV9pc2xFQ2FYV1V0cWpId1ZVQmcxbFdvRkw3VFNYOXc4RGRfX3NqSVlaTEZ1cGdaTkNQRFNJYUJDeGxWeGYyeUVCNTBRektoc0JGTWRTN0FXc1FEbzRmWFRQWWIzY2ptTkJnc0JGUi0tc2xFZmhWSG5XdVlyQ1dNUHlSYVctaUY2Rk9MbkhZSF80UkZFLVd3WjBpeFF6dWhWc0Q3QmZNbHhNQUMzT01MeEN6WXc?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:8898b5cde936",
+    "titulo": "Ao adiar escolha para STF, Lula sinaliza limites a Alcolumbre",
+    "veiculo": "Valor Econômico",
+    "data": "2026-12-03T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbXpXVDFTMk9NVlVfUm5CWW9Zc3haLTk4MUhLek5YMlV4MXpxNWx1dy10RXI3aHh2aGsxVGdmaDd3N3ZMb2UzcHV6aGxpRURTMEpIRk9CQWtkcFFiV0VNMFFGb0EtRUwzN05UQ0R5MWZOZGlueVVteE1tSTZyVzcybkdYWHFWSFNNbF9XZFlfenlmckFvQVhORG1MLW1TUDVGYUlrSG5VOW1uRGdnN3pZN1o5cGRmVXdXYzU3dnd2aE9PN0g20gHTAUFVX3lxTFAweE1aOE5pbTlzUDBkc3dGeld3QjI4M2gtNkNvdXhmWnBjYTdnM003Z2tLOWZzak9EUjJNQXhIczNUalNmSlZCdmlua1Z1NXRfUzgwTjJ5WGJ0UzQyNHdIc3JlanQ4WUtWNUVjTVdKRzgzRFhWUkw2dGtHRzRUMGlWbGlRRkp0S1VkSUVxUjdMU1I1TjF1M3dRcG4yRHJnaVhCN2FGNUdYaHZaT0pmU0M5RVBYRUhuX3llZzd3d0lUTzlhNjc3clRUTFdjc2RvY1pqU1E?oc=5",
     "origem": "google-news"
   },
   {
