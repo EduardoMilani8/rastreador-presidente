@@ -1,5 +1,29 @@
 [
   {
+    "id": "google-news:ec2fa0507304",
+    "titulo": "Lula diz que indicará 'muitas mulheres' ao ser questionado sobre ministra no STF",
+    "veiculo": "Folha de S.Paulo",
+    "data": "2026-12-03T15:52:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRVROV0xVeU5PQi0xMTBRcC1mRHJiNkpjaVlZMm1OU2ZYUGxwTmJ4Wkl6M2hTZXB3SzZvbFdncldCb2l5Qm9xM0ZDakVpeVdGRGxIdE1ZYU0zTnJJZFFZeEpNcF9PY0hJNDk3QUstZm5NMzcyWkdIOExQZnpmZEx2UEhGdmxKN1ZKV2MzbDNYeWo3Nm9WbkhtakRDTzlnUmRrVWkzMmRudTB2ZHBTM1J2cmFIQXlkVG5Qb293MlFNRXdhUjJEZk5j?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:b3a7a0ffe14b",
+    "titulo": "Congresso promulga PEC da Segurança Pública e Lula cria Ministério da Segurança Pública",
+    "veiculo": "PT no Senado",
+    "data": "2026-12-03T15:50:03.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFZwRjQ5UUlNOFNTZ0hFOHRzVEowcVVUYlBGVVBObjBVZUN0WTRFMXBXcmNXTU11OFFaczdLV2FJWmxHazVISXF6dGJTbnFuYnpNZVFrdlVvbmVTSXh0NHd0QUtaUkFfYTAxd1FDZEFTXzI3RUpkaWtTMXlMY3VzZkc0MXRaRkttanBkemJNbVpvMERrdlI4d1VaOFJPWUM0NFpjWHM2czNSX1JlM2pQYzZoYk4?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:76f0288468f6",
+    "titulo": "Veja quem já está confirmado e os cotados para ministério de Lula 4",
+    "veiculo": "Valor Econômico",
+    "data": "2026-12-03T15:41:21.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTmxRWC0zTmc5Q2VLckpUYk9NdnFnSV9OTHRjeV8welRIMlhJVzZTNV81Mk1mZFpSbVg2TFUxZ1pQYzdwV0NjbUJaUWcwenlEdXloN3BwX2pDbkFWdVJZNFRUSFZMSXAwREdncUoxQ3k3MkNpX19ERjkwakFYMElZWjcwM0pvbHM2WVc4YWg5QUJrTm1lOGtkVzlySXVrQ0xLOXExWFdEenpFUEhoZlNveDFnNG5vallzZ1RjOdIBywFBVV95cUxPaC1zNnEwalhPZW43X1BXb04xb0EyS1AtUXVnSG1rQkJGeUl5VFFVRXRxNHpPYWU5cHphcmxlelR1T25VVjBmdkJ6b1RoZXdJOWtYSW9uUXp3SEpfNEdDOTFyWUtFajF3M0RiY2EwNnlzMEo3R2FTYm0yZl9PSWFWWmEzTGlrcURRNU43cGFTa09YOFptTDNvcU5vUUFXTVJYcktnSmZUaHZ6S2hpN3JhbDlLdXFPOF9BZXBJVkIyU285ZmtaVjBQQjA4Zw?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:93adf820b3bc",
     "titulo": "Alcolumbre sinaliza adiamento de indicação ao STF",
     "veiculo": "Agência Brasil",
@@ -8,11 +32,27 @@
     "origem": "google-news"
   },
   {
-    "id": "google-news:45b5b7981cd4",
+    "id": "google-news:c5c8aa167d31",
+    "titulo": "Lula diz que vai 'demorar' para anunciar novos ministros da Esplanada",
+    "veiculo": "O GLOBO",
+    "data": "2026-12-03T15:28:27.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVVlfZE1sOVR2NEJpb2tVeUtqVXVjUXZIMV9fUVNDVmtkRlZRemg5QmF4MXBsV2Z3QmVPQkc5WDBsRExBLS1QbGhobGk0RGhWbXRMRUtKeFlKa3NnMDFQQ1FucmhIUHd2bjZieFU0eXV6TkZ2YkNEQ3lyVVNwaXo5UVZHNGg0LTB4eVV3TkxUQ1M5UDlmMFc0ZURRenlzeEdnWFdrRXlVOVdXb2VUak10Tzk0NXVoa3V3WDJGdTFOYWxkWnUt0gHTAUFVX3lxTE5TbS1iYm5YQWNoTHlLaU9DWWpZVXcyTUxPY3hpT2ttRGRhVjNLZUdLNWtCWDh6Qm9GcDVadjhlZ1VxQVlqeW9NeVl5SDFVdFdmbjZvdlJDOFBwZ3JiSTFxOWx4VFk3OXMwaU5xb0JiODVyTm9QVFVfelRqUnk1cmxObkJodUtMVTU2dlU3OE54cFN2TUFPQkhJWjZUcDUteDdvQXN4bjhnZmthc2hJWE9vVjk3RGVzcVdLVjVwcmFRbERocURCTE8wS2I0cmxkMTJXZkU?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:b3ecdcfea3a2",
+    "titulo": "Congresso promulga PEC da Segurança e Lula assina criação de novo ministério comandado por Alckmin",
+    "veiculo": "CartaCapital",
+    "data": "2026-12-03T15:26:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYjhqd0FIQ3hlLVJLV3NUNEFxbXpTcjlWaDNPc3hJcEFGZHFJR0Q3SzdaaTFBLTE1MlZ2V19jUmFjdjBCNUhYd2Vtd1hnOEFCd1Nla2plUU81RFZUVU1nOUYwa01JMGpZMTlIMHhHZjJRcjVoRHVOQlRwRjdSeVE0bVZYaVNXUFZQV3FsWTBBNFdZa25LQXkxTnhIUEctSFd5ZzhQcHZjUElzQVhraUltS1p3eU9DUDI1?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:22b0680d578f",
     "titulo": "Promulgação da PEC da Segurança Pública.",
     "veiculo": "Agência Brasil",
     "data": "2026-12-03T15:25:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVkY5dDFQMTBCVlJHRkFHNjVGamo5OWFFTEtjVlNLSnp3dWVhb0pQM1gyQklWQU5hQ2pjTF9EZmNTWjYzcEw4cmdDZTNzMFU5Rkwyc0s1a0d0RDdtME53ZV93dE5aRUg3SmlNVTlVdV81ck9zb2xzel9ySjBGaWVhSXkxcnFhR3dtRWlDUndWUC1QcU01SWpHcnVYTHl2X2t1?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSkxfd3d1NXFNaTY0MTlMMXEtWEdkMkpWYVFVdElDNnR5MlNtdWZQcFBndFdtaUxFZk95aHluTkg2bTNnV3Y1LVk1YzAwSDBmQ0pNclBvbzlSbHZDMXR0NGtlU3J5SVJEOGtmQzRpU25TQ3lQUW9oemE2bjBJVWQ2SVZWVjBUUl9sdzhMMDhkVXlsMFl0ZmpmZkhZRDBxSzk2?oc=5",
     "origem": "google-news"
   },
   {
@@ -37,6 +77,22 @@
     "veiculo": "Howl.Link",
     "data": "2026-12-03T15:07:03.000Z",
     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5OcXFiTHJxZlRxb3M3akRHTHBOODhzNTh5YnJHNzZxN0t5VmpOa2VJMkxpNmwwRUdmTzZv?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:7641d2d728c7",
+    "titulo": "Após promulgação de PEC, Lula assina criação do Ministério da Segurança",
+    "veiculo": "CNN Brasil",
+    "data": "2026-12-03T15:07:03.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUEl3Y193THNTeUNLdTJYTmRjM1J4WGlrWEhldUJVWEE1SDZNM29QQVJGeHNVMGQ4Z0NnNjZpcjBQakpZSVljZmtHeE41c01pMFl6cmMyYnhsUHpURlBZU083dFI0TTBvZnJ1OHNka1pSa25uYUR4aDMzNWRUa05EbF9KaGpJQjk3Tm1wU0ZaNmdwdzJ2angyeXpWNDNHLWp0cExFOVAwdE5iNURSTWc?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:66a94bf9bb3a",
+    "titulo": "O presidente Luiz Inácio Lula da Silva (PT) assinou, nesta quarta-feira (2), em cerimônia no Palácio do Planalto, um projeto de lei que cria o Processo Administrativo Antifacção no Serviço Público. A proposta busca impedir que integrantes de organizações cri",
+    "veiculo": "Instagram",
+    "data": "2026-12-03T14:43:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Hb0YwSVJqUEpteGI4NzBNa2l1RWdwblJWR2tHdmJRRDVYOE5HbURtOXRublQ4STRIeThTQmhaZmtPNTNheG9hLS0xbDNraHpjTkhSbUtR?oc=5",
     "origem": "google-news"
   },
   {
@@ -781,6 +837,14 @@
     "veiculo": "Poder360",
     "data": "2026-12-02T09:18:28.000Z",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQUVQME5Za0Y5SzJDUThDd3htYmtBTWp0dTVObWRpLXN5RnNmU050TWpaZDJNTUQ5SGwwWENENG5uX0t0WFNHMk1wSFNRM3h3Y3BiWllvX0RpTTY3cVJEQ3JObWVvV3k0N3hiMEpSdk05R3R1Y00ybmRSRTlBcjMyQ3dBYno0NW1iY2hsZzhxWXdWUjVYQ0I2RlZ3ZzBFRXpZN0RtQzV1cWRmZjd3clE?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:23fca3eee09f",
+    "titulo": "AO VIVO: Com Lula e Alckmin, Congresso promulga PEC da Segurança",
+    "veiculo": "Congresso em Foco",
+    "data": "2026-12-02T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTjFvdUNZdmlYZFEwRVpSXzhIV0R4S1hxVVc2d0wtYTNBVmlDM0FtRG41b2EzSk9ONC1Td2xRMXF5Ml9xc2ZFRXdya2pVY2hCZ3VHSDkzSm94YVZySDJyaHVGYnRvUU4wa1pQelBFM05UdXpsaUtId3pILXE3UU9DaVhMSjQ0cXFFTzZ2czVmc3k5V0V1NXh2MlpJeUNqS1JWNElFNW1xNEtiaENGYm1ibUZn?oc=5",
     "origem": "google-news"
   },
   {
