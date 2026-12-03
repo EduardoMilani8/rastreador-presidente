@@ -121,6 +121,17 @@
     "ultimoDia": "2025-10-13"
   },
   {
+    "id": "montevideu-uy",
+    "cidade": "Montevidéu",
+    "pais": "Uruguai",
+    "lat": -34.9,
+    "lon": -56.16,
+    "compromissos": 19,
+    "dias": 7,
+    "primeiroDia": "2023-01-25",
+    "ultimoDia": "2026-12-03"
+  },
+  {
     "id": "adis-abeba-et",
     "cidade": "Adis Abeba",
     "pais": "Etiópia",
@@ -130,17 +141,6 @@
     "dias": 4,
     "primeiroDia": "2024-02-15",
     "ultimoDia": "2024-02-18"
-  },
-  {
-    "id": "montevideu-uy",
-    "cidade": "Montevidéu",
-    "pais": "Uruguai",
-    "lat": -34.9,
-    "lon": -56.16,
-    "compromissos": 18,
-    "dias": 6,
-    "primeiroDia": "2023-01-25",
-    "ultimoDia": "2025-05-15"
   },
   {
     "id": "berlim-de",

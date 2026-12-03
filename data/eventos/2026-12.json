@@ -194,5 +194,62 @@
     ],
     "confirmadoPor": [],
     "historico": []
+  },
+  {
+    "id": "agenda:2026-12-03:11:00:1",
+    "tipo": "agenda",
+    "data": "2026-12-03",
+    "hora": "11:00",
+    "titulo": "Sessão Solene do Congresso Nacional para a Promulgação da Proposta de Emenda à Constituição da Segurança Pública",
+    "local": "Plenário do Senado Federal",
+    "status": "agendado",
+    "fontes": [
+      {
+        "nome": "agenda-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-12-03",
+        "coletadoEm": "2026-12-03T01:20:21.821Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
+    "id": "agenda:2026-12-03:18:00:1",
+    "tipo": "agenda",
+    "data": "2026-12-03",
+    "hora": "18:00",
+    "titulo": "Partida para Montevidéu",
+    "local": "Base Aérea de Brasília",
+    "status": "agendado",
+    "fontes": [
+      {
+        "nome": "agenda-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-12-03",
+        "coletadoEm": "2026-12-03T01:20:21.821Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
+    "id": "agenda:2026-12-03:21:00:1",
+    "tipo": "agenda",
+    "data": "2026-12-03",
+    "hora": "21:00",
+    "titulo": "Chegada a Montevidéu",
+    "local": "Base Aérea nº 1 de Montevidéu, Aeroporto Internacional de Carrasco",
+    "status": "agendado",
+    "fontes": [
+      {
+        "nome": "agenda-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-12-03",
+        "coletadoEm": "2026-12-03T01:20:21.821Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
   }
 ]
