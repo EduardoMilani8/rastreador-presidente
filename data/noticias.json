@@ -1,5 +1,13 @@
 [
   {
+    "id": "google-news:b10f0099d9cd",
+    "titulo": "Em meio à pressão por ministra negra no STF, Lula adia indicação para 2027",
+    "veiculo": "Alma Preta Jornalismo",
+    "data": "2026-12-03T16:49:32.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQU0wYm94VENJbGpkdGNIaFZCaHlld0tsMnJpLTQ2YkJHTVdRclNHYmJMdHR6YmlVUkRSbFhTM3BVbzk0Y2JkWHc1MmtZaFAyaGdfRzJDLUFJN183VEprRFNqMzV1WjBteWFxV0Y2THV4WHFNQVBZcnJKQnlkd0NoRA?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "agencia-brasil:30616c14e75d",
     "titulo": "Lula assina medida provisória que cria Ministério da Segurança Pública",
     "veiculo": "Agência Brasil",
@@ -37,6 +45,14 @@
     "veiculo": "Poder360",
     "data": "2026-12-03T16:12:24.000Z",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOblExVmlCQ3gxVk43dGJmRzR4V3VYaTB6eUJLc0N2VE9LYTU3V2JlSWtPLTVKMXZEYXQ3TXRXWkhRMFlhclFLRjVRdFNZX0F5MHRWS2ZJZnRkRjVYc2dLNnRlM211TzcwX2ZfTkFnU1phdFNVR1lSeVBVRkVZU0hnaGw2eHR2dEhWdGlrQklFaDVsSmsxSUhkMlJUR3dQaFVFMS1ETTVOSQ?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:24b52a6f9854",
+    "titulo": "Presidente Lula participa de sessão de promulgação da EC da Segurança Pública",
+    "veiculo": "Senado Federal",
+    "data": "2026-12-03T16:04:49.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNVlsT2pLMmJITFA3eDFTdXh1blJnTXJXeGpUZllGckZVWjZ0SEVZQmxKZnczMzhyakFCeWYydFl0Y3lHVEpnOHMwTURxMFNyZkZOQTM1aWh0N3ZtLXVXNkxmNmVhUkN0WGZXSnkxaGlpeG5jeDExemgtdGVjY0lhTlJGX0hzU1pxVHVvSXlWa2IxQU1qOXpzWTAyanFoT3pnaFJ1RXpmWThOdFVtbzBETzh0SFh0V3lsRTlsbWtocFVJelBGY3ZkLU9FeVZ6MjZzR2o4?oc=5",
     "origem": "google-news"
   },
   {
@@ -104,6 +120,14 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:0317a759ccab",
+    "titulo": "Lula responde 'muitas mulheres' ao ser questionado sobre indicação feminina ao STF",
+    "veiculo": "G1",
+    "data": "2026-12-03T15:25:25.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVkFKU1BmTk9FN0FtTkE4bWZtMXFQZmNzUTVxWDkyTlVxaV9mWnpHZFJ4S0VmaThlaVM5alRSZS1hdHptQ0FBV3pwQjlMVTFCZG5hVk4yOWVpVWV3NW00aVpjVXdPSkd6VHpLNTRlenozNmZlRVlYZ0oycExJNE5tdUNLY05JbVJoTXhoOVQtUVhsX3JIbERCSERjSGpzSEZNQ0tvaUpFZEZTVUNBVjRVTTF6N1h2ZTdFS2RRaDEtVXROSk92Yl8tUUVxLS12OUhV0gHfAUFVX3lxTE96N01BWkZlT2pDZGctMjEyNmlfV1V2OENMVHFwcTVibDl6ZHVUMXhSVWpBSHBFSXVndkdxYVRpY3hYMUtGcEt3TlFUZEZzTEU1TzRiSVVjRW5mV2Rld3Uwei1qamV5SENKZEhHSkFmX2R6T0FVZXdMZFpRQUJVWncydmdUUTIzdGp5anFVODlKd180eTZvWEtGbW1EX3M5a04yclMzSk1wUTE0QTVQTFhLNE9GaGVONmRyTWhMTGJwdjJNa0lVVnl4ZDRTVm81TFcydUd2SzByTTM1c3EyQjg?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:22b0680d578f",
     "titulo": "Promulgação da PEC da Segurança Pública.",
     "veiculo": "Agência Brasil",
@@ -144,6 +168,14 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:598248036016",
+    "titulo": "Congresso promulga PEC da Segurança Pública, e Lula cria ministério chefiado por Alckmin",
+    "veiculo": "Folha de S.Paulo",
+    "data": "2026-12-03T14:44:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQVgwVFVQeEh0dzVYTXIwdXZRakdGVmZiTHlQZGp3MXpoMjEtN0d0VHY2QTZ2b09OYWVFa3R5cDZsaFA4YTFXbzBHNXVCRjA2QkJGZ1NwZ0x5ajRUT0hnR1VvT2Yzc01yTWpLNllDZlJuLWNDTVJIUEQ5UW5Eb0UzVENlTE1OQ1lIbmY4NDJ4WWxhRFVEQXlvazJGWnM3UnFjYjhHNXk3UVF1NEdydEJqd3VBN2JkRkpuazhaOEo2RGZtYUlRZE5Cc2Y5YldYTFUwQmRvaHc5ODJrQQ?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:66a94bf9bb3a",
     "titulo": "O presidente Luiz Inácio Lula da Silva (PT) assinou, nesta quarta-feira (2), em cerimônia no Palácio do Planalto, um projeto de lei que cria o Processo Administrativo Antifacção no Serviço Público. A proposta busca impedir que integrantes de organizações cri",
     "veiculo": "Instagram",
@@ -181,6 +213,14 @@
     "veiculo": "X",
     "data": "2026-12-03T14:16:41.000Z",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01cTg4NEQ1RlBOZTROMENJVU5jcGpldmxJZ2pZNUZEZDE1U21VekRYcnRtMlNiYnZHM3VvakJVRFpTTUFTQnJDSWdfdTREaXhXTW1V?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:5c55a9ee91aa",
+    "titulo": "Padilha, Barchini e Mauro Vieira devem permanecer no governo Lula em 2027",
+    "veiculo": "CartaCapital",
+    "data": "2026-12-03T13:43:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT1NUT2kxdkx0bHZRV0c4d0dJZFVDUmZVZDFXbDUzYk1LMEZsYzBPWUVucjhoRDByYjJ5TUNTUjQyaE4yRFJ4U19rTkZId0VVamxPdV9COEE3bEhJLVc3RUdUV0FxaUo3MVFvcHV0WTZhOG5HQXZRQ2ktSnBrcEx6RUUwYUN3Vl80XzljUkR2U3piNjRUUUhIY3RnNEtHNUJxbW9URjhpa0ExOGdxc2FSbGFIN3k?oc=5",
     "origem": "google-news"
   },
   {
