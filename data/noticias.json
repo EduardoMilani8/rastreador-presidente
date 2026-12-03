@@ -1,5 +1,21 @@
 [
   {
+    "id": "google-news:12a1bfaef193",
+    "titulo": "Com novo ajuste fiscal, Lula mostra que não vai cortar direitos da classe trabalhadora, avalia analista político",
+    "veiculo": "Brasil de Fato",
+    "data": "2026-12-03T21:07:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOVBlamZCUzJTczRPeHMtVnhlTHliNFpGYVVfc2J1TWZtOGhDdkpkeHdkcEpxZjVhQW4zSVJpVVJ6NkxJM2tuaXNhMGZ5ZEVoRV9KLVdTZGFVaklvQUxQR3RqNzhWaERtbVJMTnViNHp0MGo1aHVUaHZvUC1DdmJydm9rSldFSFphM2JGOTE0T0dsSkEyVUw4eU5FMEhiYmV3Z0xXdkRSYkZUVEV1TGc2eG95ZnZiQlVyUXExaWJkUzlsTGpNaHBIQjc5TzkwUVFoRWYtYnhGVENGQ21UbW9QYXplTU03UjVibHc?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:dcc1ddce0d3e",
+    "titulo": "Lula vai ao Uruguai para cúpula do Mercosul em meio a tensão com Milei",
+    "veiculo": "CartaCapital",
+    "data": "2026-12-03T20:36:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT19tY0RYVzQySUZ2VXNTUUNkZ2VhWEVwMGRvdGJYX041Q3kxNEtaeTRMXzgxdHh0WGc3SU1RVkpQVnFMT3RiZlFPSERZUGNicWZDRENkTFpqaF9jbTl3YWk2bHpPVDZINjA3RlFUSkhMblh4eUVpUVBtYVA4dDgxdWNRcEN1U21PRGxVUXNHN3RTZ3d6eHFZREFoeTdIclRoempDaHItdHdxMzB2QW1ocVpR?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:33ed8e1ef01a",
     "titulo": "Lula prepara convite para Kassab no Ministério das Cidades, e PSD terá dois cargos no primeiro escalão",
     "veiculo": "Folha de S.Paulo",
@@ -77,6 +93,14 @@
     "veiculo": "Folha de S.Paulo",
     "data": "2026-12-03T18:10:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUFVtcS1KR1hJbUZuQnJxMVVaaVYtSXJVckRrcnkyZDVtVmNFaTBmcXFWaUxZOWhXU2FPMEdrQUk3MU1XU2p5YTB1bFJuZEtaZFRvRWNGUDZHRVR2Mk1EMXNlQmxzcnZleDMwNjN0ZVJBTmF2NzE3NkRpaTVjSm54LUdpbjBkMXh1SFkwd3B2eXVBVEJVb243TkNXLUNXM2U2Nnc1LTY3ZTMteUhmTzZ1NFlmcWh2OE9Fb3NCdGpsdWo0bHBFLWZuYnZyTWNyd3hqZFNFLWRQbFV1QQ?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:cf1d62f0ddbf",
+    "titulo": "Lula solta \"Vai, Corinthians\" antes da promulgação da PEC da Segurança Pública",
+    "veiculo": "Congresso em Foco",
+    "data": "2026-12-03T18:06:06.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYUJSWEMyMFdDT2ZNTEVtZlowMHZKUi01OTdDWXZhSk93bnhCcVR1ZTVQSC1Sbm5pbWtsMGt6LVRLY0xYVzhwUTR4ZGNHd0h2TzhhS0Mwdkd3Q3lZTG40SExDY2RaUUxuZzY0RlZQYzFUcTRWTzhxV2o2V01tZHU0R0psQ2dUUGFmeURITno2UnZxYk9yTk52aXNyY1IyUEZpU0s5OGwxZGxuNi1YZGcwWjIwMy1LNUJl?oc=5",
     "origem": "google-news"
   },
   {
@@ -885,6 +909,14 @@
     "veiculo": "O GLOBO",
     "data": "2026-12-02T20:37:32.000Z",
     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPODJ1LTJBaXlnV2QtZmRSYWp0WC1OR0Z2YzMwM0NReDlsWmtESEp1Ri1ieHVaQ2hpQkluUm4xNjg2dzh0Z1Y3aVQ1RlMtbURyWjgtNUFvVmcwZm9hVHQ1bnd5YmcyVmxQS2dOUHVBcy1ZWGVrdU11aWFMNjREd2cwdk5IalV0TmRYWnVQMjh5SGR0VDYxaXBCbDNIeEZyTV9BYl9ZZkp4dkJKdHI4ZVFSYkxLZEJvT1ZBWWFmSWo4WjY4Vkk3eE9SUEFSb3JwUFRNZ3V6aXFqR2NQNGk0MlJqRF9qMWdOOXJpdGp6WE1NMjLSAf8BQVVfeXFMUHhYd3M3RjN1dUFWWlozdVFFRkNLMUQtOFZMSVdSRWFRMWhuRkNkTkZTb2E5dDl6VEc1NmJOTUVlTlZxVlNPR3EyTktvOF9WaWcwcTNlY1NtNnlxYlFEX0dKZnlqNTVPNV9jNjE1RmVjZHZaNW5nSmVDeUlOUkZINHAtRTJmTFg4SnhQSzhralBqS2RTRUFXNVd0VkVPVl83cDNyYV9NMHptV085ckRtZC00RV9Tdl9lUkgya09iRlFQRmlTVjNwYnhFOFZ6MzVMd2pKNVl4OHhLNlNiTWNqSWhHQ2QyYnBYdElCMmd2LUNfMFFxbExidmdscElLU2o4?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:53503f9213c6",
+    "titulo": "Lula escolhe Rui Costa para comandar Ministério de Minas e Energia",
+    "veiculo": "Estadão",
+    "data": "2026-12-02T20:18:35.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNXk0NGRFNldFUXFzdzFUQXJ6YVlES2hmVi15NkRNbnA5TWllVkVzQWp3VnJCUFZRQ05xZE1wNjV3Vm1DcVRabEJMdENNTy1zS3BDM3d4MFU3UHN5Y2xlMEswamZmZDd2Q25HcVFlTjB5cEpySjVCSTBKRGlFdUYyQTJzb0pwVWx6VkFvMkZ3TGM5cWpqdjhSQnRxdWhVdndXWGZvYkV30gGrAUFVX3lxTFBiMktmZDU3TG5vQUVPVHVtcXc3U1M1RGZtX285QWdYU2pOVGI1S3hGNGhramFNRy1iVDNqME9tODY0NWs5Z1NZMlFKT1loeUtKZGE1QkR5WHJQWnZ4WHV5bGEwNjJvcWVzQ0ZjOTFER3A4c01HX0k4NDZrVmUwY1V6ZmpkQU95YXlhMURDWkZnYm9wQjlHZ01HRVZrM3UyY19UcEhmdmZteUxKTQ?oc=5",
     "origem": "google-news"
   },
   {
