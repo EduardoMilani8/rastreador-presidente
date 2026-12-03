@@ -1,5 +1,21 @@
 [
   {
+    "id": "google-news:89d4f60eefd5",
+    "titulo": "Sem nome para o STF, Lula pausa o jogo",
+    "veiculo": "O GLOBO",
+    "data": "2026-12-03T03:05:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWS10YVA3TGVRRC1HSDNMMVRlSG40eTlmMVp0aGFUSGFMNWtDMlBmTktLZHRCOHZvTjBWQ0ZRaUY3TkFCQXREZHRJZ2hleTloNzBmYVdWZTdSazlUeFBxa2Q0elJBNGdxZVJsV1dSMkR3SF9BdlNiZ2xHOWpiU1F3c2ZFVFJfaTBaUldwREhFSFUwbV83MlpWeEF0ZjVteUxRUzllangydDIwQdIBuAFBVV95cUxOeGFHUTBrV3VQcHBsSm1pQnQyMU5rSEtaZ3RLYWNGQXZQYkJIRHE3dnlBTHBJRXd5b2tnUURURWVfblFueUtUdkZvN184VjEwbzA4ZjlVODdfbXZsT0ZSNlpabFpRQnFqd25aaEpHQXFPd2dGRnFleG1hQVVhZnp0aFFVSkdhVFZqUXctak5KdDFJSVNmSUJndW05Q3Q1c0pyUmVCMVN4XzFKVUxENEgxZ2c5QnY5OHRC?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:02b5dfecec9a",
+    "titulo": "Em Cúpula do Mercosul, Brasil deve cobrar de parceiros compromisso com negociações em bloco",
+    "veiculo": "G1",
+    "data": "2026-12-03T03:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcGkyOHdEbU0zdDdaYVJMb2NucmdmOTRyUEh3WnRsUXZJbnpxU1R0RDBkV3hTOXpXNVJkTGxuLTg1bnZlTVRIT09sc2VnMDNOSXVETVpuU3Q2bnoyR3dJRGk4a0o3aU0zanlHTEJQV1d1VDdSNEt2NE84WTk1MlZlZGRmZk9zSlZQNVRaTDhtcHpTYm5QY3l6c1JyLUdzVS1KNXU1S1I2YTI0elVSaUlzTUpQa2Q1TUdmYS1RNmxidzBBMzRJcGtmVTlUR0o1TmFabGR2ZDZraUpCSWVpY0HSAewBQVVfeXFMTXZycFZReHUtU2Z4Q3RkT0J5azBrb05iNzg0WFNHb3p0TE5SVGRHeXZjVzBYM2VOX0xISWpMaktmVDdneFY4d3lTbjNkUzZCNGFfVzk2UTI3SmlwdzExWTg1QXhNYm9IUmh0WEJqdmIxS0lrVzFJMlotRWU5OHJwVlVyWWxnWmxZcTg0WktybG0yYk42QkRYRkY2eXJMdjU5WkgwaG9CTVM2V0pTMTIyd2FxakdNcHhORWNnUklrcnZZNEs2dVBqZGRZTFlya3d6SmQwaG4yR0J1MGNPZ1FCaHhVMWRQQW1iLWJFUl8?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:ac9be85ab27f",
     "titulo": "Lula assina PL que visa impedir acesso de facções a recursos públicos",
     "veiculo": "Agência Brasil",
@@ -24,6 +40,14 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:61142c410c79",
+    "titulo": "Mercosul: presidentes dos 5 países integrantes se reúnem em meio a incertezas e desafios para a unidade do bloco",
+    "veiculo": "G1",
+    "data": "2026-12-02T23:31:38.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNNThkMlJDWGZDaHpuTlFjLXFlbGh4Uk1laUZ6MGx1OWpfRC1KeEtHT0JjemxTTDFDMXE2Y01KeVR3UjRwUG81dnRKQmotYUtQRl85RU9XRDVjXzhENGJTQTRZZmR4dzh6NkdqN1UwRFVmQ1B6TlRsbEZER3NLLXJCUWYzQTFsMGRtN3ZFcGFGU2Q0N3VxTXRyMjFYbUE3UHRfcUNvRHZVVk9lRDBWZXFIVmRQUHh6NFhKREtPbXhFVnBCekNvX0MzNmpyOHVPeGdxZ3ZzeXFidkx1QzU5ZWxNY1pTU1BzSVpDX2pyYk5maE5xMmlhZ0ZaT0ZXX2hEcEc5LUFv0gGSAkFVX3lxTE50ZE1FYkxabGJjYmlnNjFMWWtDLURnVnlFWjJsRENVTDdEREZhT2Y3aFIyQmVNbklqQzZLaUVQSnlqM0liWFIzWVFWdlR1anR3aG9mWkxFbE8yUjgtMDRGcnBJeFJQRHAxbUM4eVZ1bHhyQXNZcmlnRGVDeWp6QWM3d2VjSkpZSmxIVVpUa1ppZ0Z5WC01ZlA3ajBTek1NWmpJMEFyRmROQjZTeUVheThKVllDQzMyUldUdnBNd3ZDdVFxTk4yNnlVR1dITUZoclRzVjl5eUJGbThuakw5eTBxczhxdEdNb2JzMWJIbmUzdzZsdjJQblVEaG93SmJKby1JN2gtNlhRbzdvNlB1SlpQdlE?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:29d50026e1aa",
     "titulo": "Lula se reúne com Motta, Alcolumbre e líderes do governo para debater medidas fiscais",
     "veiculo": "CartaCapital",
@@ -40,6 +64,14 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:565a917e5345",
+    "titulo": "Bancada do MDB no Senado fecha apoio unânime a Renan Filho para Ministério dos Transportes",
+    "veiculo": "G1",
+    "data": "2026-12-02T22:28:18.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNeFNINTVVdGV6cDI1V0hMMFk5VVk3emZ6Y2E2RHJqX3RPQzJndklXbmxrRVpFaGxZd0ItOVo2Y21TQl9zcVV0Nm1aQm9LVnpid245ZWtqanIzQ1B6d0Y1TXVWSXd6VUpOc0hEeVc4eFc2WTAxWUlIMGcxNHNuX09VYnRKc1ZyZ3VURXpSQm8xMnE2Y0IxbDJka0RrODVPVEVVcm1WOTdOWXRKcVBocUVXSkdVMUYyN3FTaFhHdU9NUUdTS29xUVRWcTlJY1FEVXpRNVZ5QVliNGN6dUJONDRYUXloV0RlUkRaRDQzSVUtSHhZdy10ZmFn0gGGAkFVX3lxTE5GUmRjQ0hhOVBiNHY1M2x0UnZZVU9vV01fY1NjWUczbXpYNzJDYTNPMDJMMFRyYWtzME5rd19sT2Z4cG1JOG9BNXdubVJab0ZCSUUxeTBPUHJMcXVHRzJ4OWxJVmVCUExCLVN2cVA4LXJaZWdoeVNZZmZjQnRRRy1YQy1tejJBYmhqMmV2TUNEcUxiaVB6N3pzaVQyVUd4TWlIZWdmZU1sWVBYc3J3eV9OV3VhU1lnNlllUHRqeFhuM1poT0o5bllFRnB6Z0huSnVsQ21XNHlma2hET1VyNjh4NFRWTTlqUDVxcXhJbF9zcFFSQ1hyRFJOeDdzSmVYWEc2T0FadkE?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:845eb4e9db2b",
     "titulo": "Lula vai reforçar atuação conjunta no Mercosul e se reunirá com o novo presidente do Paraguai",
     "veiculo": "Brasil de Fato",
@@ -53,6 +85,14 @@
     "veiculo": "Partido dos Trabalhadores",
     "data": "2026-12-02T22:18:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWUF5a1F5djd5b0s0OUtmLWE4VmJ4d3NTa05nb25MajBJdHFuUEVCbVJYaUVUV2tQaHlIVFBFMjlRVlZsMi1IU1ZiaVhYOUt1YkRSUWh5QWpzN1M0TUJqV1E2bHFRMmU3OHRQSTMtTzVwNGEyM1lPR0JiRTJ0LVhRbHBBUGVUTkpjVVdpVEQwNU9aQl91cWx5dldQZ0pxdU1hMWxoZNIBrAFBVV95cUxPYnVLY3VRMW54Mngxc1B1WTB6MVlPb1N0cTVqcFFUS0RfOU5pUW5hYXJReXZRdTU1TVcwM0U4Yzd4MmRkQUNTUURoZU90UkR5S2RieE5mRXh6SlJQZTdGeXpwQTFkcHhvN1VabTdNWjdMNE1nX1FLZmhwdG54cGozMXlwWW1hTE5LZl85Rk1PdXJBUUZkTVRfNG1uM25ISVdGcXNsZjVWTWpzQnVu?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:dab53f3a2573",
+    "titulo": "Justiça determina que OAS pague R$ 1,5 milhão a Lula após leiloar triplex do Guarujá",
+    "veiculo": "Valor Econômico",
+    "data": "2026-12-02T22:13:06.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZEdvSEhmNE1GcENaeHluemxzbTQ1U2pwS0RVUFN6THVPay02YWd4ajZubEJIM3dGVnJ3eDkxUXJTY2VjR012bGF5Q2trT0N6Z1NMc0JGVk1yTF9SYzY4Wm8zbnhldHFRMUlnbkctUVB1T192ZzVSRnJkTDF3WlE2VnBFNnpVbUV2ZW9TUkxUQVJqV0JFdUpQQTJXSGhnWllqZHNOUmVORzhPZmx3aW9yNjRmNGZEQ0tHVXpaMXFJTTBaMHY4VUI3WVlMTVdyTkUybGfSAeABQVVfeXFMTktzQTVfMGp4d3haeFo2d2Z6WTQyeWZiZEE5TXVsTnNWZXVZdFJ3RmJhazBlbmlaSm81cUtXNHpKYTJkWmhYelFraTJZR3FvMzVsU1MyelZsZWk3dGlGazJFVGdReEpocmNmNG5NUzkzcFFDZVlWMjZ2c1Y2R3hvQ1g5QVUwYzd0QmJGbFVVMTR1QVFiRS03bnpLWnczRjFiR3BmSFdHZ2hfMkpBNllTbGtCZ3FsTlI1LXpVWTQwaWRsM2ktQlJmcEpNR1g5QUFkcFpRdWdwSG4xY285cHA3akI?oc=5",
     "origem": "google-news"
   },
   {
@@ -280,6 +320,14 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:08782255ec8a",
+    "titulo": "Lula não disse que mulheres e negros são incompetentes",
+    "veiculo": "Agência Lupa",
+    "data": "2026-12-02T16:50:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZHh4ZUNseWVzVzdad1gzNEpIS25WbnhaczNDNGNWSmFRRkNBcGdHRDE3eS1MeGRQUlV1QXhqZkJXVHVQSy1sNG0zclVIbW5tWm15cUUxZjdjNUxyTXhWTjZIREtPd2xmX1hKSWxMUHpER3NXdy1qaG14eUxsSzVLeHFkeXFlZ25IUlJUV1dKV2M3d2x4QUVnWmtNbFJFeHJBTHYzak1qMjhzZw?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:fd38898bd043",
     "titulo": "Lula deve receber Rueda para acertar ministérios",
     "veiculo": "CNN Brasil",
@@ -341,6 +389,14 @@
     "veiculo": "G1",
     "data": "2026-12-02T15:28:20.000Z",
     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN01vbXEzNjB5RWFDT2I4WGtiRGxZMUtIT3FNWGlLUUp0NFNvNlgyWVNpaEZaMkFuWC1WaVpnUGNNNmJDZldITEVDai1UMXRFdEJYY1k5QkZEOVlFdWwtbUxzN2RRdnRhSUJISHJRSW9GZ2M4UmJjTXctUG4xWFE4X3gwZDBTLXFGTS1nNzBWbUVmTmR2MGlIdlZJdm40MFJFejBRaGItS1pjXzEta0dTd21yLU90Q0RDaHF0M21JM0Jvc1Z1Tnk0WDh6SXp2ZU9NNktZMXBlY2FKLUEyNDBrLTFudkhvMEVIX1NqUlViaXdLSktiWFHSAYQCQVVfeXFMUDhKQklqVzRVcTE5YVMxcU9uTDc5MjlzMzFFQkZ5NEJzM29LS3RUVWRpZ0FBZmhfNnVPZmQtQ3BPRVZ6ZkN4aGxaM24ySkVWa0IyTW81ZW9BaHd0NW1zdTQtN1U4MW9fWDREdTkwQTl2RWtsekxoWElIYXdteUZEaTZYeXZ6OFF2TUs4azZzMTRsYWItd0VrN0QyRzNiam1Jell3SHczaFcyanU4MjRENFZCX1pYOWY5Z1JfM2ZPdUdoYlRKb25sM0FlRlNNNGc2NkdodGlyTUY4OEVtWVg0Y0UtN2JoV1QxM200a2tiZFBCczlmN0Fhekt4cC1YYmpZU3FhR2Q?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:40254b978fdc",
+    "titulo": "Justiça manda bloquear R$ 1,5 milhão de tríplex no Guarujá para pagar Lula",
+    "veiculo": "UOL Notícias",
+    "data": "2026-12-02T15:21:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONG1UUkNnS3FmR1BsYndJcmpTOXFHbmRzVTUzZGdHYlVoNGRCV1VRTmhOZGhJX0hLUG9qN1c3a3FxT0h0cHg3RGtxNFI4MUdPNHN3VHJxcG14ZHVhdFNLbDZwaWEwT1hOY2JIUl9wb3hlaU5sZzNMWFFYb3ozWl93UGNMalBoU2ZWR0tIMkNVZjFsUjQwdjdLeWp2STQ?oc=5",
     "origem": "google-news"
   },
   {
@@ -421,6 +477,14 @@
     "veiculo": "G1",
     "data": "2026-12-02T12:43:19.000Z",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPenRBbjRnaFE1R0dXM2EzOUUyWUV4bG8yY29xWGtReHJqRnU3LV9YTHBzSzFyX0xSQWtZVFlsT1JLVDdSQUhSQ0tzYVhQWExkTDk2Qk5OSmFOY2tlUFcxa0g1TS1jdkhQUGNDM0lKc3NTYlBYdDY2UlVrcHRDYlZhZUttZVowdFZYNzI5Z0ZST1pRdGZndTI4OHFGc2tkZ9IBrAFBVV95cUxNNE9QMVlJdWUwY3FLLXh4ekk0Yi1jSE1zQUNub3JyMG1fODNjUW4xS21VMXhNV1dnY2ZvcW9nbDd6UERpTW5lRGxyUmdmNWd0N0dDRGFNUE85WmVCM3JSNTFWTWhEaWwtRXJwZERMZ04tQjNYUmpzZjJVQ2x4eVloRmw5aHJlLVVjdFBrX0FwS3RmNS03U0ZxTXl3bk9oZXRpeVB6Um5DOTdCR0Z5?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:47a772854d93",
+    "titulo": "'Tombo do PIB' já era esperado por Lula e pesou na escolha de Trabuco para Fazenda",
+    "veiculo": "G1",
+    "data": "2026-12-02T12:37:07.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNlo3b1lwNGdrRXRwd3U1ZkE0c2dJcWJveFUzVW9NTkt1RVdXUVR0X1JZZ3RVYW9qNXpjMlFKQ2pnNmhPbTRNY3ptSjJ4cFd0UXI5M3ZvdkRya0lrZnJ4MU11aWZkNVcyalFFSy1MQXFUYjlyV3RjNFZjOGVFR3dBekFaemV5N0pTenVnc3p3Vi1FUW5yZ3hJTm45RDJtYlpBTkZTUVMzLWtmR3BPb2JxQ0pzYlJTNUpJRWdnbURUQnVLa3p1U0dpZkVvS3owa0Jwd0RDU0k3eVhLanlNaDdFd9IB7wFBVV95cUxQMUUxaFdFUWEwaGpwSnpUdndMemt6cnV0dUtQX18wNFp1TUEtWmFMZmdVaDJFeGFpVUE3eGJCajRKclRpelBqdTNxM2RoRmNZZDFkUHpTR1BLMjNKMk9pQUNQY0wyVzl2Y1EwVTNkWkdZaFB4QlpfZTVuYkFFN0d2QW1TSXExOFozc2haWHJPc05kaFR4VjFDb2kxbjZtZkdpX1VuN1ROME9wRU1hTGpuR0tSelRFWnU4T0I0c3VTWUt6ZFYydnlBZTJJcXV1UUlZT2NFSkg1YVRzYVRyYUN2UzZUWnNZamNFNTNDbDhyTQ?oc=5",
     "origem": "google-news"
   },
   {
