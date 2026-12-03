@@ -1,5 +1,21 @@
 [
   {
+    "id": "google-news:2a5437ca3579",
+    "titulo": "Gazeta de Limeira",
+    "veiculo": "Gazeta de Limeira",
+    "data": "2026-12-03T18:35:30.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZHJaT2Q0dllQNm5MNElUcWFMUFp5V0hFUlQtSF9IZHNVd2xzbmZPOWdPdVJzVTh4THZLQmd4VU9zYjVkb1AtVmRMQ2xFdWFtNlBFaHFSdW81T1ZfQXJvX2tySHlfLU1pcHlvSllNNW9LSTVyWU5VR1ZCeUJMcTBYODI0WndpcTlIQ0hreHpRRW5nZGwxSHA2dDBNRnRXNVFFQ0JJNjVGTklZZDduZE45cE1Ma1JjaF9tZFR4OXc5WDJCZjR6WG9EV0JteVljcEdkSmR2aWNubw?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:00e32a9ff28b",
+    "titulo": "Lula embarca para Montevidéu nesta tarde para 69ª Cúpula do Mercosul",
+    "veiculo": "Agência Brasil",
+    "data": "2026-12-03T18:26:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWUxlSXVGb0ZncWVGVjlzNFEzMmFUZkx6Smw2TF9oeVBDSGNEQTVIbmhIZjg3eHM5dUVQT2IzMzlCZFdLQ2VhU3h6Mk56ZzRmZTQxT1EwUUx2Tk0zVGdGQ3BLS1djT1NVZk41S1FfMUYwZlJzakVNR3pvQ2s4VldXd0lLQ1NFenUzeXdrR0N1elVHMUZmNndSVWgyZVVmZUZuQWVieFZTYTZqNjgtcHE2bm9QRWkxczNvV0NDaXNQOWpIOW9YQlFuSTJDaw?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:70a7216719fb",
     "titulo": "Lula Diz Que Deve Anunciar Novos Ministros na Próxima Semana",
     "veiculo": "Forbes Brasil",
@@ -237,6 +253,14 @@
     "veiculo": "CNN Brasil",
     "data": "2026-12-03T15:07:03.000Z",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUEl3Y193THNTeUNLdTJYTmRjM1J4WGlrWEhldUJVWEE1SDZNM29QQVJGeHNVMGQ4Z0NnNjZpcjBQakpZSVljZmtHeE41c01pMFl6cmMyYnhsUHpURlBZU083dFI0TTBvZnJ1OHNka1pSa25uYUR4aDMzNWRUa05EbF9KaGpJQjk3Tm1wU0ZaNmdwdzJ2angyeXpWNDNHLWp0cExFOVAwdE5iNURSTWc?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:9402036d8aaa",
+    "titulo": "O Congresso Nacional promulgou, nesta quinta-feira (3), a PEC da Segurança Pública, com a presença do presidente Lula (PT) e do vice-presidente Geraldo Alckmin (PSB), indicado para assumir o futuro ministério da Segurança Pública. A criação da pasta f",
+    "veiculo": "Instagram",
+    "data": "2026-12-03T14:56:16.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hYmVmMTROLTBVTzk3ZTJocGl0ZnZkZ1duTXVpUktSLTROSDNQTEd5VDQxLTdQZ2VCQ00xd1BwT0dMc3dfcW9Db181LW5VaHVtYVE?oc=5",
     "origem": "google-news"
   },
   {
