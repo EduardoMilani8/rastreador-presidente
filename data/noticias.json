@@ -1,5 +1,21 @@
 [
   {
+    "id": "google-news:f55fcfd27c35",
+    "titulo": "Silveira diz que não foi comunicado pelo presidente Lula sobre saída de ministério",
+    "veiculo": "Times Brasil | CNBC",
+    "data": "2026-12-03T23:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNEthdUZMN25iSFNEMVYwZUkyVFlzSzIwMFZSOFYxc2NxWlZ0dG81YmNBekZCQVdOOXJMV3pTLUFnNXdjX1YzQUxYV1h4VkV4cEJPVWZLa1Jneldhd1lHYllqbGJSM1gwcVZLUndZS3A0ODAtaEtIWFAwZWRUd1VPYU9DTjRYTWtQaXVqVkVrMHl5YWV5Mjh1RXVIQXctOEJUN3NaTUpLWnZvMS1pMGwteDN2Y2NpcTBR?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:298977149f20",
+    "titulo": "Planalto: Lula não cogitou submeter gastos com educação e saúde ao teto do arcabouço",
+    "veiculo": "InfoMoney",
+    "data": "2026-12-03T22:12:23.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOczRQRGRGRGFtXzhmc3FjdjBOLVZrRS1SOVByRTZIdUQ3R2VNRXJtNXhhNjNyaXlNOWVPRnVlN0RTUUdXUFNJM0VGaUJEV3JGYm1Lc2V0ejhQLXBKQVc0UHdBd2RTeDZhdUpPV1BOV1dNVktzTVhnazc3Z05YT1lRYUNGTjVxbGs0SjN5XzV6RmtpVFdiNGJOVGhhQ3R6Q0RtaHNsTHBUNW1nV19DRjNJVWdQelV6aWRFVW5QbXRkQdIBxAFBVV95cUxPemJ1MHBQdTJFSnB5SUtVX1VzN2xPSThXWmdZaFZ0MnFaT0hpSVdZNXlOQmhIS0FCczRtc2VBRlRSbzZ5dDI1WTAtdndmWkE3X0lHeWFtZHB6Y2NSMV9YRklvZXdLWldaVlVEenZjQW5pUjliaExKdGprdDktNlFWci0ybkdTTVB5WUVaR05mTC1MajBYRlFPX2tSLW1rSTlnM1VQMU1vXzQyX001NXk1ZEd1WTFUZlJtVHB5YjFGZHhZWnlt?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:94ef62dc9738",
     "titulo": "Lula barrou mudanças nos pisos de saúde e educação em pacote fiscal",
     "veiculo": "O GLOBO",
@@ -200,6 +216,14 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:2c39c52d7b25",
+    "titulo": "Lula assina MP que cria Ministério da Segurança Pública ao fim de sessão que promulgou PEC",
+    "veiculo": "TVT News",
+    "data": "2026-12-03T17:12:43.000Z",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5U0lVM1JQanRibkstZXJNYi1WRnozLUVQUXlyNnUtTVVjYVQ1aTA2cWJhaFo4VVY2ZE90N0dwYnVfNTV4STVERUJKYTg3Q2NrbWV5S2M5QjEtRGNnRElfLXdhQkJZQlhQWTc5b1ZUVHZxNHpIWmlrN2VWQQ?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:09adef03f018",
     "titulo": "Lula diz que vai começar a escolher ministros na próxima semana",
     "veiculo": "Agência iNFRA",
@@ -213,6 +237,14 @@
     "veiculo": "Agência Brasil",
     "data": "2026-12-03T17:01:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc2tPTzlWR0RHSk42R25DVWxYOWV6ZWxFejhwUy1QWEhLY0dlV0E0bld1RmJOWVlhTFdRMTZLeU55RzhKMGsxNWtrMnV3dlR2ZXB6OHRIbS1LQVZ4QjNKeXhPOWNPelpVOUNKY29IMTZpc3VjWUd6VG9JeWRLaHZaLWxEcHNzSWJVbjlUTzdXWVI4b2U4dWlfRjJpa19BTF9MLWpMVW5QVmFrclZhdVlfT0pjWUxBaGpPX0tadVdoZC1qSW1zT0JKblBDQnJOOG11emlIX0dnRXQtVnFicVhlaA?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:e726ad15260c",
+    "titulo": "Congresso promulga PEC da Segurança",
+    "veiculo": "CONTEE",
+    "data": "2026-12-03T16:59:47.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1la2QzRXVyZWRGUW1VY3hUbXR5dEx3YmVZR0hxYXFRcFlTM0pxektrYkszOTgyeXliYjd6UHdoTGRuU1ROX19zV2pkZUVmbFR2cmpYdTdMLVExZTRmd0JfWDdiX0hyZ05rbFE?oc=5",
     "origem": "google-news"
   },
   {
@@ -477,6 +509,14 @@
     "veiculo": "Instagram",
     "data": "2026-12-03T14:56:16.000Z",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hYmVmMTROLTBVTzk3ZTJocGl0ZnZkZ1duTXVpUktSLTROSDNQTEd5VDQxLTdQZ2VCQ00xd1BwT0dMc3dfcW9Db181LW5VaHVtYVE?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:114b8543a285",
+    "titulo": "Com Lula e Alckmin, Congresso Nacional promulga PEC da Segurança Pública",
+    "veiculo": "Band",
+    "data": "2026-12-03T14:51:46.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbE45NW5sLTlmTjNzeEdwSndWQUhacTNTWV9PMExmOTBMMnRpQ2lZUGxjdmx5QXdBTUppS184SFN2QUhYbmR3XzFzcTNXTlltbEJ6YjBCSUdiTXBHMkYzdlFjbkYzNmgxRVppR3VFODM1clZ0cmE4WGhaS3dMYVF1UXV5eU4yOVJyRzRsZk5fRm9OUDFneE1kMm8wNFNpSkNNZ2MtLVRkTHdqVy1KQk5J?oc=5",
     "origem": "google-news"
   },
   {
