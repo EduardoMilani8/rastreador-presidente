@@ -1,5 +1,21 @@
 [
   {
+    "id": "google-news:33ed8e1ef01a",
+    "titulo": "Lula prepara convite para Kassab no Ministério das Cidades, e PSD terá dois cargos no primeiro escalão",
+    "veiculo": "Folha de S.Paulo",
+    "data": "2026-12-03T20:27:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONEtEOXhNQ1VSV3RXbURBZUt5ZkM4S1lRYjVuY2hwUlZwMVFDRmdVSW9NWXBFcmd6YThTVW5VMndIRzIzdEptVm9naXIzMTdTNUlxbVh5SUg1ankxeW56VVlOOWpZeno4VXctdWZNYTJvNkNvM29HT0FrYTF5clVHSUhuMG0ycFBCMnI0clpReF9JSnRZTWZEOERuZk1kQ3pkcUpSOXI3cG96ajBBNUJqenF1QkM1b0JOd2FpOTl4aVpQbG00RUNYRWhOWl9lSW96eFgxZTVVX1FXWEtJbTZLM0RrZGJpdw?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:2b17193df70b",
+    "titulo": "Lula diz que indicará ‘muitas mulheres’ ao ser questionado sobre ministra no STF",
+    "veiculo": "ICL Notícias",
+    "data": "2026-12-03T20:21:11.000Z",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lN21PeHp3R1JQbTdOd0ZqdmtEc25vRWppbGFlWXFsNG5aXzJiakkzR1lqS29lUXFHdGFvQnI2X1ZqajBIcEpzcFRGa1RKaERxX2ZwTTcyem9sRWxYYWpmQ19kMXFhTU1hMldZSXdMRTBhSE5EZC04bGR5bw?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:d24340cf9912",
     "titulo": "Mesmo com alta demanda, Lula congela imposto para aluguel de avião em 2027",
     "veiculo": "UOL Economia",
@@ -13,6 +29,22 @@
     "veiculo": "Assufrgs",
     "data": "2026-12-03T19:40:20.000Z",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUk50QkViWkhCaFYyYUdjZXBOMWptVGdlWnk2M3ZsSDkyamdmbTZTUlFWYmUwNlZJTkNab29MVEVpbTlfYVF5dmZ6azZYY1NVaTk2TkpxSjJLSS14bms0S2JnWl9zNWRwbUVhbHlMWWhWRGtUT0ZXVUJpbzlVbTNiOGhtUHlINEJpelp4Q0lKaVBxcVV6X1dUMVNhWm50SU1rU2FHSHg4VXZ0MTJ0WVR3bmt3dlRwa28yTUc5Wg?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:7f8a5b3aa26c",
+    "titulo": "MP assinada por Lula inclui secretarias e PF no Ministério da Segurança",
+    "veiculo": "CNN Brasil",
+    "data": "2026-12-03T19:37:43.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVdzUm1ETF9xV3RaYXpsM2FQbTN6ZmdtblZXQ3BmM01OREhRRnpUb25ybllGQ0o3RHhNbmMwUkRiTklwM1hmOFJ4WS1jcDQ5UEp4S1h4SUQ5d0FZLUtTUTl2X3M3YVlkUDJxLUxQQTRyR25xNHU2YjlNU1VMRGZ0MmZmR19nOUVZRk1uYU12WkQzVTdsVVV6VUh4WGtFenEzMGlvTHlXREsxWWhoU3VN?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:a1474de2d81b",
+    "titulo": "Lula acionou Justiça para receber dinheiro de outro apartamento, e não do tríplex da Lava Jato",
+    "veiculo": "Aos Fatos",
+    "data": "2026-12-03T19:33:38.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOG5uTENMNzFaM0hHcTE5TDY5aXo4Y1NDVTBNVW1wSGdrRjNudnFoYXlxUmF0SnBNNzlSMGVlTGtVR2t1eEtOdXFOTUpmOG1VZEwzSFhwYXJSQ2EtVEhqM1hvMmFBNjhDbkNlQkk4ZUlBYzJhYzJyaGQ4Y1kzTlRnVU9fVlh6bGJjNlJrekc0cnBrQnRCbV9fX0ZacmNoU1lGWFdWLW1QbEpfb2ItRUxEdjdYZXBMRjlKd0k0anItZ3REbXdkUjh3?oc=5",
     "origem": "google-news"
   },
   {
@@ -53,6 +85,14 @@
     "veiculo": "Forbes Brasil",
     "data": "2026-12-03T18:05:50.000Z",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRjNfSkIxRDVpUXNhTkV1RVlCR2xBVkUwSVZ6T2ZjcEotZzcySmIzbWRxbGNwRW9uTWlQS3BjYWNMcUhtZXM2SlhOQVdmZi1IalZGNHFDeHp1RzV1eVBFWjM3alh0R0ljdWVDdTc2MVB2WWZTQzdrVXdYSHN0M3M2bUhHX2JHRkk5bzNsYTJvSjM4YlpGOWhWaDNDUFpxZw?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:d82e07cc955b",
+    "titulo": "Painel: Lula elogia relatório do PL das big techs e Motta conta votos para aprovar projeto",
+    "veiculo": "Folha de S.Paulo",
+    "data": "2026-12-03T17:39:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb25RN3VjelRWVm85WEU2dXdhajkzQTBSZjZOUjQ4eEFNaGxkRUlmTlowM21sbC1JQ3ZISFVkbW9BNEs0Y2s1aWhyRVQ2VU5HWU5BUkNxdmlubWZqNU1yemRoM1ZfUXRvTUEtNWpFNGlDV1FQWVhJOFcwcUExek1GaXNyOXNuWFlSWEYtMlFra0szZ2hwSzhpckpQYzlLVUhKYU0wc1l2WlFYSkxMaWhOc0hVbE5NbnVNM2stSG5VOTRhWkFEdHYwLVBmN0luV2MwdEJ1b1pES28?oc=5",
     "origem": "google-news"
   },
   {
@@ -117,6 +157,14 @@
     "veiculo": "Alma Preta Jornalismo",
     "data": "2026-12-03T16:49:32.000Z",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQU0wYm94VENJbGpkdGNIaFZCaHlld0tsMnJpLTQ2YkJHTVdRclNHYmJMdHR6YmlVUkRSbFhTM3BVbzk0Y2JkWHc1MmtZaFAyaGdfRzJDLUFJN183VEprRFNqMzV1WjBteWFxV0Y2THV4WHFNQVBZcnJKQnlkd0NoRA?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:5650797222a3",
+    "titulo": "O Congresso Nacional promulgou, nesta quinta-feira (3), a PEC (proposta de emenda à Constituição) da Segurança Pública, com a presença do presidente Lula (PT) e do vice-presidente Geraldo Alckmin (PSB), indicado para assumir o futuro ministério da S",
+    "veiculo": "Instagram",
+    "data": "2026-12-03T16:45:03.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UR3ZFMkQtZGNWYXdtNUhjdGJaRHFKM24tYjF5U0g2cE56aVF1U3FtMDlYTU5ENFVHY3VORnM2ZFBoMzlRWTcwbmNFNjNSMFAwenJGTll3?oc=5",
     "origem": "google-news"
   },
   {
@@ -568,6 +616,14 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:e5b49061d06c",
+    "titulo": "Lula 4 dá nova guinada ao Centrão e pode entregar 11 ministérios ao bloco",
+    "veiculo": "DComercio",
+    "data": "2026-12-03T08:15:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN3d0YnlGdXRDYVFCb2FvenBUbXdGYzY1Y2phbUYtOGlkZjJUVmdwb0xJVFo2WktoVjBUSXNLS0g2XzV4SGQ3VlBCOTFfOUkxVFZraTRTazRZM2NuOGZkckRjbUhhQ1JfRFVKV2ItZVRjaDQ5eXhaV0ZyNTBqUjh2QVVSNzMyYWs0UjBkWE1JZ0RrSmtXWld0a2ZiSnBGVHp3SjdzM29neHFiMjhEX2hfSg?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:b1ae8943f0f8",
     "titulo": "Justiça bloqueia R$ 1,5 mi de leilão de tríplex em Guarujá para pagar Lula",
     "veiculo": "brasilagro.com.br",
@@ -725,6 +781,14 @@
     "veiculo": "Valor Econômico",
     "data": "2026-12-02T22:13:06.000Z",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZEdvSEhmNE1GcENaeHluemxzbTQ1U2pwS0RVUFN6THVPay02YWd4ajZubEJIM3dGVnJ3eDkxUXJTY2VjR012bGF5Q2trT0N6Z1NMc0JGVk1yTF9SYzY4Wm8zbnhldHFRMUlnbkctUVB1T192ZzVSRnJkTDF3WlE2VnBFNnpVbUV2ZW9TUkxUQVJqV0JFdUpQQTJXSGhnWllqZHNOUmVORzhPZmx3aW9yNjRmNGZEQ0tHVXpaMXFJTTBaMHY4VUI3WVlMTVdyTkUybGfSAeABQVVfeXFMTktzQTVfMGp4d3haeFo2d2Z6WTQyeWZiZEE5TXVsTnNWZXVZdFJ3RmJhazBlbmlaSm81cUtXNHpKYTJkWmhYelFraTJZR3FvMzVsU1MyelZsZWk3dGlGazJFVGdReEpocmNmNG5NUzkzcFFDZVlWMjZ2c1Y2R3hvQ1g5QVUwYzd0QmJGbFVVMTR1QVFiRS03bnpLWnczRjFiR3BmSFdHZ2hfMkpBNllTbGtCZ3FsTlI1LXpVWTQwaWRsM2ktQlJmcEpNR1g5QUFkcFpRdWdwSG4xY285cHA3akI?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:895387d11d41",
+    "titulo": "Governo Lula quer chamar novo ajuste fiscal de ‘plano de desenvolvimento’ para evitar desgaste",
+    "veiculo": "Estadão",
+    "data": "2026-12-02T22:07:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRmZIUmtGb0xicmczdkxRZUhKdXFQNFhMSVQ3RnBkNjVoSGVsS1lKNGhBbk5heHlmbGdaZUM1U0pMaHpPdnZ1VDVNZTFnc0t6QjVVVm4zZnpzV0JRQUx3SXlzb1B5dnZBZk83Tk56cXhEWVB2Q2hNeDN0alVYYUlKaHd2RXBwWUszcXctYnM5SlJ6anZUcWV5cXhiYzF5TkZhTlNWTmQ3M0hzdDB2YTlJUWctM0tUOWRJVUktZWpYYjdaaUx3U2RDU9IBzgFBVV95cUxOQ2NNQm1IQ1dzY3BKMUlPUGh1RjRDd0F1UU40ZE10bGF1TERURG9uTkZyc1NpSC1iYXVOVllYZjFIVG1fdzRhekZCM0d5V0t4V3d3ekh3TVNoS1F2Ym45aFRzeGVlU1NmTTJYUEgwdDdnNUxlM2s4VmVuaGRTajNHNmFlV1lENl85Zk9LTld1ZE9jMVRIV2tGQmhyV3Z5OXpmNmg3SEFEbEZIOUcxMDIzRzJnaWl4bm13TmwtaVhFZTZUZ25GVXVMWWZtaUdKdw?oc=5",
     "origem": "google-news"
   },
   {
