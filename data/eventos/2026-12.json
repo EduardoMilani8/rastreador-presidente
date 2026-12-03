@@ -196,6 +196,24 @@
     "historico": []
   },
   {
+    "id": "planalto:presidente-lula-assina-mp-que-cria-o-ministerio-da-seguranca-publica-ao-final-da-sessao-que-marcou-promulgacao-da-pec-da-seguranca",
+    "tipo": "comunicado",
+    "data": "2026-12-03",
+    "titulo": "Presidente Lula assina MP que cria o Ministério da Segurança Pública ao final da sessão que marcou promulgação da PEC da Segurança",
+    "status": "publicado",
+    "ementa": "Nova pasta será comandada pelo vice-presidente, Geraldo Alckmin. PEC é um marco para o país e permitirá um avanço estrutural na organização da segurança pública brasileira, ao ampliar a integração entre União, estados, municípios e Distrito Federal",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/presidente-lula-assina-mp-que-cria-o-ministerio-da-seguranca-publica-ao-final-da-sessao-que-marcou-promulgacao-da-pec-da-seguranca",
+        "coletadoEm": "2026-12-03T16:20:23.225Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
     "id": "agenda:2026-12-03:11:00:1",
     "tipo": "agenda",
     "data": "2026-12-03",
