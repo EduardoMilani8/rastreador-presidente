@@ -289,6 +289,23 @@
     "historico": []
   },
   {
+    "id": "planalto:presidente-lula-tem-reuniao-bilateral-com-o-presidente-do-paraguai-pedro-alliana",
+    "tipo": "comunicado",
+    "data": "2026-12-04",
+    "titulo": "Presidente Lula tem reunião bilateral com o presidente do Paraguai, Pedro Alliana",
+    "status": "publicado",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/presidente-lula-tem-reuniao-bilateral-com-o-presidente-do-paraguai-pedro-alliana",
+        "coletadoEm": "2026-12-04T15:50:20.022Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
     "id": "agenda:2026-12-04:09:00:1",
     "tipo": "agenda",
     "data": "2026-12-04",
