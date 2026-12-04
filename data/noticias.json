@@ -1,10 +1,34 @@
 [
   {
+    "id": "google-news:ce0d2c59206c",
+    "titulo": "Fonasefe entrega carta com reivindicações de servidores e servidoras federais a Lula",
+    "veiculo": "Auditoria Cidadã da Dívida",
+    "data": "2026-12-04T17:06:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQjBFQlNmb2NMejZKWklXdDNIdDBRTU1aZUZOLUNRZGsybXZsTHI0N09HelVuLVppOUFRQmJydFhwN3QwVGgwUC1fUlFydXJWdXBpeDJkUzdvN3lLQUh4d1FrOF9uNThYZVctQzdhSVRpSlAtcXBHbmluQ04tVk53SmtteG9QTWVUX195S2pFNEx4TE1pWlBmbTdqLVQxNjJ6VjkzcHRSd3NnRkNXYzVqV1J4RHhkQmZkaUhRRU5mMkpJMVU?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:7a6bec3b9984",
+    "titulo": "Em Montevidéu, Lula alerta para riscos de fragmentação de interesses do Mercosul",
+    "veiculo": "Agência Gov",
+    "data": "2026-12-04T16:56:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaC1RZFVXMk5RVjJ1V1h2Sl8yOEY2OXZjalhwNnN5SzVOdGo2eVh4M2lNY3RObGdlTGd6VlMzYlAwdGJEOEtIT0dNQ3ZDMExYT1dWR1d1VlBGaUVNekhGUE4wNWQyb0NMQU43X1ZTdndIanBTUG90S1A2VzJEQ1lmS1ROdjI3ek5Hem54YnJtMXEwaGg1QzBZekVHOEJoZlowQ3drRFJEQUJPYWVqdHpkU0dwOXl0bzA1dkVyc0RFS0V0bk0?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:367acff98c5d",
     "titulo": "Lula se reúne com novo presidente paraguaio, trata de Itaipu e defende integração sul-americana",
     "veiculo": "Valor Econômico",
     "data": "2026-12-04T16:53:25.000Z",
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdlR4SUhHRVRRcUtSUUU0OTJYaXFUbEF1QnJieHdrVFppcnhrVkR2dVRHa0tGZFZhZFUzZ29jS0hXc0I3d0d3a3hKX29nNzl6SkdlSThnVHZoc1NkZDZqNGgxOXRxLWc2RnFCM044OUMySzg4OUJUNU9ySWVMeWlhZ2l0UVFoMFZWcGp1U2ZGQ2JLNTVrMFlwWDNSWUFKaEpueFJOTF92OXBudmRwNU4wVFFDYXhtUHBibkI5M1VPT2ZXRXhIcEhlZEh1QXowOUdfTnlTRmVfRmdpYV8tWnF0SUVWSETSAfMBQVVfeXFMTlRSM1I3N2EtUjJicTRmcEswOUJwc0Y0M25lZGhuZzJvN0Z3eU9lQTBsV3otNlkwaUdYNGlYSzVWaTktanY5d2FtSi00X3pJLUdXOWRrWTUxNUNCSXBXMUhSUkQ1cXpyZUxMV3hrNTNOY05zeXJWdTdzeS03TWFWQzViU2JwMS1rUi1tNnlJcWpBa0lsUHV2T0doNGdyZm1fMTItRmk4QVN3WW45Ym9WRENFNmpfVE5sdEg1dTBQeEI5eVBsWVcyU1A5cV9tVkVyaW1SQ2N6RnFVaUhpVFdaTlBkUTkxYXU3QjBhTng4aDJ2NUhJ?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:f33492ebebe9",
+    "titulo": "04.12.2026 - Fotografias oficiais dos Presidentes do Mercosul, P",
+    "veiculo": "Agência Brasil",
+    "data": "2026-12-04T16:48:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN24yWnZfN2ZfUGcxMC1CTFJiZ1REeUtOdXRPMU9qSlRlWEtYdldDbmZTMjBSUmRUVXlaSlBaOW5WczlpR2gxSFFjNFhnU1pFSnhtOUV5OEVzTWU4Q1VMN0d2UDQyTFVVdTh2WGRtQWdLbDdIc3NhVHIyNzc1cWtTOF9YVzdzQjRVaDFnTmhUT3JxUGRWNThWTW1tbVh0TnBzclpTblFPb0dkakswa0tjanBPemg3bDA?oc=5",
     "origem": "google-news"
   },
   {
@@ -21,6 +45,14 @@
     "veiculo": "G1",
     "data": "2026-12-04T16:27:35.000Z",
     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNaVIxUE9tWmttRC1ENjZoeFdQQzUtdzlPVkp0MkxwRzkzQTR4OTVJNi1hSGtyVC10bDFoc3BwX0lfNVZPTDlYQUdBZURtN0JXLURLcDlURHQ4LXc1SFhIRkZmcFY3YnlyUUZDUHdFUkxSdWw0cm1KTjRQZkF6X1ozY0lsYVNQQlE4WTVnZkQxSENxeFhmbHcxcnpDdFZiY0QxTkpVeHIzUzV0MzA0QlRuU0dSR3BmOHAzeHNjdnBtd2pWY2lMSHE0RXpaVC1saHN5dWN2RjN6STFFT3ZrUnJid0QwdHQ4bVM3NXN4N1lPdEZ4X2NaTlRSOWY1N3MzbmNEM25uUTg3QUg1Z2h6YmpaSGhWV3RIYW9O?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:736f055264e6",
+    "titulo": "Trump volta a atacar eleições do Brasil, mas afirma que gosta de Lula",
+    "veiculo": "CartaCapital",
+    "data": "2026-12-04T16:27:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONnp5YXRDcDdycHBGOXgycGhOU2NGazlpWUx2aEtWam5pajJFQnRlSEctd3cyNGtOX1hJSkREb3J6UWpxWEljQWpIRkk0cDNrM09IYTE2VFhyZGQ2MC15R1plcmdWb1FiNjkxbzVrOUhVeDYxZ3RNT0tjOURHUlNqZzdnYmZBSnNPNmVWaFBQUlJqdWhIdWRiMjB1a1RrSE5iRHZxVUtZdHE0OUk?oc=5",
     "origem": "google-news"
   },
   {
@@ -48,6 +80,14 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:016c8acae1fa",
+    "titulo": "Lula bate na mesa, ameaça rever regras do Mercosul e diz que região não pode esperar ajuda de potências",
+    "veiculo": "CartaCapital",
+    "data": "2026-12-04T15:50:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeEZCcmdUQV9JMWJYWUJoXzlDUUwwdkVET0NFUXZwZHE3Nk9VSV9SY3lZY1hOVU4xc3phZEdYbkk4aFRCRkFCdzdqUUthQ3ZTb3EzVE1LRVFKcnNaWGloOEZ5d2R1Z2RfX3RxakZXVUFYY1ZTOHEtMVE4MW50alJpdmVvcjdHWkdwRFhQQ2pUQnNXT19Zckx4dzgxbTQtZU4wQ3RvNU5iSS1wSUlDV212TF9GWVZvR01DVXpvX2xwOTlhc1NUYWpyMG1zWU5tdTNpMnJqQXpPWlhSbXBP?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:3d4205ba39f9",
     "titulo": "'Juntos nós seremos fortes. Separados vamos continuar fracos como sempre fomos', diz Lula na Cúpula do Mercosul",
     "veiculo": "O GLOBO",
@@ -69,6 +109,14 @@
     "veiculo": "O GLOBO",
     "data": "2026-12-04T15:39:59.000Z",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZHFpbnRvb09GVzM0LUlKc25EdDRrYk85Mk9naTQyeWltNXlPNXBkcWdNVFBRcHd3Q3kzSHo3R0NkYzZsSnFucEhuZG40SGJPWWNmWlRjdVM5VW5iNUh0enRpdi1iR3NyNzJ4RHV2bHFrY1M2TjY0TmtsZ0xyUkM4VHM0dkxyazF3MDB6VHB1N09MWldnN0x0VE9HVmEzTmc5Y1VMcHpFR0hKOU84ZldEa3V2OXUwazA2RXppdXJCVXlwTk1xVjRpSHNDR3BlRWlmZDVSVTVqTVpsWVdkUGptZXY5dkxheW5RcllF?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:55d777f3cbc3",
+    "titulo": "No Mercosul, Lula diz que ficou feliz com derrotas de Trump e Netanyahu",
+    "veiculo": "CNN Brasil",
+    "data": "2026-12-04T15:33:11.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT1J4cjdZWGtjQk1LTUhsblV1bUJmY2JqUlNBTUlNNHB0a3o2MlExNEF6dFZEZFNxd0cxZmZEeU9rQkowVTlrVUdBQ0tDZV9STWlMMjZpalJ5Ukl1RlZKWklpZzlSOWhyN1VIYTZacVpnc2s4bUc4VDZWSTJIeUdEYWRLU0x5VDNlNUpfMy02dzUyN092TnN4WFlBRmVpNkRIRUZ5SjlzMy1FcXBPVGQ0N2M5OFI?oc=5",
     "origem": "google-news"
   },
   {
@@ -469,6 +517,14 @@
     "veiculo": "Estadão",
     "data": "2026-12-03T19:02:27.000Z",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeGliOWlUZkhfaWd2MXI1S2llc010WVhWeFUzc2p3ZGF3UTl2LUk2VkF5a1h2aGdKVXhKbkRlZnRtMjdBcUZQQ0ZXUmFCS0JiNUdfb05sSU9GNm1janFwYVZ6R3l2ekk3TlNqQ3hUY0NQLTBGVG5ITTM2RXA5OXRndVh2amlDczRXeFFsTGpMUEhJYnJxOHVzOXotemNJV0FWREtpT0FfWExXYWJseE10Z3lDeUlremx3UFNnZEYyNm4zeWgzczVwNWNIWXBrV0hnUHpORUNB0gHbAUFVX3lxTE5Fa3VEN1Q4OVdXTDdReVdvZkVjX0JMMFF0MTQ4LXowbDJrVWl3VVZ1T0FKTlh6NmhjTFpYd25fbGprZVpBa2NVU2l5Nm5oYmdKOU51ZnJRLWFaZmhvNEFhRUh5VVBKX1llTFpoUm82Ul9LUnN2UUVxTTFQNWpJRVo3eVV0OXduUTB2YXlIYUdPVVNhcUV1bmpqOUhEZk1OQjI3blhtYnE2aWYyd21rcVo1WmJJd1ZPdFpwU0JTc0xncmpqX3FVQWhXejZTcTZha0JWcVhEeWVjdUhsOA?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:dc4edb5126d3",
+    "titulo": "Lindbergh Farias e neta de Lula discutem nas redes sobre ajuste fiscal e escolha de Trabuco na Fazenda",
+    "veiculo": "Folha de S.Paulo",
+    "data": "2026-12-03T19:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPT3FHNnpDVXhEVDcta2dHU3k0eDZ0RGE0OThuSTNYVVZBZzNBUm1Ya0t3OFVsOC1LdmxNNXQxR256anB5UFVGVEdYNGlZN211aGxVTXlWZmtVYkZ5YXZTWEc5TWF6dWdpXzFTMVRwTlFsekVEQl9Xb1Z1SWdlVHR6R0ZpRnZDYWozMERrVktxSno2cGdkd1ZyWlpTZWpPY1lsRjVib1RYd08xa09RYXQ0aElEb3poUEV4c0tyeGQyZnVIbG9sRTZJY3RySHFCTEFFM3k0dUJhbVYzdzNCSUVheThWTHVpV3NoSjAyR0FHWFB2SV9TVHlxOGFaMmQ?oc=5",
     "origem": "google-news"
   },
   {
@@ -1416,11 +1472,11 @@
     "origem": "agencia-brasil"
   },
   {
-    "id": "google-news:b14842fe6381",
+    "id": "google-news:68cdc29c7a61",
     "titulo": "Davi anuncia que acertou com Lula deixar para 2027 indicação para o Supremo",
     "veiculo": "Senado Federal",
     "data": "2026-12-02T20:06:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OSTZwLTNITkJfTU92Yy16TEhobzZDZzlkVWZSUDdHM2taeTZ2VWZMSGVBeURMX2JSWGQtWWg4cHdMcC1fOEVDc28ySm5qQVRQbUhwZm9R?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeVhKYk9OeEJtd2UzcHVtcFFuYnprUEZNZlpNWFRnVVZRNWlyQWxLaEJTdlBNZ056ZXVzSW1KQ2FaNkRBdUp1UjRBU3ZtbTd0bTl0VlUwblBLMVg5UUl2WllnQXhCaDZnNWNSUWpoT0xmWWk2c1ZPR1NrTkxOTUVoT3Zab0xXbEZoT0gxT0JXeVdGNlNzcVZnVnQyTFN3VU4zcDV0VDJoYWY2VnVENHFxVzVFVFktdm5yOXVRWlFwbndGU3JMS0E?oc=5",
     "origem": "google-news"
   },
   {
