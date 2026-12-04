@@ -238,7 +238,7 @@
     "hora": "11:00",
     "titulo": "Sessão Solene do Congresso Nacional para a Promulgação da Proposta de Emenda à Constituição da Segurança Pública",
     "local": "Plenário do Senado Federal",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -257,7 +257,7 @@
     "hora": "18:00",
     "titulo": "Partida para Montevidéu",
     "local": "Base Aérea de Brasília",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -276,7 +276,7 @@
     "hora": "21:00",
     "titulo": "Chegada a Montevidéu",
     "local": "Base Aérea nº 1 de Montevidéu, Aeroporto Internacional de Carrasco",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
