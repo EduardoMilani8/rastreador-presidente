@@ -307,6 +307,23 @@
     "historico": []
   },
   {
+    "id": "planalto:presidente-lula-se-reune-com-o-presidente-da-bolivia-rodrigo-paz",
+    "tipo": "comunicado",
+    "data": "2026-12-04",
+    "titulo": "Presidente Lula se reúne com o presidente da Bolívia, Rodrigo Paz",
+    "status": "publicado",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/presidente-lula-se-reune-com-o-presidente-da-bolivia-rodrigo-paz",
+        "coletadoEm": "2026-12-04T19:30:24.946Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
     "id": "planalto:presidente-lula-tem-reuniao-bilateral-com-o-presidente-do-paraguai-pedro-alliana",
     "tipo": "comunicado",
     "data": "2026-12-04",
