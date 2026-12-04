@@ -1,5 +1,29 @@
 [
   {
+    "id": "google-news:32dc57c3dacf",
+    "titulo": "Lula diz que Brasil vai negociar direto com outros países",
+    "veiculo": "Agência Brasil",
+    "data": "2026-12-04T17:47:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tYmJ3YTdKOXB3aW16VWZVcUtydk0yQjlZQm00QUpOSVhSa0pld3RobWRqZmxQMzdHNi1UM05UdGx3RFhHX1E2OUxzNlFEUkt2VUlCQTA2VGhJQm5R?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "agencia-brasil:00a157af0a4c",
+    "titulo": "Lula acusa países do Mercosul de violar acordo e ameaça revisar regras",
+    "veiculo": "Agência Brasil",
+    "data": "2026-12-04T17:46:00.000Z",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras",
+    "origem": "agencia-brasil"
+  },
+  {
+    "id": "google-news:6a12e307f870",
+    "titulo": "Presidente do MDB diz que se encontrará com Lula na próxima semana",
+    "veiculo": "CNN Brasil",
+    "data": "2026-12-04T17:43:34.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU3diUmdlS01yX1p0ZjdFbWtDRDlMeDU0RHc1SmhZd1YtX2dVSWJCYUdHWm1RTUNSN05xbXVEa3o2bFk5NGVhdnVtUW9ET3JYZFVmSnNQcHJTcWpGY1pRdlJBX0RWYzllbVI2ZkFDUHlGdzE5TmNvN0ZOYUVyYm01aVVnNk5PbDZpdFVnSWxmejZ0Z1ZuTzlfTVZkUkVMM2tOVFRXUDhDQWE?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:61532b306ecb",
     "titulo": "O 4º. mandato do presidente Lula: qual caminho escolher?",
     "veiculo": "Esquerda Online",
@@ -13,6 +37,14 @@
     "veiculo": "Auditoria Cidadã da Dívida",
     "data": "2026-12-04T17:06:02.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQjBFQlNmb2NMejZKWklXdDNIdDBRTU1aZUZOLUNRZGsybXZsTHI0N09HelVuLVppOUFRQmJydFhwN3QwVGgwUC1fUlFydXJWdXBpeDJkUzdvN3lLQUh4d1FrOF9uNThYZVctQzdhSVRpSlAtcXBHbmluQ04tVk53SmtteG9QTWVUX195S2pFNEx4TE1pWlBmbTdqLVQxNjJ6VjkzcHRSd3NnRkNXYzVqV1J4RHhkQmZkaUhRRU5mMkpJMVU?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:bb0ac63d7eb0",
+    "titulo": "Leia a íntegra do discurso de Lula no Mercosul",
+    "veiculo": "Poder360",
+    "data": "2026-12-04T16:56:09.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaG92UWdzQ2xNNEtTQ1ZoSXd2dnVrcFNja1drbUgzd1A0SjA3MENFb1FxXy14b0FfXzVfalRPeDdaM19TRUlGdkNhNW11YnVRcGgtbDJMY1JHRVZiQ0tBRldJMHBHTXRGVkl5NmJ4d0tLNG9abVdmRUhTSHhuSEdPeHRuZ0RjNVRWSG1JWWxmNU1VdDBGNkE?oc=5",
     "origem": "google-news"
   },
   {
@@ -240,6 +272,14 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:6063a6d29972",
+    "titulo": "Trump volta a contestar eleições no Brasil, mas diz que gosta de Lula",
+    "veiculo": "G1",
+    "data": "2026-12-04T13:45:30.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0U0aWdUYnk0cFlsQ1F0UVlqM1dGcFlJWHdBR2ZKek9nanNZMlRiZnczRVNISDRvRVRQakRqb2VWMmN1Vzhma1hld2NlaEROdlpoNXFlRlZJYlZWOS0yZTJPVnhLQ21OVDJ4c2VueVY0YUZKb19oLUZUdjFMUzFVTWRMQnpMVzN4TXlfeTh6UGRsQ2hCQ3lyNklWcjFENko5eHpGVVZ1T01QUVptTkd2d0Fja0l6MXNmX2NEUdIBywFBVV95cUxPRl80TElKX0lqYjhGc2tNbUtJdjF5NmdxMUwtbTctYTNsdVN3cHliT3h4T0EwN2xuSW1aLVVPclM1cVFiNlhzLVNGeDk5c3o5d2VubWVUc1BVZGZlcWpLZ0NQamNiNkVOU25TSkxJQzBEWV9GQUpQTmhBcGI5SzZTLXE1a2EyY1pvRWdBN21jTFJHYklVak1BTGU1SWpzMW53NU1IbXI2UHhiN1Qxb0xCdWdJaXNxaXlwOUxFNVlFNWZuOEpXY29lcmlTdw?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:e89aaeb694bd",
     "titulo": "Lula se encontra com novo presidente do Paraguai em encontro do Mercosul",
     "veiculo": "CNN Brasil",
@@ -269,6 +309,14 @@
     "veiculo": "Sul 21",
     "data": "2026-12-04T11:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWUFoQmdtUzE1S2hPcXRSczI0a1I3MWg4MDFiU1pJQ1JsUVlXOUtaSlJDVVlCT2djWTVCVVVrNDZTLW9rTWhvVTNBbF9vVTlib0VuNm00eTZueU01N0UxY19sM2NTVWFoZVc5VWhEeW5vT2NRRUk5RTZ2TWd0clBwWTAwNHduelNDRHdqTVB3dFpiRjlyVmt5Q3BVSlBJaHZSNFVGSDlrR0lPNHBKZHo5X21mRGNodUt6WnZVQWthRVRmdw?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:2ed7f36f1b08",
+    "titulo": "Lula é esperado em jantar do Grupo Prerrogativas em SP",
+    "veiculo": "SBT News",
+    "data": "2026-12-04T10:34:57.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUzZxUmxBdzBzaWpMQW1zdFpmdXgzSWlwS1pJOHFfYlJaMm1VUjJnUDNTcjIyZVMtU0RYbTl3WHBiOEdLQnhtNW43OXZOY0JBRTFtX2lScEdUcU1mVGg5U01vMTJ5NkJIYWowT3dBdUlWMnhjOGVjQm4tdm1jTGtvWDBGTk0xYm5RRmJycFB2MmZuTUh1eXJHVTFydElNX1VUazlSVDVDSG0?oc=5",
     "origem": "google-news"
   },
   {
