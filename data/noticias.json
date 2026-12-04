@@ -1,10 +1,34 @@
 [
   {
+    "id": "google-news:f86d5b32696c",
+    "titulo": "Lula recebe primeiro Prêmio Pepe Mujica das mãos de Lucía Topolansky nu Uruguai",
+    "veiculo": "Brasil de Fato",
+    "data": "2026-12-04T19:59:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObnFTTlJYOURhcDBWYldZMFdvTy1MSDc0d25LQUFZa3VQYU9QVWlNOFJ6Y2l6N192M3NUTFRueUlJZU9oWkdjak9DRGN4QnhuZ2FpN2t3QVRsblI4elJkcTJ6TEZGUElkWFpJNFREU1l3dTNpelNJNGlfeHNOLTBWSGhpeVpWUFgzZmEwY3A3N1UtNjVINUFBSTY3OGFnZC1YSkxtVFByWmhQWWNENEtNbEh3cXFuLVM5ZnJ5WUhWdXY?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:9fe0992e6651",
     "titulo": "Lula reage ao divisionismo no Mercosul e alerta para resposta brasileira a acordos individuais",
     "veiculo": "Brasil de Fato",
     "data": "2026-12-04T19:48:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNzlPOHp0SUJnV1JMYjd0b2NTdkhJaXBwcHJRQmVSM1VTQ0ZyVlZNT1RFRUQ2QVFseXNxMTRmWEhoMGREUDNGeDhWaDhrempLdFFsblN0NVhlVzRMX1JjWUhsMjZyTndBY2czNlJqREt5V0prZGFZQ1VKOG5RWHNTT3NZTjVaWFkxQzVRbEhXQUZJRFFhUmkzVUJGY3pCVk9GSFM5MGYycWNRTnlVamFVTHhZWDJUSEZ5WEdpVjBqVkEtQmdLbHpYd2JpTUVWNDRGdVZxbw?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:60dbf5275109",
+    "titulo": "Lula critica cobrança de taxa de carbono de importação pela União Europeia",
+    "veiculo": "agência eixos",
+    "data": "2026-12-04T19:43:27.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUGJ6U3o3bno0RC1oUm9MQzlSNlZGZTNaSVM3M0Iyd2kyR3BvTE8wa1M4NjBadkUxLUFsNWlhcmQ4bnhKa1JQcUhQeWlJM1RZQ3k2dEJxLWlTYlU0dWV4NWJuVWp2TnlUdlpVWklvOHBwYWd6ck1XMzlYWjFsajdqYUo1a3JDVmtTV3ZsNk9WOFFrMEdlbkYyak5CZGVKVmFaanZRRk1vVE1qekFGbFFZ?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:080086396351",
+    "titulo": "Planalto confirma presença de Roger Waters na posse de Lula",
+    "veiculo": "Congresso em Foco",
+    "data": "2026-12-04T19:33:28.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQUpoWGlJSl9zaTBSbzZ2bjdBN21Uc1BYMC1YeXI4Nm02YU9NZlcyTDdlSV9UWEJjb1A1eXJSMGhGX3ROdlFRcEwwRjBWbmZJYUQ1TE1WZDBaLU9YUmVLZnY5WnBvXzBFNmxCVGs0dzZ6R2NoWW5NN19qUFBLdjUtVjJDTTFQNUpvREE2VzBtdFktRHFRa09OdWZpeGlIMUJhaEVSa0RPZTBQUFBNNFE?oc=5",
     "origem": "google-news"
   },
   {
@@ -40,6 +64,14 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:85ebfd2ec2f6",
+    "titulo": "Lula recebe o Prêmio Pepe Mujica para Integração e Democracia",
+    "veiculo": "Agência Gov",
+    "data": "2026-12-04T18:59:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSEgyVFRmRE5TV1FHSHc5U25fSHNNTHMyNjNlZkd4VjJpclhyRjFlaERBR19GOGVXaC1YUzhTUm9sZWxTMTVibzE2NVV1czN3OHU1N2lKM0QyelF3XzdjVnhWX0tUWE5rdjU4NTY5LVYyUUJoM1lacUFaVTBhY3hVUkx1WlBfNlhCVzlnbVpJSGp0aVcySTlGTkdtOHg1UC1XVFY0Y0JBQ1ZfdlU?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:92483a4bb025",
     "titulo": "Europa 'difama' carne do Mercosul para mascarar baixa competitividade, diz Lula",
     "veiculo": "G1",
@@ -53,6 +85,14 @@
     "veiculo": "UOL Notícias",
     "data": "2026-12-04T18:56:22.000Z",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOVAtc1pNT3RsRDlOV0Jwc0tNNWFLdlc2N01DaWM4eWNIRDd2TlAtZ3JDcGl0ZjY5MWVraGZMcmcyWVltYk1MNWZzQWExZnV3d3hZMFF4T2RRT210NS12Yko2MExYWFpqQnFwelZ1SlZxWEczbmhTN2hXX0E1VGJ0b1Q0N1FMVGQ1djhyUVlLbHVPMUJjcEdZSGpiaWdoeC1oYkpNbGkxS2d4WUlHMGgxMS1lZVRxMy14RmZTRXZEYzFSSGlKQ2tacDZIYXl2UVhWTlZz?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:140e622040e2",
+    "titulo": "Planalto confirma Roger Waters na posse de Lula; veja lista dos artistas que ainda estão em tratativas",
+    "veiculo": "G1",
+    "data": "2026-12-04T18:35:29.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRDlEZjc2anJhd2RsUUQ5ZmhLY05YZWVTTjR6MEU4bEdDWGNBcGtwY1c5Uld4MzlBdEUxSXV5YjV6YnByYk9VeVpyYjBCdy1zV1l6VmVHUTZOaEdwOVNCaVE2TWVPNlZza1dPeVIwNUh0NEUzb1dtWVFLQk0tZjdLUlZoYThkWk5sUDAzYmJVb2FCWWd0cU1tOXJ1QTc2LWNSTmM5WGJyRURHWTZiVWpaRzZUbjU2M3FyVTZDanpoLVpOVzlNZ0VybkFTZWtZRG1QVmNmdEtKTUJ5cC1VM0FhUjZ4WnZIM1l0UktFd3dYVFdYSDUtcDdWTUtrV01pS2hSMlE40gGSAkFVX3lxTE90R0NrTUZROElGWHVOdmhiaVdXUXJ6WHYwNG5XMDN1QmhRS2FkYlNUWnA4aEkzOWZvWmFmekNMaFpqWGRwclk2d3dHWENkT01vZ3Q3Rkl1cEh5eFJiWC11T1N5V1plNmJXa2JWVFBZZnFpdmloSjZoQ2JrM2NsY0hWeXhxTk9KQVFVc0FIYWNfaUFyXzd2Z2RDdjIzOUlKR3VGM3Y0amtBeUkxQkNCZFJsTnZ5LUtkZm1RT1NjdTV4aUVOSmpPWm9RTFdCa3BXUExteGlXQzhpZzFfM050a21zTlYwbFEtaHJ1bjZoQzBIWFByN1M1TjNsQVdYRnpUdVAwaHZ2QkNla3dOOXAxLTN3SFE?oc=5",
     "origem": "google-news"
   },
   {
