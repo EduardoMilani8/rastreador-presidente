@@ -1,5 +1,29 @@
 [
   {
+    "id": "google-news:704b3632afb0",
+    "titulo": "Brasil e Bolívia querem abrir rotas para escoamento de produção",
+    "veiculo": "Agência Brasil",
+    "data": "2026-12-04T22:05:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ0pXT29VNlRJdVV3X05tM0hYZ1dVcThLV0lNUFBTUWs1RlJVSjF5WVFRQ2o1Y3lYejdGVFowWXkzaU5VbW96Y2xqLW4tWmtDNkZXU1hzMER5VWFrc0JlZFo2MUJYZWJDV015cGZKdHNFN0VLbWZtSHlhcloybUxRc2FoYUw2MUdBSFZtdTJYVFltemVDLVBvaDFadWhrMHJNY2NjNV9OVkRPbnd5S000SER3SV9SQ0RLOFZzOHVn?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:c59f113fae84",
+    "titulo": "O presidente Luiz Inácio Lula da Silva (PT) pediu paciência a um apoiador que pedia a indicação de uma ministra negra no STF (Supremo Tribunal Federal) em uma praça em Montevidéu nesta sexta-feira (4), durante a homenagem que o presidente brasileir",
+    "veiculo": "Instagram",
+    "data": "2026-12-04T21:50:16.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sek9LYjJJbkZvUk5wQzFKdFVqdV9TYkNXVENlY2tFRExLZzBjNVdESVhXZFVlQVJRREc4N2dRMGYwUVYxSkg5bE1FdDBYYnZkVFE?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:2ccccacabdc7",
+    "titulo": "Lula recebe o 1º Prêmio Pepe Mujica para Integração e Democracia",
+    "veiculo": "Agência Brasil",
+    "data": "2026-12-04T21:45:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQkhwbWxIQkljQ0hQQ2Y3SnkxdnVSdzVpU282WEVkUEdXZEpoVElvUXVOWExlZHRpTGxoTzFhbWp5Z3QyaHpfZFZFQm80SWxmdHpsTFFYZVhpMy1CbFhqNVJ0Y2R1VlZYOUgwQU5qYTVyMmpLNEJoX3hWSlo0YXZkQ2kwdTZIb1pvampDUF84VmtBQ2NvY0k2TzVPV1pIakdJTV9Sa0JDbm9hNzQzMEl6RUZvYUR2R0FaNFB1T0J0T0lLV3plVkd0S09mck1Wbk1NOXBGSGZiMXJOSk9WS1Vibw?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "agencia-brasil:c63b034028e6",
     "titulo": "Lula recebe prêmio no Uruguai e fala em derrotar a extrema-direita",
     "veiculo": "Agência Brasil",
@@ -149,6 +173,14 @@
     "veiculo": "UOL Notícias",
     "data": "2026-12-04T18:56:22.000Z",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOVAtc1pNT3RsRDlOV0Jwc0tNNWFLdlc2N01DaWM4eWNIRDd2TlAtZ3JDcGl0ZjY5MWVraGZMcmcyWVltYk1MNWZzQWExZnV3d3hZMFF4T2RRT210NS12Yko2MExYWFpqQnFwelZ1SlZxWEczbmhTN2hXX0E1VGJ0b1Q0N1FMVGQ1djhyUVlLbHVPMUJjcEdZSGpiaWdoeC1oYkpNbGkxS2d4WUlHMGgxMS1lZVRxMy14RmZTRXZEYzFSSGlKQ2tacDZIYXl2UVhWTlZz?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:a709cbd43b25",
+    "titulo": "Lula lê cartaz com pedido por ministra negra no STF, mas diz que não precisa 'pressa', porque terá 4 indicações a fazer",
+    "veiculo": "G1",
+    "data": "2026-12-04T18:43:16.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNM0hBZThxaFByazhfZ0duTG9oeFNVSXpqR1NyTDkzTjN4M3NtNTJZNVQ0WjZnekhDMmEwLWljczdIWTUzTmE3VFhvLUxuanBDcVd2M3cxdERrT1prRlA3QWZYUEd1aDR3MlhjRXh0SDRDMElPOWc5NmtDSjN4MmZDemxtOFRtaTlwSFAxSldWRGlGejhqQlU4UXNxZzJVT2IyV2R6amF6akFvS2VWSnFJcmhDRHdjQ3Z2eFctZTZFR1haUmlMNkZ6dWI5YmNfamVpdnk2VXZFQnRvSVlfOGdwUEVLQm14RGtQam1tWXZmeU5PY2hBeEZqcDlLMktqdDZqNmpxY1EyaUJnd2xGUlHSAZwCQVVfeXFMTVFVcVBRTUw1UDRUMEdPbnV2dFhHcDZmemloSXVqNS1KYUdNNUUyUG9fWVhhRlpqZlp2WlJodnVmV1cwd0tuZHJSckRWWE5oenU2WXJFdzdfcWw5aFpWenZFRFZMOEJwenY3YTh1QWJ4V1NwajBvTGdwWkZ6NlN5LUgwRXcyUUpWZmdPbVRZUndTUDlHMXRiVmY1cHdjTG1nN0FGanNWa2ZQVDNFelNhQUF5NE84UllnXzNvdmpfVzlQU29JNkttM1R6aDBsV3ZLU3lPZ3ZaWm45bmVCcnlQLVVrU3RMVDF3cHBNamVyWFlsYWl6QWxDSFJKR09odXM1SFpUcG1hdTRhU1RzbThPNTQ5RlVDNGF4UExmLU4?oc=5",
     "origem": "google-news"
   },
   {
