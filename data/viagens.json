@@ -110,6 +110,17 @@
     "ultimoDia": "2026-04-21"
   },
   {
+    "id": "montevideu-uy",
+    "cidade": "Montevidéu",
+    "pais": "Uruguai",
+    "lat": -34.9,
+    "lon": -56.16,
+    "compromissos": 21,
+    "dias": 8,
+    "primeiroDia": "2023-01-25",
+    "ultimoDia": "2026-12-04"
+  },
+  {
     "id": "roma-it",
     "cidade": "Roma",
     "pais": "Itália",
@@ -119,17 +130,6 @@
     "dias": 7,
     "primeiroDia": "2023-06-20",
     "ultimoDia": "2025-10-13"
-  },
-  {
-    "id": "montevideu-uy",
-    "cidade": "Montevidéu",
-    "pais": "Uruguai",
-    "lat": -34.9,
-    "lon": -56.16,
-    "compromissos": 19,
-    "dias": 7,
-    "primeiroDia": "2023-01-25",
-    "ultimoDia": "2026-12-03"
   },
   {
     "id": "adis-abeba-et",
