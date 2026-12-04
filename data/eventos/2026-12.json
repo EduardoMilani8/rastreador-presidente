@@ -307,6 +307,24 @@
     "historico": []
   },
   {
+    "id": "planalto:presidente-lula-recebe-o-premio-pepe-mujica-para-integracao-e-democracia",
+    "tipo": "comunicado",
+    "data": "2026-12-04",
+    "titulo": "Presidente Lula recebe o Prêmio Pepe Mujica para Integração e Democracia",
+    "status": "publicado",
+    "ementa": "Líder brasileiro recebeu a honraria, em Montevidéu, da viúva do ex-presidente uruguaio, Lucía Topolansky",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/presidente-lula-recebe-o-premio-pepe-mujica-para-integracao-e-democracia",
+        "coletadoEm": "2026-12-04T21:00:31.802Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
     "id": "planalto:presidente-lula-se-reune-com-o-presidente-da-bolivia-rodrigo-paz",
     "tipo": "comunicado",
     "data": "2026-12-04",
