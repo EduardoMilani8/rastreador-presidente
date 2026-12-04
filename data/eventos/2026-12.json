@@ -289,6 +289,24 @@
     "historico": []
   },
   {
+    "id": "planalto:em-montevideu-lula-alerta-para-riscos-de-fragmentacao-de-interesses-do-mercosul",
+    "tipo": "comunicado",
+    "data": "2026-12-04",
+    "titulo": "Em Montevidéu, Lula alerta para riscos de fragmentação de interesses do Mercosul",
+    "status": "publicado",
+    "ementa": "Presidente brasileiro discursou nesta sexta-feira (4/12) durante a Sessão Plenária da 69ª Cúpula de Presidentes do Mercosul, Países Associados e Convidados Especiais",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/em-montevideu-lula-alerta-para-riscos-de-fragmentacao-de-interesses-do-mercosul",
+        "coletadoEm": "2026-12-04T16:50:17.903Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
     "id": "planalto:presidente-lula-tem-reuniao-bilateral-com-o-presidente-do-paraguai-pedro-alliana",
     "tipo": "comunicado",
     "data": "2026-12-04",
