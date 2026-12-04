@@ -342,6 +342,23 @@
     "historico": []
   },
   {
+    "id": "planalto:presidente-lula-se-reune-com-o-presidente-do-uruguai-yamandu-orsi",
+    "tipo": "comunicado",
+    "data": "2026-12-04",
+    "titulo": "Presidente Lula se reúne com o presidente do Uruguai, Yamandú Orsi",
+    "status": "publicado",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/presidente-lula-se-reune-com-o-presidente-do-uruguai-yamandu-orsi",
+        "coletadoEm": "2026-12-04T21:30:25.698Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
     "id": "planalto:presidente-lula-tem-reuniao-bilateral-com-o-presidente-do-paraguai-pedro-alliana",
     "tipo": "comunicado",
     "data": "2026-12-04",
