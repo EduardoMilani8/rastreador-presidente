@@ -1,5 +1,21 @@
 [
   {
+    "id": "google-news:df20e70eee44",
+    "titulo": "Valdo: 'Foi a fala mais dura que o presidente Lula já fez em encontros do Mercosul'",
+    "veiculo": "G1",
+    "data": "2026-12-04T16:01:18.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZDhvQUpTeEptSUF3SGlDQmtFeXpmQWZJZ2xMem9ZelB5V1ZZRzloZkw4S01rdlQxOWo1aUdzdGNiVnVxbzUwTUp0MDYtaDZ5c2lYRkpHbEVrNU1PcEFfczMtdFdudFVkZUNoQ2VCckFEekE0OGY4MTFQQTl3UVlMVElUWmswYWgwdWc5aUFFd2czNjB6LXo1RXQwY1V6MjYxeTFPZkdBYzdBT3JTMjQzSGxfN0N6eU1DV0c3TTROQnFXTnV5WGNuUXdJWVV2S29Wd0V2Mm1oNW9vSUx3NjFBT2tnR1_SAfMBQVVfeXFMTWpKQTNhM2I3ZU9zNG10bzhYZDFTTm5MZ1FhWkpnVkRmRVZpQVU5d1JIVy1MOGIxZ05BR3BQbFNjcUtoZ2x3UEFUN3ZuTnFSbEFCbU0zaS1FVWtHLTAtYnFGYUZDTXpZektVVGxzWEFkZFl5Tl8yWjZTelhLaGpaVm9lcVBlWWNjQUlHY2UxX1c5OFRpRmNadkRTa0xraG0wV0pia1RJcmdIanFtc3N0MkdZVmxRX29ackE1M3hiQlR5MU9QTkZ6SFN2REdybWdhWUgzMW1yWk1lRXRsVllOcF9FZUEza1QzWTY1R3BNV3FNTXhJ?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:1aa6c7be7dc9",
+    "titulo": "Lula e novo presidente do Paraguai falam em priorizar conclusão de negociações de Itaipu",
+    "veiculo": "O GLOBO",
+    "data": "2026-12-04T15:59:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOd2xjZGhWeWhlTktPQTJsNkl3UnEzcVZ5dXBybGE0bndMZDViX05GYnhQQXhXaXJoRExqTjVJaU92WGtsVGVwdXZ5eEFjUHEzZjJySEYxRVdudm5MV1poaTRhLWRkTE8yNkJmeUxTdHZ0bURfNzdjWVJoQ2dJVC1pbXpBZDlLSGtkWDBXVkQ5eU51SGFzRTJ0TUU4V19MTi1qOUZyZUdocEpEemt1eFluX3JQQzZwMjJEa1Zscm1MemdWT2R0c3hXRzlxYkY0dUlocVpnNmM0dVNZNGVwYkdKadIB7wFBVV95cUxQSmZTS3djS0Jqb01JT0d2ZHp6VjRpd0xWUi1wODVBS2RqQXk0X18waG9OYThtSkZzQnV0Qi1QS0RQdEJZRXhNM2pYbGE1MDVmbjBzRXZSNDdWdVhWZmEyQzJvXy1EeHcwSVNOSU1RYjhFaWVYaFlSbV96RTRyWjBieDlJd1dCM3JlYWRVNmZjZW9BemFpa2J1eFp1V0l6UWlxMXdhWTEweVFrWmNKd1VzaWdRemxrMDNJX3NxWXFvLUtBOVVaenpZRFNQT1JJcVNxUVNqdzhIQW9aNTZfcnVNMG9Oa0p5UXpDLVBBSmJzdw?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:3d4205ba39f9",
     "titulo": "'Juntos nós seremos fortes. Separados vamos continuar fracos como sempre fomos', diz Lula na Cúpula do Mercosul",
     "veiculo": "O GLOBO",
@@ -8,11 +24,19 @@
     "origem": "google-news"
   },
   {
-    "id": "google-news:e74ca2cf9721",
+    "id": "google-news:d312a540f29d",
     "titulo": "Leia a íntegra do discurso de Lula na Cúpula do Mercosul, no Uruguai",
     "veiculo": "G1",
     "data": "2026-12-04T15:40:40.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNEZkc2hMT3RRTGphcGY3WXpkcUxtSUgybldNYWxJSnF6em5TaWdKLVhaWW9OQndxdy1NVWpvZ0NEdE50VnhlYmxqa1BDalFpSzNxeUstMDY3cDdpR1A5UFFPaHBjYmZJSWg2MHRLdk9CSjBiaXhkUjVQcTBsc0RHNDhTWHhVS3RVY0Rjb2M3ZjRvYU5TN3RSSTVsNThvQzN1Ry1MTzk2T2hQTmR2X3hfbDdiTE5UTU5sMklINUNyQdIBzgFBVV95cUxObnN4UWxrYTRoUFlWcGlwbWs1VVRnalhPZzR5MXpKazQ1T2R2WC1mc2I2N2Rhd3BMTVQ1bVY1VlhrMjF0bWF2aWxfRTh0ODNJVkVlMDhFMDdGb2xWbUF4SFNuNWQzUnB4SldQWmFTRTZMVU0tUjBBNDRoODRPOFhTbnVOcjJxaHNtbHBkOXVnN1ZtbmRjYloxUjM5ZzBFWllwV3BLVDh1R1JlTXcwdnJWQ01Ta19zY2s0WXF4amR0dzhJak1aMHRXWkVfZ3JIQQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNEZkc2hMT3RRTGphcGY3WXpkcUxtSUgybldNYWxJSnF6em5TaWdKLVhaWW9OQndxdy1NVWpvZ0NEdE50VnhlYmxqa1BDalFpSzNxeUstMDY3cDdpR1A5UFFPaHBjYmZJSWg2MHRLdk9CSjBiaXhkUjVQcTBsc0RHNDhTWHhVS3RVY0Rjb2M3ZjRvYU5TN3RSSTVsNThvQzN1Ry1MTzk2T2hQTmR2X3hfbDdiTE5UTU5sMklINUNyQQ?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:45bff309dcac",
+    "titulo": "Lula sobe o tom em discurso ao lado de Milei: 'Nem Putin, nem Xi, nem Trump vão ajudar a América do Sul'",
+    "veiculo": "O GLOBO",
+    "data": "2026-12-04T15:39:59.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZHFpbnRvb09GVzM0LUlKc25EdDRrYk85Mk9naTQyeWltNXlPNXBkcWdNVFBRcHd3Q3kzSHo3R0NkYzZsSnFucEhuZG40SGJPWWNmWlRjdVM5VW5iNUh0enRpdi1iR3NyNzJ4RHV2bHFrY1M2TjY0TmtsZ0xyUkM4VHM0dkxyazF3MDB6VHB1N09MWldnN0x0VE9HVmEzTmc5Y1VMcHpFR0hKOU84ZldEa3V2OXUwazA2RXppdXJCVXlwTk1xVjRpSHNDR3BlRWlmZDVSVTVqTVpsWVdkUGptZXY5dkxheW5RcllF?oc=5",
     "origem": "google-news"
   },
   {
@@ -93,6 +117,14 @@
     "veiculo": "CNN Brasil",
     "data": "2026-12-04T14:04:30.000Z",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYTNPVlZQR2dJN1hNQnlmbGVjN19qUlBHdktsU3RrdnBFdHlMUmNscm9ZVm84WGJnWUplYXNtbi1iRVJwVnlRcUVabkRqZ1FaVnF2WWhHdFd2Y0NxWWxYZHkzUnNYQmp0X2FaZ0ZwR3RJU3RRazV1bUZQNHNCT01yOWJlVjQxQ05mYktTMldTaVRJZ3l4cWZkZVItV1ZvVm5Rd21rWHRrYTBlcnYwa0xEVzY5T0w?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:c1b056324a16",
+    "titulo": "TSE analisa contas da campanha de Lula e Alckmin nesta sexta",
+    "veiculo": "Congresso em Foco",
+    "data": "2026-12-04T14:01:05.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMzlLb3dJVV84OGZBb200a1N1a095VHVpWndIREJpbkJqTHVic29jOEdFZ00zQXJUOGtWMGFwSkhmRDJ5QkZMa2I2dFBKUlZ1VGNuMGMwWnp5NEVPRUhHUmhqZTI2MEJPUlE0ODJpVFhlQlMtZ1VTbkVhT3RKYm00MnFpeF9GXzZ0QU1mcGJBX1F6T0dfU21oMENZVS1IRi1zODhvN3F5bFlkTzZGQ1BB?oc=5",
     "origem": "google-news"
   },
   {
