@@ -382,7 +382,7 @@
     "hora": "09:00",
     "titulo": "Reunião bilateral com o Presidente da República do Paraguai, Pedro Alliana",
     "local": "local de hospedagem",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -401,7 +401,7 @@
     "hora": "10:00",
     "titulo": "Fotografias oficiais dos Presidentes do Mercosul, Países Associados e Convidados Especiais",
     "local": "Edifício Mercosul",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -420,7 +420,7 @@
     "hora": "10:10",
     "titulo": "Sessão Plenária da 69.ª Cúpula de Presidentes do Mercosul, Países Associados e Convidados Especiais",
     "local": "Salón de los Plenarios",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -439,7 +439,7 @@
     "hora": "13:00",
     "titulo": "Reunião com o Presidente da República Oriental do Uruguai, Yamandú Orsi",
     "local": "Edifício Mercosul, Sala de Conferências",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -458,7 +458,7 @@
     "hora": "14:30",
     "titulo": "Ato público popular de entrega do Prêmio Pepe Mujica para Integração e Democracia ao Presidente da República",
     "local": "Prefeitura de Montevidéu, Esplanada do Palácio Municipal",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -477,7 +477,7 @@
     "hora": "16:30",
     "titulo": "Partida para São Paulo",
     "local": "Base Aérea n.º 1 de Montevidéu, Aeroporto Internacional de Carrasco",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -496,7 +496,7 @@
     "hora": "19:00",
     "titulo": "Chegada a São Paulo",
     "local": "Aeroporto de Congonhas – São Paulo",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
