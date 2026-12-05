@@ -1,11 +1,27 @@
 [
   {
+    "id": "agencia-brasil:52d74b9dad67",
+    "titulo": "Lula e Orsi se encontram no Uruguai; nova ponte deve sair do papel",
+    "veiculo": "Agência Brasil",
+    "data": "2026-12-04T23:51:00.000Z",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-orsi-se-encontram-no-uruguai-nova-ponte-deve-sair-do-papel",
+    "origem": "agencia-brasil"
+  },
+  {
     "id": "agencia-brasil:4c632c5a7f27",
     "titulo": "TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin",
     "veiculo": "Agência Brasil",
     "data": "2026-12-04T23:06:00.000Z",
     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
     "origem": "agencia-brasil"
+  },
+  {
+    "id": "google-news:2c35536e02e1",
+    "titulo": "Em encontro com presidente do Uruguai, Lula promete construir nova ponte entre os países",
+    "veiculo": "Valor Econômico",
+    "data": "2026-12-04T23:00:20.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUEhJRVBDQnFZN3Z5YUZPVTZ2MTZ6X3FTc3F3c25sU1lkb1EyQkFmU1dBazI2MW9JWjBYc0VUa0VtTU5aMTh3S2Q0NE5XUmozU0M2VzBXU0t1em42VFdxMmxhcklLcnhYVjVSSmJsQjk1NnA4M1NMWU1RRUVJVjYtRG1SM2c2WERSWTg1UC1RVWZoc2ZNX091RGF5U25LXzBUdmloLWFlNU5aSXZqNjdzVXF1Q24zSFh2cGNYbjFpOTZRR0FnazdXSGoyTC1pdU1fUENJdUMzZkZleVnSAeoBQVVfeXFMT2Y0c3o4OFVCY01IVVlLdFZiOGtxN0RPaFdIcksxdWgwYXRQMWE4dzBlZEVvUWxCYjNOUnhObzlPeHhjczVXT0wwSmdkOTRyMWtfYTEwUmszT1kwY0lLV2tSbjVqUmJYbFUyRnJmNUZ0SHhpZXF6Q0J0NGxMVW1fSXRFa2kwMnFfalA5Yk83dDdWOGluVVVZMnVlWkZMcXZudC1IQVd0VEFUWU5CUzFUSXBPSE9KZDZVcXAwRG1jcVRCbms2X3g1UzNnTkpaNy1iQ29RMGhHdnNOUHZPVjVTLW5XMVhxNzk4UkR3?oc=5",
+    "origem": "google-news"
   },
   {
     "id": "google-news:a970ca850070",
