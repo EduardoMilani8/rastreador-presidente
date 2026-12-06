@@ -1,5 +1,21 @@
 [
   {
+    "id": "agencia-brasil:3f6482db8b37",
+    "titulo": "Lula diz que Brasil trabalha para zerar apostas on-line",
+    "veiculo": "Agência Brasil",
+    "data": "2026-12-06T16:51:00.000Z",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-trabalha-para-zerar-apostas-line",
+    "origem": "agencia-brasil"
+  },
+  {
+    "id": "google-news:a28d1980023b",
+    "titulo": "Lula diz que Brasil precisa zerar apostas on-line",
+    "veiculo": "Agência Brasil",
+    "data": "2026-12-06T16:51:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUUtkZTBWTXJUYlB2Tmc3TlBibERwcnFRdktDU0Nob29iX1ZLUEpnRkJuczZvMkZ4WS1GUk1GVTRsYVpFc2hnTnZTTFpWNmVXNDZGUnl6U1o0UFNqNHd4OFc4eWRLMkJIdE1qSVBmQVV0dGkwaEFjVEJpMDFGS3BFTVpxUlUtdVhNXzVSa0lCNTBQN2RzWDZJRURKcWo1NW1VY1BYTTVKSQ?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:49d6032a6fcd",
     "titulo": "Lula diz que conversará com partidos aliados nesta semana para formar governo",
     "veiculo": "G1",
