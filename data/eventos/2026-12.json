@@ -509,6 +509,24 @@
     "historico": []
   },
   {
+    "id": "planalto:solicitacao-de-credenciamento-para-cobertura-da-imprensa-privada-deve-ser-feita-ate-dia-23-12",
+    "tipo": "comunicado",
+    "data": "2026-12-07",
+    "titulo": "Credenciamento de imprensa para a Posse Presidencial em Brasília",
+    "status": "publicado",
+    "ementa": "Solicitação de credenciamento para cobertura da imprensa privada deve ser feita até dia 23/12",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/solicitacao-de-credenciamento-para-cobertura-da-imprensa-privada-deve-ser-feita-ate-dia-23-12",
+        "coletadoEm": "2026-12-07T22:30:23.402Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
     "id": "agenda:2026-12-07:10:00:1",
     "tipo": "agenda",
     "data": "2026-12-07",
