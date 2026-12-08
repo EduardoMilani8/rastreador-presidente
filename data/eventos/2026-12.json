@@ -584,6 +584,24 @@
     "historico": []
   },
   {
+    "id": "planalto:presidente-lula-participa-de-evento-dos-300-dias-do-pacto-de-enfrentamento-ao-feminicidio",
+    "tipo": "comunicado",
+    "data": "2026-12-08",
+    "titulo": "Presidente Lula participa de evento dos 300 dias do Pacto de Enfrentamento ao Feminicídio",
+    "status": "publicado",
+    "ementa": "Cerimônia marca os 300 dias do Pacto Brasil entre os Três Poderes para o Enfrentamento ao Feminicídio, às 9h, no Palácio do Planalto, em Brasília (DF)",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/presidente-lula-participa-de-evento-dos-300-dias-do-pacto-de-enfrentamento-ao-feminicidio",
+        "coletadoEm": "2026-12-08T17:30:26.194Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
     "id": "agenda:2026-12-08:10:00:1",
     "tipo": "agenda",
     "data": "2026-12-08",
