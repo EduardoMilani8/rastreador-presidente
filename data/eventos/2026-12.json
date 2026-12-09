@@ -638,5 +638,22 @@
     ],
     "confirmadoPor": [],
     "historico": []
+  },
+  {
+    "id": "planalto:coordenacao-da-posse-presidencial-2007-divulga-modelo-de-financiamento-da-programacao-cultural",
+    "tipo": "comunicado",
+    "data": "2026-12-09",
+    "titulo": "Coordenação da Posse Presidencial 2007 divulga modelo de financiamento da programação cultural",
+    "status": "publicado",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/coordenacao-da-posse-presidencial-2007-divulga-modelo-de-financiamento-da-programacao-cultural",
+        "coletadoEm": "2026-12-09T10:30:24.589Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
   }
 ]
