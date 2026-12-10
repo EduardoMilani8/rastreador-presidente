@@ -1,5 +1,13 @@
 [
   {
+    "id": "google-news:afa197227027",
+    "titulo": "Davi participa da diplomação eleitoral de Lula e Alckmin no TSE",
+    "veiculo": "Senado Federal",
+    "data": "2026-12-10T22:36:17.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdi1EdzJETVpYVU5DT29ScUF1X3JPWEIxN1hBRUdubnBkdEdjMllTUVAyeXZtbmp3WkQ1TUpDd1B3UmZyT1p1SnNYaVFaV1pWM1BsLVo1ZDZYVDg2MS1ZNE1GQkh3WjVMUlhiLUlZXzFWZl9NbjZVa2F6Vno2cXdXNFloaGoxTm43LWgwRTBoYm90bWFkcGczMlNvVk9ld1hyNUJsOFo5WVlCcG5zVFNaUktBSG83dnJPdWZIVw?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "agencia-brasil:55140ec25ca3",
     "titulo": "Lula e Alckmin são diplomados para novo mandato presidencial",
     "veiculo": "Agência Brasil",
@@ -8,11 +16,11 @@
     "origem": "agencia-brasil"
   },
   {
-    "id": "google-news:85c91d1bc548",
+    "id": "google-news:43c49284893d",
     "titulo": "Presidente Lula participa de cerimônia de diplomação",
     "veiculo": "Agência Brasil",
     "data": "2026-12-10T21:58:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZDlPTnYxVUprSVFWTnpkcHRJSFlsbDg2cmUtMTMwSEx4ZEFLSWRCWTNmbG53QnVwM292cWJRRHZnYTlTZzhwSHZISmdJei1FbzY0UmpRaE5GVXJaTTQwX050S25ycWQ5SlBlMU9NNS1kMjJxZzVGdS1KRGJqaVVFbFlJVHVyTFkzcmxpa0cySDZDQ1k1a2Y1WmJ5YnJnZ0tENS0tTFRRS3kwUm95TWFPUFZfY2o?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOGtsYTFTSFRtLWJRa1pQWjhlSEJTcWdJdlVZaDU2ckh1R09oR1BTZ3E2ZW1UZWV3aGNyTngtSjUxMUZOdXlYU0ZNZkQza0dtaVVab3NMekNjMjBfLTdxeTlRZE1tX0JKejRfVFVjek04Nmxtc01wVjdCY01DSGVvUnNxeEc2OXUzUjEzRzZYQmhlLUZBbnhabS1iaVhGdERqaF9QazktQmRlaXNwLWVYT3FQRlg?oc=5",
     "origem": "google-news"
   },
   {
