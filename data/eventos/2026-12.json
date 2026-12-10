@@ -672,5 +672,24 @@
     ],
     "confirmadoPor": [],
     "historico": []
+  },
+  {
+    "id": "agenda:2026-12-10:17:00:1",
+    "tipo": "agenda",
+    "data": "2026-12-10",
+    "hora": "17:00",
+    "titulo": "Solenidade de Diplomação dos eleitos para os cargos de Presidente e Vice-Presidente da República",
+    "local": "Plenário do Tribunal Superior Eleitoral",
+    "status": "agendado",
+    "fontes": [
+      {
+        "nome": "agenda-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-12-10",
+        "coletadoEm": "2026-12-10T11:30:28.847Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
   }
 ]
