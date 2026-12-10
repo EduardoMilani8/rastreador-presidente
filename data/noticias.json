@@ -1,10 +1,42 @@
 [
   {
+    "id": "google-news:ae97f71ead1a",
+    "titulo": "Sem citar Flávio, Lula diz que rival não tinha tamanho para presidente",
+    "veiculo": "Poder360",
+    "data": "2026-12-10T22:42:10.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc09WbF9rSk9PaEJYQ1hCMlZDZXY1eFJEaHlIUzM3dnY2MDlMX2NFTWZna000bUo1ZW9jX294OVZMa3pkbmJRY2RhS3JrZEwtTGVLdS1uT2tHRVJIWk16empLYnBCeDdWN2NnMExsVkdjSVhHVzQtbEIzVkdSaXJaS0J1am9CLWUtaHR2N3ZZQWlsaDdQSEE0ODBrQUFxWjF2N0VTaU1hWDlnTWQyd1RuRTBR?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "agencia-brasil:b4c1865f94c6",
+    "titulo": "Lula diz que enviará projeto para regular supersalários de servidores",
+    "veiculo": "Agência Brasil",
+    "data": "2026-12-10T22:40:00.000Z",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores",
+    "origem": "agencia-brasil"
+  },
+  {
     "id": "google-news:afa197227027",
     "titulo": "Davi participa da diplomação eleitoral de Lula e Alckmin no TSE",
     "veiculo": "Senado Federal",
     "data": "2026-12-10T22:36:17.000Z",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdi1EdzJETVpYVU5DT29ScUF1X3JPWEIxN1hBRUdubnBkdEdjMllTUVAyeXZtbmp3WkQ1TUpDd1B3UmZyT1p1SnNYaVFaV1pWM1BsLVo1ZDZYVDg2MS1ZNE1GQkh3WjVMUlhiLUlZXzFWZl9NbjZVa2F6Vno2cXdXNFloaGoxTm43LWgwRTBoYm90bWFkcGczMlNvVk9ld1hyNUJsOFo5WVlCcG5zVFNaUktBSG83dnJPdWZIVw?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:89d39aa0bff0",
+    "titulo": "O presidente do TSE (Tribunal Superior Eleitoral), ministro Kassio Nunes Marques, afirmou nesta quinta-feira (10) que o presidente Luiz Inácio Lula da Silva (PT) tem a \"experiência necessária\" para governar o Brasil e enfrentar um cenário internacional desa",
+    "veiculo": "Instagram",
+    "data": "2026-12-10T22:33:41.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZenlmSC1fSGd5MkxJUkpjYVlqd2phdU5PRnh0dkpzNXdDMXFvS2d3aE80dWFmN0JicTJFVG1aYloxeFVWaVYxSXZYRWJKRl81b3c?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:5666d5cdd88e",
+    "titulo": "“Não sou o presidente de vocês, sou vocês na presidência\", diz Lula",
+    "veiculo": "Poder360",
+    "data": "2026-12-10T22:26:03.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObXlab2FpdVRsUEF2YTZrekhuNE91YUdsZ2NEWHNhZWdLbWVadFhmcU5TUldpcnNlejY3dFRhUlZLQklaVVJmeDVNaUU1TWljaHNUMXhueWVUUlY1NTZfbnRjVnVDdy1SQUZvMlljbV9laWtkdzRQM3pnT1ZhdXVhNUtucl8xTFJyOS0tVGpRZDVJRDFSMlktbWNqc2tNWlJKNmFXbi04Mjgzdw?oc=5",
     "origem": "google-news"
   },
   {
@@ -16,11 +48,11 @@
     "origem": "agencia-brasil"
   },
   {
-    "id": "google-news:43c49284893d",
+    "id": "google-news:22a5af939474",
     "titulo": "Presidente Lula participa de cerimônia de diplomação",
     "veiculo": "Agência Brasil",
     "data": "2026-12-10T21:58:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOGtsYTFTSFRtLWJRa1pQWjhlSEJTcWdJdlVZaDU2ckh1R09oR1BTZ3E2ZW1UZWV3aGNyTngtSjUxMUZOdXlYU0ZNZkQza0dtaVVab3NMekNjMjBfLTdxeTlRZE1tX0JKejRfVFVjek04Nmxtc01wVjdCY01DSGVvUnNxeEc2OXUzUjEzRzZYQmhlLUZBbnhabS1iaVhGdERqaF9QazktQmRlaXNwLWVYT3FQRlg?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFRLQVNSV0hFX3dpRS0yLTFQYzhNQXdaVzBORFZRVXB1Q2c4cndyT0Y4VUJVSWRuNDNGZkxpdnlNRUpFbDJOR250Z3JmR1FWS0lySk9EREM4amdtS3E2ZjBTVG5uMDBDUjR2MmcxTjM2czE1a3ZHMGY1V2hIMXNzNzdSam5tQ2xPaUo2b2pKcFBVWUxzd1g0YXl5WUluZjF1aWZ4V1E3aTJGOWpWakR1TXdBM1A?oc=5",
     "origem": "google-news"
   },
   {
