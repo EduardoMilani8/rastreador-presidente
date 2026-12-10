@@ -1,5 +1,21 @@
 [
   {
+    "id": "agencia-brasil:55140ec25ca3",
+    "titulo": "Lula e Alckmin são diplomados para novo mandato presidencial",
+    "veiculo": "Agência Brasil",
+    "data": "2026-12-10T22:03:00.000Z",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial",
+    "origem": "agencia-brasil"
+  },
+  {
+    "id": "google-news:980cfdced31d",
+    "titulo": "Presidente do STF faz ressalvas ao governo Lula sobre corte linear de 30% no Judiciário",
+    "veiculo": "JOTA Info",
+    "data": "2026-12-10T21:52:53.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdFduUXR5c21mNW81VllTTGRlWmNzYkpOZXN3RnJ5R0lGV3IwNWZlRlJDRXQ0QWF3YjZBNVRiQ1IwanlDWmZ5bk1Zd1o4azlLVEIxaWR4OWRwMmxrQThhcUV1MUwyOUZBWjFCUjlVdEdfbFZUWlVoXzBsN3ZhTnZ4ZVQzZEhfRFBCMXZFcDF2MzNMdmJuUElsNGw1NnF1aVBkRW5RZ2pZWHEwWGJpaGN2NkF6NERGYWZwdG1iNXRoWkI?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:2bb0afeda808",
     "titulo": "Lula escolhe Rafael Fonteles para MEC e abre disputa por sua sucessão no PT",
     "veiculo": "Estadão",
