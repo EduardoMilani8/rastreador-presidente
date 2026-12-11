@@ -1,5 +1,13 @@
 [
   {
+    "id": "google-news:8d7822884132",
+    "titulo": "Institucional",
+    "veiculo": "Senado Federal",
+    "data": "2026-12-11T01:04:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQck5QZGtfYVpoLWZIeS1ZOW54bTU1dWs4WlhRWkxWM09qVFV6ZEF6X1JtS3lYWmZERkhBQ045VHMyS0FXM2h5Y2RpWmtRM29MZzFiNDBSZm5Jbkw2dzd6Y25TOE1KY0RDd0t5TnpmSUsxSGpKZERFS1p6aGlBTzRmejY0ZFhObUtSNVJwTTkwbG81QnY3VG5udWpWMTNaSXZXMU1yZGhfWEV1XzY4X2g2YzVnSjdRb016RGhYLVlXY3Jhb2ZUQm5HdFM0eVRrdEhrZWJPdjBGZHVZQ3oyckFZ?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:8d7dcac2ae17",
     "titulo": "Opinião - Paula Coradi e Juliano Medeiros: Qual é o caminho da esquerda no Lula 4?",
     "veiculo": "Folha de S.Paulo",
