@@ -674,6 +674,24 @@
     "historico": []
   },
   {
+    "id": "planalto:lula-e-alckmin-sao-diplomados-pelo-tse-para-novo-mandato-presidencial",
+    "tipo": "comunicado",
+    "data": "2026-12-10",
+    "titulo": "Lula e Alckmin são diplomados pelo TSE para novo mandato presidencial",
+    "status": "publicado",
+    "ementa": "Ato formalizou a escolha dos eleitores nas urnas, garantindo a reeleição do presidente e do vice-presidente da República",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/lula-e-alckmin-sao-diplomados-pelo-tse-para-novo-mandato-presidencial",
+        "coletadoEm": "2026-12-11T00:00:37.712Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
     "id": "agenda:2026-12-10:17:00:1",
     "tipo": "agenda",
     "data": "2026-12-10",
