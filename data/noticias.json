@@ -1,5 +1,13 @@
 [
   {
+    "id": "google-news:be92b37730d9",
+    "titulo": "O governo do presidente Lula (PT) discute uma forma de taxar as big techs desde 2024 e formulou uma proposta que destina o dinheiro da contribuição para sustentar empresas de jornalismo, mas sem definir como o dinheiro será distribuído e nem quem se",
+    "veiculo": "Instagram",
+    "data": "2026-12-11T11:18:41.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tWF9iQjk4VkpJQ3JHdTRYcHAzNzBDT09acUdDMGRKT0xxcWVWaWk2UTRPOGI1T1NnRVFuMmVJVnMtQzM0ZUtBSVYwNmRybGdqS1E?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:86d9ccbc8cf8",
     "titulo": "Óculos escuros, Janones tietado, centrão em pé: como foi a diplomação de Lula no TSE",
     "veiculo": "JOTA Info",
@@ -246,6 +254,14 @@
     "data": "2026-12-10T22:03:00.000Z",
     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial",
     "origem": "agencia-brasil"
+  },
+  {
+    "id": "google-news:6d6a1624f4cb",
+    "titulo": "Lula e Alckmin recebem diplomas do TSE e ficam aptos à posse",
+    "veiculo": "TV Brasil |",
+    "data": "2026-12-10T22:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFNyZlFhVUVMWGE4b2dJbTJ5dmxNZmR2UDkwWDA2dkFINng0MkJtbkJyYlN1QnJQUFNsck5mZF8tWUpIVlhiNThQT3ZaZC1xQ0FfUTFjY0hZRVBJZzcwa0xVLUstelJPZzdlbkNIVHAyejNRbTdDU2ExMkN3ZmxNeE95NGI3M3JkR0dKQnZKeWxzb0RyaFlHdjR3aXp1ZkZjcnpTTzNMOTJyY2ZQN0Fv?oc=5",
+    "origem": "google-news"
   },
   {
     "id": "google-news:00a88273dc30",
