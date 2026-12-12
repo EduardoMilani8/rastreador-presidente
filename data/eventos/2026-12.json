@@ -709,5 +709,23 @@
     ],
     "confirmadoPor": [],
     "historico": []
+  },
+  {
+    "id": "planalto:coordenacao-da-posse-presidencial-anuncia-novas-atracoes-da-programacao-cultural-e-divulga-nome-do-festival-da-posse",
+    "tipo": "comunicado",
+    "data": "2026-12-12",
+    "titulo": "Coordenação da Posse Presidencial anuncia novas atrações da programação cultural e divulga nome do festival da posse",
+    "status": "publicado",
+    "ementa": "Festival do Brasil faz parte da cerimônia cívico-popular da Posse Presidencial, que será realizada no dia 5 de janeiro",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/coordenacao-da-posse-presidencial-anuncia-novas-atracoes-da-programacao-cultural-e-divulga-nome-do-festival-da-posse",
+        "coletadoEm": "2026-12-12T15:50:20.228Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
   }
 ]
