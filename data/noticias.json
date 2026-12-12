@@ -1,5 +1,13 @@
 [
   {
+    "id": "google-news:4ffae615aefa",
+    "titulo": "‘Festival do Brasil’, na posse de Lula, tem mais de 30 atrações confirmadas",
+    "veiculo": "Partido dos Trabalhadores",
+    "data": "2026-12-12T19:53:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVVMeUxFX20zYXBQbmF0MWJ0Q2RVSWlKSDViMnI4SExDS3A1YjktMnR6VU55ZmlkS3NiUXRPbEFpZk9tYnhZOVh2Nzg1bUkybHgwd3FnT1NaNUhBSXFqXzA0MFJwWmpRdThMRDUzR2l3WW5LRmxoTkVuRjgwTzc4eldQWmd2YWhoZERhRzNQeFdIWFRm0gGcAUFVX3lxTE04WENUUlVKdXJKeDNHQVRVT1RMdklDYWxwX0l4QlNwNFNITWFKaE1NOGczZXJxY3p3UXRzQ1lsWGlaZmdFY0wxS2t4ajFzQjFwYmI3NmE1LTZSLTdqMERrWjlJVkE0Y09nbWpPSk50WDVSR3d2SzVmTzdkZC1yU3VUaS1HX1haWkgxZWdRWDVLMjNFZzVucVIxdHhyOA?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:e26639e8eb37",
     "titulo": "Mais 31 artistas e bandas têm apresentação confirmada na posse do Lula",
     "veiculo": "Agência Brasil",
@@ -70,6 +78,14 @@
     "data": "2026-12-12T16:26:00.000Z",
     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2",
     "origem": "agencia-brasil"
+  },
+  {
+    "id": "google-news:ac198dbbe92b",
+    "titulo": "Confira todas atrações musicais e nome do festival da posse do quarto mandato do presidente Lula",
+    "veiculo": "Agência Gov",
+    "data": "2026-12-12T16:15:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWm1aVThPX21rdU1RUEJCd1d5WmplT1Y3OWpXRWRWUU1jZUNfWlFjZFIzUlBZeDNMUlY3YldTSFNHYW4yb3RhUE9zblpwT3VTYktBNFk1dlpET1NpVmQ3S09VVWxBa0RuZWJHc3BmcVpQLU1FSlJRMFNSYjVwU3BqSklPOUp1VHJDRTNmdksyZmM3T1VhbEFWOGdKQjNCLXFiNVc5cTVUX1dDTHlJS29PTVZyQ0Q4Z0pESTJmbjFZTGY0c09XTVhHY0MzckVCUHA2Z2dzektDRi1Idw?oc=5",
+    "origem": "google-news"
   },
   {
     "id": "agencia-brasil:c1f9f36e46d7",
