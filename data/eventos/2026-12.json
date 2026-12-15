@@ -790,7 +790,7 @@
     "hora": "10:00",
     "titulo": "Cerimônia oficial de chegada dos Líderes do G-20",
     "local": "Trump National Doral, Miami (EUA)",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -809,7 +809,7 @@
     "hora": "10:15",
     "titulo": "Fotografia de família",
     "local": "Trump National Doral, Miami (EUA)",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -828,7 +828,7 @@
     "hora": "10:30",
     "titulo": "Sessão I: “Crescimento e Desregulamentação”",
     "local": "Sala Plenária - Trump National Doral, Miami (EUA)",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
