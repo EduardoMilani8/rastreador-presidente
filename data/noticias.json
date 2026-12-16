@@ -24,11 +24,11 @@
     "origem": "google-news"
   },
   {
-    "id": "google-news:50b7ab44f40e",
+    "id": "google-news:05d5376a2176",
     "titulo": "Presidente Lula durante coletiva no G20",
     "veiculo": "Agência Brasil",
     "data": "2026-12-16T16:16:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV3luUzVNRXQ1NVBDQnpoVllCMDRQZE9FUDVPbVV3VVVmT1MyN3BEN0hwa2gwaWgxYTRIdmx0d01KZUIyeXZCbFlSckIyMW9FbG1xaG94ODcxREFWVDFFTjBVTjJieXdKZXdXdHExbnYtODhjM0FrM2k1b1BNZzNkcTJwVVgyOUtUWFNoUHRBYVk3UFVEYW1ueElWaTlKUzlI?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUTQ4VXJfanhzLXhxQTNyaHU1RHU1SDVKRE5XclFxTUw5NWp0a1VXT1RLalFRa1NmTklHdEltamRMcFZSSU9NNEFKVU82MnZMdDBSZldoX21veDloRnNDSm1RanA0R1cyZ0FOUDR2aEFxR1NTc3JoWUZEQlZKN3R4ZmE5VEpyNXU5bTRjRUlwMkdZMGI3Wnk3eG1RVzE?oc=5",
     "origem": "google-news"
   },
   {
@@ -45,6 +45,22 @@
     "veiculo": "CNN Brasil",
     "data": "2026-12-16T15:34:43.000Z",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR2h0ZlVBVUFFWHJMVUNkV25Yam1UckRCRWRpS3J2VWhCZHVfU1cxWTJneWJHTE5yM3pBZVRWMkpsVy1jcWoyRzJsRnFDLXpZczJpVjg5WGhjZEI1eHJXbzBZdjBQRWYyN01LeTQ2a2NnaW9vWHMyN0M4MXZkbmdSc3RmT2NaelBibmpzSDREM3h6SV9aWWlKWngyV1pNdjl1TDJycWszYzU2TFVGdjh3ODJjMmw?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:49878b4ab5ea",
+    "titulo": "Lula paga para ver ao assumir confronto com Trump; empresários temem reação do americano",
+    "veiculo": "G1",
+    "data": "2026-12-16T12:37:09.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQkN5eGRKaG1tb3NEMHNhNVRQRW5mOHo1UDJsNklNdlpHTDNPSnVfOTROOGUtX2lsTUpzUVp3VHFvM1hMRlJvUXd5Mk40Vnk2RGRtWThFU2M3ZGJaYjdJbzNrTzBPR1ZKZFVPSmZNQkNka2U4NFNtdThETkFtOEEyQXJsblRtdml6ZDBNZ2N4ODY1V3dHT3NVYmJGd0NzUjh4aWNxV1h1NVBGb0JMVTViWGVtNEtaXy1SSlJWSlpIa3lwMUl3MnZPNVdjMDctZW90TmREMTNPcVh6bWc4OXU5aXlfdlJHZHo2ZThN0gH6AUFVX3lxTE9UZTBOMzRiMkRBVmtTdFBKQ050ZDhCWlc2MTQwTHN5OFNacHU5WVdnVDY5VFAtOVNVQTlhTEkxTTM3QVJ2ckJlcXFmZDJSZ0FmWEdsT2tMZlViRkR2VW1LeGxMOF9JdkVjeUJMRmRIemhBRGdXYzBjdFF0RE04X2syNHp4TTJsOEZ4dnQzZ3dqOWFfaUh5bmZWQi1tSkhTRTdYQkhPekpwN0NGZXQtdDUtbThUQ0NBUUllYndkYmwxNHl5WXR0M3F3cm1hVXY1aHBhbml6d2x4OU9NcGZHLU5hTFFIdUxYdWFQRmkydmlPZ2JtdTYwNWJjbEE?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:1ab6ca08b751",
+    "titulo": "Lula adota papel de antagonista e tom de enfrentamento no 'quintal de Trump', diz Bloomberg sobre G20",
+    "veiculo": "G1",
+    "data": "2026-12-16T12:18:47.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRENvSFBHT09tc0EtaUx0b3Z4cFl5NDh1c2ZLaDZKWkZFVzdaOS1iOFl4SldwZ24wWHplNDBQV1IwQ2xMckluaWJ2MEM0NkNuV3JDZG05a0RVdlplVmo3OHREd0dHY3NyZzdnNkxKa202OXk3NTMtWHdTWXFEa01OdjFKTVZMSzF0TWsxdzNyQ2tkQ2VzMndRLWF1elV6U21jRmRYbUY2eGhlLVZPYjQ3VE42OHF1djF4ekpVbTBOdGl1OFV1SDlSWS1CQkRZQzZra2tLdC11SEpTeFIwaHlrejRBeDTSAfMBQVVfeXFMTkxIbUdMUzg2LWo0V1ZWWnNyVE5nY3U1RkN4aUZTWDIzMHBVRDQ3bWYwTjNOeHU4REltWTBLNGcycTlJV2hoSnIwcl9USU9QdjBOcmRlWU5lUDlDV0ZvRGFoLVBUbDVmYVZ2VXBzQlp5bkdPd3gxN3RWcS1JaUxPNVIxZWlCRTh4V3BSLW9iS2dwd1ZuelhTSEJlSk8tWDRpbWJNUXNhT1hCcV9ZTmVJYlJDUFVudzFZOTd3akNCZVpyYlg4dVlpeFJ3ZFJXbXlVWmRKcElxb2VNOUQ5M1ppUkpER1lpN1hEaWhjQUlUUWVNTmkw?oc=5",
     "origem": "google-news"
   },
   {
@@ -296,6 +312,14 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:cbc3382e4bb5",
+    "titulo": "Após criticar pauta, Lula deixa de assinar declaração do G20",
+    "veiculo": "Congresso em Foco",
+    "data": "2026-12-15T20:49:31.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdnFyOFp5cjVHdTY1UTA5YUJ3bjZoU1hYUFA1Vlc0ajF0eGtBUTB1ODU1dTFtbFpGZldkUy1fYmI1ZVJ1bFNwY1BidWcyb0hkUWc5blR6dTZQbVo4eTQtOFFqcE5DazVOeldCRTFVMnlDRHdIY1RXVDZxX0xqYVdmZEUzcnZweWpERVFkRk5ZREV4aGlnRmdqSXh3bjlXMXZOU1hUaUE4YTY1c1V6eXc?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:03fe726c83bc",
     "titulo": "G20 vai na contramão da realidade ao ignorar mudanças climáticas, critica Lula",
     "veiculo": "Partido dos Trabalhadores",
@@ -317,6 +341,14 @@
     "veiculo": "Agência Gov",
     "data": "2026-12-15T20:15:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS0g3Nkc3X3JrMjhzVUNIeTJ4YkZSSzdKUVRFSHUwUDRjelpaa2FVTlhPdVAzUWJlVHJwZFY3TURzdWpTZldKcFdyYUNWMTQ3cGdLS3JVeDFybXNkcTRwaDNLVWZOaUJQUjRJZTNaSWtrSEluRlloQWVDRlJRSkRsR3hCLUdVMDJ3WUZkQkZrc01pMng0UXZGaEd5RnhMckNLTlBLZUJCcWhZLUlmMjVXUTYwZUMwRWoyVmdvbGh2TQ?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:35ea9dd0a708",
+    "titulo": "Lula é o único líder da cúpula do G20 a não ir a jantar oferecido por Trump",
+    "veiculo": "SBT News",
+    "data": "2026-12-15T19:51:21.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTFVXRHlZSkUxSWdhV3hhMHlaMy00T2duNUU4MmVtclZaTHdTb2tkVkpBUzRCblRjVFNpSDY1Y19qT2NRN0dmRXQzc04zUWMycUFmU0hRNzBVUjZoY0V5cGtNRVlZYno2QkpKRk1TT0xVZl9PV0pFUjRZN1hkSERMNHpMcXVkbTdCaXNwcWNQMFZKVU1OZUd1dXFFeHZtR1ZmUXlmMk5IalUtTHJkUWJDRGNvWVU4SFk?oc=5",
     "origem": "google-news"
   },
   {
@@ -1413,6 +1445,14 @@
     "veiculo": "O GLOBO",
     "data": "2026-12-12T15:23:18.000Z",
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVXVIVHdWZEtaWFBHbUpmUzdOd2UyQ2w3ZFpDQno2bmhiV2tWdnJQMUdRbk11M25OX2hBSnZ6SVNNUHo1azd1dkJTQ29LM2pSMTRvajVLRndYcWFEeUVUeS0xYlBsakZ6ZWQtSlROZFR1b2NONkVFbkNxeFc4aDJJOTVLUkhMVGpwdUVXNVlkLWJ2WTBkeTdqRzA0Nl9IOUpnajlwblVpdTRhbVJpaFpxOXI5ZmlJMHMxMllQRmZ4SjJyYTljbFdhdFpDYlAyaWdsQUVqNDFXdG1faVBRaEEzbW9jVGViQTgxV0dCZ1pLblVwQdIBgAJBVV95cUxPbWVSS3c5M1FwOVAwU1NqN3l5dVVlSURSTEU2UVViNXVCeEhaZmlxQ1FzdHdCaU9sN2pRTlVselF4ZG1qVVNkMXpKSnQyenh1RU1xRENoaHZGYl9KWjRGZHZsSlBiNVBraXNPWHdFd2lKUHdHTnRCbVE5aHJLTzVBQ2JhUDlOaHZOZjdnODU0clpBQWJ1d0dmZTAwc1RwMG91Y0ZVUGxRdEFsTFlZMm5RcllMNWptblNpNGo3eXQ3SVpiOG13cUkxcFJacWxEUHEzOVdBb0tQYUlqdDNPNVpMeWlYYU5CcnBaeE9lNG5ybmdrYmdVZjlkM2U4czZ2OXlE?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:f268109e8575",
+    "titulo": "Ao lado de Lula, Janja anuncia shows de Zeca Pagodinho, Maria Rita e Xamã na posse; veja lista",
+    "veiculo": "G1",
+    "data": "2026-12-12T15:22:51.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb2FIVVBHY0VWak85b3kzRTF0SGVkcFJQNDZNYmY5VDdvNXhzbTYxYm1ENWppV1J0djdiSDFrNzlxdlJXVTVLaWlnY1JTYTFiY3V1Q1ZEOU10cjEwRk5wa1RTYnhWTGdKaGY1NHZlQ09vdWN6aEVfbDI1MUNHUkFRb05fam1YMDdINlhPaTJCY0VhRkE3ZjdMdTJOeEhMTTUzN3ZTa3lMT0dMamxFRkNRem5qaXpGdmVkTXdzVFp4MmJVUC0y0gHTAUFVX3lxTFAyTGVTYUhLZWlMVnI5V2ticFpGYU83NEdManF5bXpHdWQ5RlFfMWp3R0xHajBsNFRub3MtaWxPNjFlY3ZVYWlXODJxcENSdmdBblR1cmpZcVppX0pQZEhaT0ROMGZEU01ZNjhtcm82bXBRZ0hfS1BKTXZKRVltcmJMZmE1MEFYcmpmWG9qemRaS3VfMm1qaWJzVXNXM1g2ekxZcE9XekJkRDZRa0dYc3JlVkxnU3lWc0hNS2tMc0pDNzdhd0YxN080VzJxNWRYRnZ5enM?oc=5",
     "origem": "google-news"
   },
   {
