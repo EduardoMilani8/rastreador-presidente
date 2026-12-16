@@ -1028,6 +1028,24 @@
     "historico": []
   },
   {
+    "id": "planalto:presidente-lula-participa-da-13a-expocatadores-2026-em-sao-paulo",
+    "tipo": "comunicado",
+    "data": "2026-12-16",
+    "titulo": "Presidente Lula participa da 13ª ExpoCatadores 2026, em São Paulo",
+    "status": "publicado",
+    "ementa": "Durante o evento, serão anunciados novos investimentos e políticas públicas voltadas aos aos catadores e catadoras de materiais recicláveis",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/presidente-lula-participa-da-13a-expocatadores-2026-em-sao-paulo",
+        "coletadoEm": "2026-12-16T20:40:17.018Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
     "id": "planalto:presidente-lula-sanciona-projeto-de-lei-que-institucionaliza-a-forca-nacional-do-sus-nesta-quinta-feira-17-12-em-brasilia",
     "tipo": "comunicado",
     "data": "2026-12-16",
