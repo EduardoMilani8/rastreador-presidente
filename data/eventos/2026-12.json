@@ -1026,5 +1026,23 @@
     ],
     "confirmadoPor": [],
     "historico": []
+  },
+  {
+    "id": "planalto:presidente-lula-sanciona-projeto-de-lei-que-institucionaliza-a-forca-nacional-do-sus-nesta-quinta-feira-17-12-em-brasilia",
+    "tipo": "comunicado",
+    "data": "2026-12-16",
+    "titulo": "Presidente Lula sanciona Projeto de Lei que institucionaliza a Força Nacional do SUS nesta quinta-feira (17/12), em Brasília",
+    "status": "publicado",
+    "ementa": "Na cerimônia, também serão assinados dois decretos: um cria a Medalha do Mérito da Força Nacional do SUS e o outro detalha ações da Estratégia Nacional de Saúde do Complexo Econômico-Industrial da Saúde",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/presidente-lula-sanciona-projeto-de-lei-que-institucionaliza-a-forca-nacional-do-sus-nesta-quinta-feira-17-12-em-brasilia",
+        "coletadoEm": "2026-12-16T19:20:30.943Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
   }
 ]
