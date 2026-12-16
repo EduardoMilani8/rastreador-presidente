@@ -1008,5 +1008,23 @@
     ],
     "confirmadoPor": [],
     "historico": []
+  },
+  {
+    "id": "planalto:presidente-lula-entrega-moradias-dos-programas-minha-casa-minha-vida-e-periferia-viva",
+    "tipo": "comunicado",
+    "data": "2026-12-16",
+    "titulo": "Presidente Lula entrega moradias dos programas Minha Casa, Minha Vida e Periferia Viva",
+    "status": "publicado",
+    "ementa": "Evento será nesta sexta (18), às 15h30, no Conjunto Habitacional Silvina Audi, em São Bernardo do Campo",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/presidente-lula-entrega-moradias-dos-programas-minha-casa-minha-vida-e-periferia-viva",
+        "coletadoEm": "2026-12-16T16:20:19.025Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
   }
 ]
