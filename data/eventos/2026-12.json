@@ -1101,6 +1101,24 @@
     "historico": []
   },
   {
+    "id": "planalto:presidente-lula-participa-da-filiacao-do-ministro-guilherme-boulos-e-parlamentares-ao-pt",
+    "tipo": "comunicado",
+    "data": "2026-12-17",
+    "titulo": "Presidente Lula participa da filiação do ministro Guilherme Boulos e parlamentares ao PT",
+    "status": "publicado",
+    "ementa": "Evento será no Sindicato dos Metalúrgicos do ABC, em São Bernardo do Campo, na sexta-feira (18)",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/presidente-lula-participa-da-filiacao-do-ministro-guilherme-boulos-e-parlamentares-ao-pt",
+        "coletadoEm": "2026-12-17T16:10:18.332Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
     "id": "agenda:2026-12-17:11:00:1",
     "tipo": "agenda",
     "data": "2026-12-17",
