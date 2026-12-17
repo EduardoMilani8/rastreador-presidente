@@ -14,8 +14,9 @@
       "desde": "2026-12-17T15:30:22.211Z"
     },
     "noticias-google": {
-      "ok": true,
-      "desde": "2026-12-17T14:40:24.015Z"
+      "ok": false,
+      "desde": "2026-12-17T16:00:26.849Z",
+      "mensagem": "Error: HTTP 429"
     },
     "noticias-agencia-brasil": {
       "ok": true,
