@@ -1083,6 +1083,24 @@
     "historico": []
   },
   {
+    "id": "planalto:lula-sanciona-lei-que-institucionaliza-a-forca-nacional-do-sus-como-politica-de-estado",
+    "tipo": "comunicado",
+    "data": "2026-12-17",
+    "titulo": "Lula sanciona lei que institucionaliza a Força Nacional do SUS como política de Estado",
+    "status": "publicado",
+    "ementa": "Medida prevê recursos orçamentários específicos e amplia a capacidade de mobilização de equipes para atuar em emergências de saúde pública, desastres e crises humanitárias. Cerimônia também marca os 15 anos da FN-SUS",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/lula-sanciona-lei-que-institucionaliza-a-forca-nacional-do-sus-como-politica-de-estado",
+        "coletadoEm": "2026-12-17T13:30:21.326Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
     "id": "agenda:2026-12-17:11:00:1",
     "tipo": "agenda",
     "data": "2026-12-17",
