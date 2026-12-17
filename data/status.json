@@ -1,8 +1,9 @@
 {
   "fontes": {
     "agenda": {
-      "ok": true,
-      "desde": "2026-12-17T10:50:17.974Z"
+      "ok": false,
+      "desde": "2026-12-17T12:40:26.626Z",
+      "mensagem": "2026-12-14: Error: Falha ao buscar https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-12-14: TypeError: fetch failed; 2026-12-15: Error: Falha ao buscar https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-"
     },
     "dou": {
       "ok": false,
@@ -10,17 +11,17 @@
       "mensagem": "2026-11-25 (edição): Error: Falha ao buscar https://www.in.gov.br/leiturajornal?data=25-11-2026&secao=do1: Error: HTTP 502; 2026-11-25 (edição extra): Error: Falha ao buscar https://www.in.gov.br/leiturajornal?data=25-11-2026&secao=do1e: Error: HTTP 502; coleta interrompida depois de 2 falhas de red"
     },
     "planalto": {
-      "ok": true,
-      "desde": "2026-12-17T10:50:17.974Z"
+      "ok": false,
+      "desde": "2026-12-17T12:40:26.626Z",
+      "mensagem": "Error: Falha ao buscar https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias: TypeError: fetch failed"
     },
     "noticias-google": {
       "ok": true,
       "desde": "2026-12-17T11:40:19.646Z"
     },
     "noticias-agencia-brasil": {
-      "ok": false,
-      "desde": "2026-12-17T12:30:22.574Z",
-      "mensagem": "Error: Falha ao buscar https://agenciabrasil.ebc.com.br/rss/politica/feed.xml: TimeoutError: The operation was aborted due to timeout"
+      "ok": true,
+      "desde": "2026-12-17T12:40:26.626Z"
     },
     "checagens": {
       "ok": true,
