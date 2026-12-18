@@ -14,13 +14,13 @@
       "desde": "2026-12-18T00:50:20.084Z"
     },
     "noticias-google": {
-      "ok": true,
-      "desde": "2026-12-18T01:10:17.460Z"
+      "ok": false,
+      "desde": "2026-12-18T02:30:25.542Z",
+      "mensagem": "Error: HTTP 429"
     },
     "noticias-agencia-brasil": {
-      "ok": false,
-      "desde": "2026-12-18T02:20:15.919Z",
-      "mensagem": "Error: Falha ao buscar https://agenciabrasil.ebc.com.br/rss/politica/feed.xml: TimeoutError: The operation was aborted due to timeout"
+      "ok": true,
+      "desde": "2026-12-18T02:30:25.542Z"
     },
     "checagens": {
       "ok": true,
