@@ -1211,5 +1211,81 @@
     ],
     "confirmadoPor": [],
     "historico": []
+  },
+  {
+    "id": "agenda:2026-12-18:10:30:1",
+    "tipo": "agenda",
+    "data": "2026-12-18",
+    "hora": "10:30",
+    "titulo": "Visita a estandes da ExpoCatadores",
+    "local": "Expo Center Norte, Vila Guilherme – São Paulo",
+    "status": "agendado",
+    "fontes": [
+      {
+        "nome": "agenda-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-12-18",
+        "coletadoEm": "2026-12-18T00:30:28.398Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
+    "id": "agenda:2026-12-18:11:30:1",
+    "tipo": "agenda",
+    "data": "2026-12-18",
+    "hora": "11:30",
+    "titulo": "Cerimônia alusiva à ExpoCatadores 2026 e ao Natal dos Catadores e Catadoras",
+    "local": "Expo Center Norte, Vila Guilherme – São Paulo",
+    "status": "agendado",
+    "fontes": [
+      {
+        "nome": "agenda-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-12-18",
+        "coletadoEm": "2026-12-18T00:30:28.398Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
+    "id": "agenda:2026-12-18:16:00:1",
+    "tipo": "agenda",
+    "data": "2026-12-18",
+    "hora": "16:00",
+    "titulo": "Cerimônia de entrega de unidades habitacionais do Conjunto Habitacional Silvina Audi e entregas simultâneas do “Minha Casa, Minha Vida”",
+    "local": "Rua Padre Léo Comissari, s/nº – Ferrazópolis, em frente ao Conjunto Habitacional Silvina Audi, São Bernardo do Campo (SP)",
+    "status": "agendado",
+    "fontes": [
+      {
+        "nome": "agenda-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-12-18",
+        "coletadoEm": "2026-12-18T00:30:28.398Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
+    "id": "agenda:2026-12-18:18:00:1",
+    "tipo": "agenda",
+    "data": "2026-12-18",
+    "hora": "18:00",
+    "titulo": "Cerimônia de filiação do Ministro Guilherme Boulos ao Partido dos Trabalhadores",
+    "local": "Sindicato dos Metalúrgicos do ABC – São Bernardo do Campo (SP)",
+    "status": "agendado",
+    "fontes": [
+      {
+        "nome": "agenda-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-12-18",
+        "coletadoEm": "2026-12-18T00:30:28.398Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
   }
 ]
