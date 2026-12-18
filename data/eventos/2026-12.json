@@ -1143,7 +1143,7 @@
     "hora": "11:00",
     "titulo": "Cerimônia de entrega da Medalha Oswaldo Cruz e de homenagem aos 15 anos da Força Nacional do SUS",
     "local": "Palácio do Planalto",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -1162,7 +1162,7 @@
     "hora": "13:00",
     "titulo": "Almoço com Oficiais-Generais",
     "local": "Clube Naval de Brasília",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -1181,7 +1181,7 @@
     "hora": "16:30",
     "titulo": "Partida para São Paulo",
     "local": "Base Aérea de Brasília",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
@@ -1200,7 +1200,7 @@
     "hora": "18:00",
     "titulo": "Chegada a São Paulo",
     "local": "Aeroporto de Congonhas",
-    "status": "agendado",
+    "status": "consta_na_agenda",
     "fontes": [
       {
         "nome": "agenda-planalto",
