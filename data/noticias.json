@@ -240,6 +240,14 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:5bf117e01f82",
+    "titulo": "Lula confirma Alexandre Padilha como ministro da Saúde no próximo mandato",
+    "veiculo": "G1",
+    "data": "2026-12-17T15:25:12.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbVlpcWdpV3dVM3NFVWJwQnloTXV1WlNDU0NJWGNQWW83NFBFUHVidUpIRmg0d2I4V1IzV1hjeTUyLUdDQmRWUkJidjdWdUd5UndkZ2RtZTFDTF8wOThieG5zbDlMaDZobS1ob3hfYmhZUFdwYlBLY2RDNXhMUGt1eVJYQ0plc3ZoSDl0bWtfVm82LVQxZDBCSUlWcnJhSmxwLWRYbFhuejBQcWxQLWlhY0pFVFNPY3EwNVVHbWNqR1RXRjJ6bTVz0gHWAUFVX3lxTE5BbDZpMlY4dy05QWpUaUhyX1U4QUpvTUlsVU1fd29PQ2ZlRF81X0dReW5UdWQxOHJ4cFljcEN2NVl1NERCRDZKeDczQVgzWHBxanBFb3ZNVUg2eUp6WXpTbjlMeFZXdmVVWFJVeWtQQUFkQ2NxTlpMTm5hRmgxZTdYWHo1Vm1KQkNSX0h4akJUdUxfUFNTX2lEUnV0VXhkZ3pyZVpydmVfMC1RMEhtOVI3dFlKdEMtT1F5OUI4dkFhakJOYk9jRGszQXBuV2JVTy1wcnFPeXc?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:17fcb0195209",
     "titulo": "‘Temos que isolar a ultradireita para que Lula possa governar’, afirma presidente do PT",
     "veiculo": "Partido dos Trabalhadores",
@@ -1432,11 +1440,11 @@
     "origem": "google-news"
   },
   {
-    "id": "google-news:849797bd548d",
+    "id": "google-news:380b9bcc04d2",
     "titulo": "Governo Lula tem avaliação negativa maior que positiva em 8 de 9 áreas, aponta Ipsos-Ipec",
     "veiculo": "G1",
     "data": "2026-12-14T13:43:25.000Z",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdVdaXzBmQ1ZodFpMYTQ0Q2VQQ2lZZ3FVODhkbzZyVVhmXzItRmdDRHpQTDJ1cnJZY2M3ZktxWVpaTEdHSmYzZWlMZDU0WmptUGZZMFdDRlpTbkd0UkJpNWxYeGhGbEVia2tVY0dBVEtlTEtJdl94VHJ4NVl6UVJ6UHk1SkNlMjdyT1YwZUNRSmlLSUFFZ1ltTmRR0gGoAUFVX3lxTE5EOHhwLXQ2d0Q2SFZRWWZucGRPNWtTdzBOcFFQZlBfVFplTklOckhkTVFZYng2ZHJoUmNqS3FnNnE2Rkd1TWJ5ZmJ5ekQweGtVZFN3aDBLbVcyeXVSdlEwVkdVcEQ3bXlaRjBZcjRSY2RTZk5mSzFHM1hhN1Nad202WTNvZkdmRTRlRlpsb1dSRldoS1kyckFJTTdfQlVueWVVc2lwTy1abA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdVdaXzBmQ1ZodFpMYTQ0Q2VQQ2lZZ3FVODhkbzZyVVhmXzItRmdDRHpQTDJ1cnJZY2M3ZktxWVpaTEdHSmYzZWlMZDU0WmptUGZZMFdDRlpTbkd0UkJpNWxYeGhGbEVia2tVY0dBVEtlTEtJdl94VHJ4NVl6UVJ6UHk1SkNlMjdyT1YwZUNRSmlLSUFFZ1ltTmRR?oc=5",
     "origem": "google-news"
   },
   {
@@ -1920,11 +1928,11 @@
     "origem": "google-news"
   },
   {
-    "id": "google-news:f268109e8575",
+    "id": "google-news:3c4d03bfd25e",
     "titulo": "Ao lado de Lula, Janja anuncia shows de Zeca Pagodinho, Maria Rita e Xamã na posse; veja lista",
     "veiculo": "G1",
     "data": "2026-12-12T15:22:51.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb2FIVVBHY0VWak85b3kzRTF0SGVkcFJQNDZNYmY5VDdvNXhzbTYxYm1ENWppV1J0djdiSDFrNzlxdlJXVTVLaWlnY1JTYTFiY3V1Q1ZEOU10cjEwRk5wa1RTYnhWTGdKaGY1NHZlQ09vdWN6aEVfbDI1MUNHUkFRb05fam1YMDdINlhPaTJCY0VhRkE3ZjdMdTJOeEhMTTUzN3ZTa3lMT0dMamxFRkNRem5qaXpGdmVkTXdzVFp4MmJVUC0y0gHTAUFVX3lxTFAyTGVTYUhLZWlMVnI5V2ticFpGYU83NEdManF5bXpHdWQ5RlFfMWp3R0xHajBsNFRub3MtaWxPNjFlY3ZVYWlXODJxcENSdmdBblR1cmpZcVppX0pQZEhaT0ROMGZEU01ZNjhtcm82bXBRZ0hfS1BKTXZKRVltcmJMZmE1MEFYcmpmWG9qemRaS3VfMm1qaWJzVXNXM1g2ekxZcE9XekJkRDZRa0dYc3JlVkxnU3lWc0hNS2tMc0pDNzdhd0YxN080VzJxNWRYRnZ5enM?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb2FIVVBHY0VWak85b3kzRTF0SGVkcFJQNDZNYmY5VDdvNXhzbTYxYm1ENWppV1J0djdiSDFrNzlxdlJXVTVLaWlnY1JTYTFiY3V1Q1ZEOU10cjEwRk5wa1RTYnhWTGdKaGY1NHZlQ09vdWN6aEVfbDI1MUNHUkFRb05fam1YMDdINlhPaTJCY0VhRkE3ZjdMdTJOeEhMTTUzN3ZTa3lMT0dMamxFRkNRem5qaXpGdmVkTXdzVFp4MmJVUC0y?oc=5",
     "origem": "google-news"
   },
   {
