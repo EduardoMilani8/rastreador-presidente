@@ -14,8 +14,9 @@
       "desde": "2026-12-18T11:40:15.228Z"
     },
     "noticias-google": {
-      "ok": true,
-      "desde": "2026-12-18T11:10:24.622Z"
+      "ok": false,
+      "desde": "2026-12-18T11:50:35.499Z",
+      "mensagem": "Error: Falha ao buscar https://news.google.com/rss/search?q=Presidente%20Lula%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419: Error: HTTP 503"
     },
     "noticias-agencia-brasil": {
       "ok": true,
