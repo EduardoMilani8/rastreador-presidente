@@ -8,6 +8,22 @@
     "origem": "agencia-brasil"
   },
   {
+    "id": "google-news:489a0256beec",
+    "titulo": "Governo Lula pede votação do PL da Misoginia antes do recesso parlamentar",
+    "veiculo": "Partido dos Trabalhadores",
+    "data": "2026-12-20T20:09:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTXJMdDdoT3U5dmNPWnctSHpkOGV6TV9KNEdtSTFxODYwY0xyaEN2c2pteDhTcXZ0bGdzTFBjRFd1aVR6MUdtS2lzV29KVnVLemFucnhNUGg0MkhEYmZVdTlLUTdHcEpydkNuX0JqMlZOUDQ1UkxGV053REktTHlCRnRxSWtibVJua29KNkZwRUVxb2NDTUFj0gGfAUFVX3lxTE82SU9mUTVZQ3NCOTk4ZEtWMFJtWWJLNzZQVlFvLS1BcG5FQlNoQlBYMFBIcTB5R2xpTV9CUkF5dFJRcmZlc09Td2VxaGpuOTFMcmhxeHlVcldjelByN2VhN09iZWotbGRFd19aVVNrQzAtM3BrX1FDV3VUVmo4bVNSOFBJaWlIQ3oyWnhwVEtRNU1rVkJhcjlaeXBuQnNYOA?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:231696fdd02c",
+    "titulo": "Alencar Santana será o novo líder do Governo Lula na Câmara em 2027",
+    "veiculo": "Partido dos Trabalhadores",
+    "data": "2026-12-20T19:59:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSWZyVWJMbkZXdDdRdnJ3SHdYYnlHNFNzY2tDeTJPSk1ObVRrVXBIQlkwVVhaSkw3RmFjNjB0RzdSVU9VX0RfTHh2VTdFTW0zelVyNElUT0pDMG80VmYxUE56eUNaUHh0QndNR2FaRjUwWTRMYXk0OGM3TDUtQ3g2ZVI0SlhkR2NOX3dIcXMxMNIBlwFBVV95cUxQZVJMdF9za1gtLTgxZHFIeEhOazlKcF9JT2E4V1BOOERqaE9IOGV2cXRsbmU1S3NpeDV2a0hLb2M1ZXduM0FURUR1azUtWGF6RnVoUFRIRUtEUVhIMkRjZGNNb0lqdGxIVEJfaXRpeEhkdnBFTXpycGZXSHBYYjhEX2pFM0JvSTZ5c1Bya0lrWWsxUDZrQ2FV?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:4bae917417b7",
     "titulo": "Posse de Lula terá mais de 70 artistas no Festival do Brasil",
     "veiculo": "Partido dos Trabalhadores",
@@ -101,6 +117,14 @@
     "veiculo": "O GLOBO",
     "data": "2026-12-20T15:28:10.000Z",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcUZmalI3bXhlZno2VmJnRTM0RU9CeTZucS1QcmtRRFpDNXhWSWhBWHVPUS1WVmRtRDRfVndjSDBFRHRFN2dwQXEyR1IxNU5GaE5pY0tIZHhiSkZxdjc4NGxrOFRNT1VMZ05wcWc0WElldFZRbXowYTRLSFFhTldjeWZqYlFRNnoyRVhlRm1ZZ0w4emlyVF9UUEF1UEN0akY1eGVQOXRJYmJ1QVBCWkVmUVdZVjhLSzlzWVlpdVowNGpxR2F1SnVudE11Tm1GOS14Q25kUdIB4wFBVV95cUxPQ1ZWNXB4NnFGZmYxeWRiZzZPNkE2Mkw4MnNHOHliZWFaREljZ0lqZmlNdVBwa1I1M0tKYXdOMjJScUxycnBSZlVzdzJod2xvRkc2VmdqMVpQZnhwS2tlQVhQRERVV0Q2M3BMMU1TQkcxNklhSHcxZnQtd1VYUERaNG5obDF5SUxyVlZ1RHFFbk1NTGRrejUyZjhDVTVJUVVaUXhzMW51U0x2QV8zZ3FiQTJybHNEam9qZVJPaVdwTmZnaDl3ODNuZ3oyZTRsRXJPSy1GMjR1NExBSVpEX2YzbnY2VQ?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:e8be4ebfde58",
+    "titulo": "Lula confirma nomes para Ministérios da Gestão e Inovação, Relações Exteriores, Cultura e Trabalho",
+    "veiculo": "Valor Econômico",
+    "data": "2026-12-20T15:27:01.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ1JOUEFCSGVESmtEc2Z5RmRXT3QxeGs4cldIdWF3bU8wRTJfSjRtb0toUjR0a3dyUE1ucnY5T3VtRWRCRVVTTlBkbnF0WDBVRU85eVpBa3IwOVhrSTNWeWVyQ19wQnhZdkhlaVRmM1ROSG9BUmpSU0hyZjdpTWRDOTF0b2ZaV2h5bUNUNnZjRU5ubnBxc1BSTEZSTkd4WGwwY0ZrSHRJMXBscGUwR3NmVWFPYWtuRjJsREplZnJaX3NfV3JEZ1NQcnlIU0lycG5RYV85MVlLZzVCVEhPajZsdTN30gHwAUFVX3lxTE9UbGtrbERVcWhTMUVwLUlZaXVoZUR4TTlvSTZpdExHc3VCUmgxeXZSV0dCa2xvR2wzRVhqaWZvOGZORERwZVdPYWZwOGpnLTNFUG9SM3V2UTduVGNSUjVTZjJWZjRiZDBiTUdPMzZjaF9mLVphNm5BaFB3RHAzT1dmMlpNQ3Rqdi1VZ3YySjBMdGZhTVNnZmZYRU9YMHNoOXZSRV9IM2FQaFNFbVN6dHJ2aHBwVkhsRVZxb2R2bWlNcEE1MFM0VFhtWGFUSFFXRDZHSnp3OG1MaU45QXVBajBSekU2X1ItM05lTFIzUWxuMQ?oc=5",
     "origem": "google-news"
   },
   {
