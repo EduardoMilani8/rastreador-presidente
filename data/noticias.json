@@ -1,11 +1,11 @@
 [
   {
-    "id": "google-news:3bec800fd5d8",
+    "id": "agencia-brasil:720ffc97bf33",
     "titulo": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
     "veiculo": "Agência Brasil",
     "data": "2026-12-20T16:36:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN0JrczVvWjZlaGdHM3J2SnlYcUtPWkxxa0VvX3Y1T2RPMFNlOW54c0RJcUVISldpY1JSU0xzSk53LVhycDZxWFN6YVV5YWVWN0l5cUdpQmdnaWptMl9oTUsxYl94bkhBcVJNZzVFLWk5c0Z1WWVzczgycjFRQURYeTZSN1lVZWY3TWQycnRuekxGMEpzVjVudkVzSTVFZXdybUFTbUNsOEZtVGVPb01fd0JJbDdLX1JicDhwWUpkUDhUN2g2VHc?oc=5",
-    "origem": "google-news"
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
+    "origem": "agencia-brasil"
   },
   {
     "id": "google-news:95f870127dfe",
@@ -29,6 +29,22 @@
     "veiculo": "Congresso em Foco",
     "data": "2026-12-20T15:30:06.000Z",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSGRpUWszQzB5OFhQWVQ2N01JRjFlM2dEOE1lV0pzdHRnaEdjY3lHdDN0RlhNckk4OG10cEJIc0Z3cjh0NDBncFp5ZWZkWnZRRzRsRWFndmdKbTBLS2ZUbGNIRE8xWmdudERHLXZMSEdQY01zYjd3YWI1TExPam5yUE1vZlNYaFFYdVRXZWppQVlUODJzakRLMXQwRDNrQ2RhOTdzTjhsNjIxWjg2TnkxbDUwQjVnRl9mRHc?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:270e5063caeb",
+    "titulo": "Lula confirma permanência de ministros em novo governo; veja os nomes anunciados",
+    "veiculo": "O GLOBO",
+    "data": "2026-12-20T15:28:10.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcUZmalI3bXhlZno2VmJnRTM0RU9CeTZucS1QcmtRRFpDNXhWSWhBWHVPUS1WVmRtRDRfVndjSDBFRHRFN2dwQXEyR1IxNU5GaE5pY0tIZHhiSkZxdjc4NGxrOFRNT1VMZ05wcWc0WElldFZRbXowYTRLSFFhTldjeWZqYlFRNnoyRVhlRm1ZZ0w4emlyVF9UUEF1UEN0akY1eGVQOXRJYmJ1QVBCWkVmUVdZVjhLSzlzWVlpdVowNGpxR2F1SnVudE11Tm1GOS14Q25kUdIB4wFBVV95cUxPQ1ZWNXB4NnFGZmYxeWRiZzZPNkE2Mkw4MnNHOHliZWFaREljZ0lqZmlNdVBwa1I1M0tKYXdOMjJScUxycnBSZlVzdzJod2xvRkc2VmdqMVpQZnhwS2tlQVhQRERVV0Q2M3BMMU1TQkcxNklhSHcxZnQtd1VYUERaNG5obDF5SUxyVlZ1RHFFbk1NTGRrejUyZjhDVTVJUVVaUXhzMW51U0x2QV8zZ3FiQTJybHNEam9qZVJPaVdwTmZnaDl3ODNuZ3oyZTRsRXJPSy1GMjR1NExBSVpEX2YzbnY2VQ?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:f8be6294cb44",
+    "titulo": "'Não gosto de lambeção', diz Lula ao explicar por que não se levantou para Trump",
+    "veiculo": "G1",
+    "data": "2026-12-20T14:48:38.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbzNUVERqd1pDWmxMUVdJM3NSVWhWQ1Bmc1FVSWZRazkyRDllQjZNWXRNYlduYnhFTXM5cndHVkNhVUlUT2pjOXd0aVEzWk1UUXBFa1owc1NQY0tQTllBdGlpMDhkYXFkbktCcFBRbVV0SDFTano2bWVObzZCM3VYUnZDQ0pBaG1mQUZUVEE3bHFNbDZHOWdMeE13RFhnMHRodmJvelJyRWdBUW5yZkM4c0VhNi0xSXZmNG9nYlRIcW0zRFI4MS1KTXdNUUrSAdsBQVVfeXFMTkttLVlyYVh3UTNuamk3aHdXUEMwXzVrNG1UWktPRUY0RFczbDVBbXM3VGp6Wm1JeVdqNlhINzIta2FZWmhaQUZCSTEwcnhpM1A1bUxCNV9hMUhlZWNxQ0VPb0hteEFsc25feEVCMzd2RmtZRy1IaFkxLTA5UUw1RjU0aGhnR19aMFRfc0tMVF9BRUo2ODBhdXMzc2ZadnZnQVJVbGpaWVRSRVJ3NlJielZQQ1UwOEg4b0J2N3NFa0M3TG10R2l6MHV5VVVwRGRmVFhMTEVDbXJqNVc4?oc=5",
     "origem": "google-news"
   },
   {
