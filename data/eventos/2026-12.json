@@ -1341,5 +1341,23 @@
     ],
     "confirmadoPor": [],
     "historico": []
+  },
+  {
+    "id": "planalto:coordenacao-da-posse-presidencial-2027-anuncia-novos-artistas-para-o-festival-do-brasil",
+    "tipo": "comunicado",
+    "data": "2026-12-20",
+    "titulo": "Coordenação da Posse Presidencial 2027 anuncia novos artistas para o Festival do Brasil",
+    "status": "publicado",
+    "ementa": "Confirmações divulgadas neste dia 20 concluem o lineup do festival",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/coordenacao-da-posse-presidencial-2027-anuncia-novos-artistas-para-o-festival-do-brasil",
+        "coletadoEm": "2026-12-20T16:00:32.506Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
   }
 ]
