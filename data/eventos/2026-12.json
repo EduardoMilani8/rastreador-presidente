@@ -1359,5 +1359,62 @@
     ],
     "confirmadoPor": [],
     "historico": []
+  },
+  {
+    "id": "agenda:2026-12-21:09:00:1",
+    "tipo": "agenda",
+    "data": "2026-12-21",
+    "hora": "09:00",
+    "titulo": "Ministro da Secretaria de Comunicação Social da Presidência da República, Sidônio Palmeira",
+    "local": "Palácio da Alvorada",
+    "status": "agendado",
+    "fontes": [
+      {
+        "nome": "agenda-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-12-21",
+        "coletadoEm": "2026-12-21T01:40:23.424Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
+    "id": "agenda:2026-12-21:10:30:1",
+    "tipo": "agenda",
+    "data": "2026-12-21",
+    "hora": "10:30",
+    "titulo": "Chefe do Gabinete Pessoal do Presidente da República, Oswaldo Malatesta",
+    "local": "Palácio da Alvorada",
+    "status": "agendado",
+    "fontes": [
+      {
+        "nome": "agenda-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-12-21",
+        "coletadoEm": "2026-12-21T01:40:23.424Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
+    "id": "agenda:2026-12-21:16:00:1",
+    "tipo": "agenda",
+    "data": "2026-12-21",
+    "hora": "16:00",
+    "titulo": "Confraternização de Natal dos Funcionários das Residências Oficiais",
+    "local": "Residência Oficial da Granja do Torto",
+    "status": "agendado",
+    "fontes": [
+      {
+        "nome": "agenda-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-12-21",
+        "coletadoEm": "2026-12-21T01:40:23.424Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
   }
 ]
