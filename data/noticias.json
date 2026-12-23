@@ -1,5 +1,13 @@
 [
   {
+    "id": "google-news:f0b57bd5c1e9",
+    "titulo": "Quaest mostra que 47% aprovam o governo do presidente Lula e 45% desaprovam",
+    "veiculo": "UOL Notícias",
+    "data": "2026-12-23T11:06:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSEg5UDNHLUVaS0VjZVNaOWtUcEkyUG0wQUk0WXhpZURuVDlzeGp2c05pbFRodGlYVU5nQTFCTWIwSWFrdE1wRWpFelBzWDVpRU9aV1J4cjlDOG9BbFlGRUhRTUJPaXJkdDAtcmVuSE03ajF6ZkpTWW1CbUhibGtBZFYyNHdQN0hPd0F1UER2S0NBeDhjXzBnNDlCWkJHcVpmQ0JpeXRWTm14Y1hzVkIzaGtsMHgyZS1KRFZ2Z0hwLUJ1Y0VJZFFPRUJBVGp2MkJWS0FISW9iUlo2VER4N29LaWRR?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:5e9675908bc4",
     "titulo": "Quaest: Governo Lula tem aprovação de 47% e desaprovação de 45%",
     "veiculo": "Valor Econômico",
@@ -133,6 +141,14 @@
     "veiculo": "Congresso em Foco",
     "data": "2026-12-22T13:38:40.000Z",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFVmN1BUMUZqaTl0LUZqSHJ1R0VlVlVRTVVjTmtKYjR6U3d2ZE1uNk9qa1EycmRtakF1b3BpTTBGaWg2d2pMazNSdEFjRkpuMUdRWWNta0I0UjFtYXdwcmtHZjNqZGE3eVdDLTBycFhGRVotVk5FS0QycVkzY196cXZka3BsbFpoM3VUeUdsMmpJX1ZlcXEtUDdVeU43eVJhMzBpQWhDb1kwMy1PZENGc3NFQnA?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:fd2826d45de8",
+    "titulo": "4º mandato de Lula não é exemplo de democracia, diz Eduardo Leite",
+    "veiculo": "Poder360",
+    "data": "2026-12-22T11:49:28.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR01aSXdRT3BIcXR0bVVkVEZnaXlIaXhmT1d4YXJ6YXluS2wxZTRsM01lRkdETENPdW0zak5renM0RkRXcTluMGJNNnlYa3kxRFhzR0NKTXpwWmsxczR5amV6MzdMSnpOaFJGM2pQTkIyVzdEcU1pT0taX19HcE5zSFBFbFJHdllaSWJ2NWRJTDJ1bkFEUzJpNnJZYXZReV8zaHZkRU5UckpRWXJnX29mM0gxVQ?oc=5",
     "origem": "google-news"
   },
   {
@@ -1277,6 +1293,14 @@
     "veiculo": "Instagram",
     "data": "2026-12-16T22:39:21.000Z",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZX1J4aVJWNG5LV3BJazBUS3FQTUdwc2hpeWlpc1VOdGxaYjh2cnZVNk80VTNOSWY1S3R2NVpsQ0tMX3JmUU1YVzVKalJRNGdTN0s4STVR?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:b65dae948c3c",
+    "titulo": "Recusa do Brasil em assinar declaração do G20 mostra coerência ambiental e contraposição a Trump, diz analista internacional",
+    "veiculo": "Brasil de Fato",
+    "data": "2026-12-16T22:36:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNTHhFbmh5aVJ5cEdqVVBoaU1iVWx3NlljVEtYRVlFOHlFTnM3b2ZLUEQ4Qjd1djdpMXhGX1FkTHF3eHhudmJMRWh6c0JyRUtyaWptYTF6dC15d2g3TEljN2tPaXZ5X0ZES1RpZFRBSkxpWXBTc0JqdGE4TWpOdV8tQ1p5OFFlaHBGcmNpOEl1UEF0SVUybDZqaTRYWDV6Y2NCdXBHX2pnSXkweC1hcDV0ZUtnWnFSdFdsYzk3VmZaVEhjU05jMklibmFQX1I3V0RUTjdJWFVZUGN6bmRLdE93dDZMbmI2SmNTQWU2UXNaSy0yVzFYcHp6UUtJUTkwRktiNWxuOFQ0Z2l6VTlsWmZmZlBlX2x3d1FrSWFXYWs3MEdKUEdDRWl4eg?oc=5",
     "origem": "google-news"
   },
   {
