@@ -5,9 +5,8 @@
       "desde": "2026-12-23T21:40:24.330Z"
     },
     "dou": {
-      "ok": false,
-      "desde": "2026-12-23T21:50:35.683Z",
-      "mensagem": "2026-12-22 (edição): Error: Redirecionamento inesperado: a edição de 2026-12-22 respondeu como https://www.gov.br/imprensanacional/pt-br; 2026-12-22 (edição extra): Error: Redirecionamento inesperado: a edição de 2026-12-22 respondeu como https://www.gov.br/imprensanacional/pt-br; 2026-12-23 (edição"
+      "ok": true,
+      "desde": "2026-12-23T22:00:30.365Z"
     },
     "planalto": {
       "ok": true,
@@ -30,5 +29,5 @@
       "desde": "2026-10-28T03:00:26.582Z"
     }
   },
-  "ultimaNovidadeEm": "2026-12-23T21:40:24.330Z"
+  "ultimaNovidadeEm": "2026-12-23T22:00:30.365Z"
 }
