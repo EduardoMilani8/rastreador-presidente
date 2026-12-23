@@ -1,10 +1,58 @@
 [
   {
+    "id": "google-news:e67351d8ed3b",
+    "titulo": "LULA 4 | O presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quarta-feira, 23, mais dez ministros do seu quarto mandato na Presidência da República. Ele escolheu petistas para três dos quatro ministérios sediados no Palácio do Planalto.⁣ ⁣ Na Cas",
+    "veiculo": "Instagram",
+    "data": "2026-12-23T20:25:21.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXd2p6X1lrS05YV3RJbEpkR3JrdmFPMjM5UUJDOU9BaEdsdElMOFBVV25vc09uRmx1RVVTTjFMeFRwbGVHRDJ5Tm5iRjJZbHQ1bWc?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "agencia-brasil:5d4021bf69fb",
+    "titulo": "Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros",
+    "veiculo": "Agência Brasil",
+    "data": "2026-12-23T20:19:00.000Z",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros",
+    "origem": "agencia-brasil"
+  },
+  {
+    "id": "google-news:361aaf20e63d",
+    "titulo": "Lula exclui condenados por tentativa de golpe do indulto de Natal",
+    "veiculo": "Migalhas",
+    "data": "2026-12-23T19:39:43.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUDdNSlFJeDNnSGRrYk44aVdLbUVxcS14SHVGdXNQd1lsVXkwTG9VX1JtZEdqTmZHeVZWNHUyaFRWZjBsVzF4MFNtaFV3NjkzaUlpaktVSjdySTlmS1N5UXYxajNUYjZza0dPNl9KTkRUUktBTF9iTmVqTmFxWXBTMWY3a3k0VVJIVFBQY0xtX1ZfT3JrMGM1TXdWNXd6U05jZGg4bWwyV25ZNjNS?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:6217d371720a",
     "titulo": "Lula anuncia Gleisi Hoffmann no comando de ministério responsável pelo Bolsa Família",
     "veiculo": "O GLOBO",
     "data": "2026-12-23T19:31:47.000Z",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON202OWljeW9NcDRYM3NzenhfQ2ZSYnBlY2hNYy1wVVpkSVludTZfWFZVcXZWdEwtWEYzbnE5WF9sMERIR1V0OEs5T0hRT1BIdUdhaU50YmV5bThkN3dVV3UtdDVXNExaakgzRnVOVGlKVjltYWhQdktNdDZZMUZQYTRoVFlKWG1LdlNnLW9yYlVqZzRoTWZsbm80Y2ZrSDAtSmtOWE5mMEpXNGdCM0FMenEtRW5udGRyeWM3bVh1elVvMmEzV1ZaV1ZEUWFhTlVicTdMazh4MUlJQUXSAeoBQVVfeXFMTU5tc29nUXE1RmJMSUVTYmpxd2tvQ1ZzQnNFRm5weUNveGlzY3k2V1h3Wmx2YTFjbk15WHA2bUFjaC1WaUtrZTBPdDBhTC13bk5GQmdKdllVaFdOaXNWLUJxelVELUtZQnQ4MThSaERkblJtSExyMnB5QTRBVnY2MlJ6RFhyajU4QUk2OU5Pa2x4aFBKakhyWG0xaXM5QnZYYXQ3ZDN0VDBUYUp0bnJaOTk3NHlWM2MxaTd1VEIySUE1VENQRDdHdm1JV1hlNTZNbWZsd0JjdGRKSUpicE52UWdJTVB4Znpha3JB?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:ebe68a5eebea",
+    "titulo": "Lula anuncia Reginaldo Lopes como ministro da Secretaria de Comunicação da Presidência; saiba quem é",
+    "veiculo": "G1",
+    "data": "2026-12-23T19:22:29.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSkotQWVxaEtDOWVtTldNSl90UHgzb2Z1UkQ2bi1TcHNSUFBqZkgtQUhUUFVYVFJfQzNqUWIyVlEyYXlaWHFaSUdTbEdCSUpzZlZFcmVFQ0wweVhjdjV3RHAwYzd1NV9qZmZfaF9ZeW5PT3RyMFpvVmxXVGYtQmtZWWdZRTVZS1Y4c0hKME5oQ2VHR0hZNGhkZWRlSUw5b0Rob0ZCZXh0YWRoZTkxdE1LMlljUXBCbjl1RXM2TGJTQXFKMWVZak1OMDY4ZlFQVm40eFEyNlpqOUHSAecBQVVfeXFMTU5sZ2FoRkZwU2N5MUxHMUdra1VteEZaX2gyTUlreUdhQWotYlh2WkRZZGZvbktaR2xlNzAwQnhOSW4tVjFmZlJEb0I0Y3ZNVmZMS1RPdW5UWVFCbFJiSHNoOHUzVnpxVlYxMXduNmI3SXF1REI4a2NnWHRvOHA4dlk2WUcxaURaUmpPV0FRNDhKQVRWSWtuM0hxVTZnVW9jUm14XzZuZnZyVTVUazFCR183bnJBc0FFb0RKbk82STNJLW9hSzgyQk5PYXVGWG90Y3ZicXpHcGdaRWtRVVUzUFlzbmpBRzZB?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:450389bf2598",
+    "titulo": "Lula anuncia Camilo Santana como novo chefe da Casa Civil e outros oito ministros do governo",
+    "veiculo": "G1",
+    "data": "2026-12-23T19:21:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZEhGOWFEWlZTTk9tMkctRm12SEw1bTdIWloxVzBFNEFpcUhqSnE4M0N4UnRkbkppbTN3a2E2ejctU1dGUm45UTRXVGtMYmJ5b0lLM2xRaDZ3SV9Hc1JBNkpoakIyNDhjVWNJc2ZHRTlpNHBpSDZIZkJKd2xDWG41c3gwNUNyWG5oT29WM1BSbDB2LTRMYzVFMENETEZkendfN0NhLXFjMWVsNV8tclEzbER0b2pGcXljRG1sRTBsb2xJRUtYNTh3MlRtazN4c3RmSjdGWW41M3FNd9IB6AFBVV95cUxQbDlXTV8tcXhKdFg3VFVmSDR5aWxBdXNILVUweHYzT1EwUUExRlZwWXRIR2hid2w3T2w4N3h5ZWF2TXpXVWQ1VGJaZVFZWEFCR0FHTHBYWFpudUc2XzdVZFF0WVhveHVYbVhxVUtONF9uSWZCaWJ4emNGUUZsVHJRdEdtcHJsazJCTW82ajNhREZVOEI5U1gzS3VUSFhsaWQ1bTJ3Q1I0Q0FFSm9Wbkktc01taEZNdjM1ZEtTOVRTSGxOdUt6ZUdrZkd6R0JfOWxNM01adV90N0FBc1lrbzIzb2NBU0NuRXdN?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:526b857a525e",
+    "titulo": "Wellington Dias será novo líder do Governo Lula no Senado",
+    "veiculo": "Partido dos Trabalhadores",
+    "data": "2026-12-23T19:21:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY3pCRVBMWGxSWUQwRFZuVWpQcnNKZW5DWDE4YU5BNjEyVXZwT1JKUnBxeW1uSThqaE9LUjFXTjhvZnM0MEhuUTMzclVZRkFqYk5MNnhnR1JuU2NKVTVLMW0wd0JkVmRGb2UyNlB0eGZOTC1FX1ZiSXlKVWotbzh1TS1n0gGKAUFVX3lxTE1yREtlZHVINHdENWdPV1J1RC1IQlNjR2RNbkRaOUwtY0dudkhaaFJuNjJMaUV6d25fM2pHMm1JYnEzTFJ2bm1Zam9WV2xJTWkyV1lOOHRsS0J5OWt2MGw4amgySy1NblN0NXJsSC1YWVllaUVIY00yYzFxcEkxSS1hQV9UVlJpOU1fUQ?oc=5",
     "origem": "google-news"
   },
   {
