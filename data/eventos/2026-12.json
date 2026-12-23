@@ -2652,5 +2652,23 @@
     ],
     "confirmadoPor": [],
     "historico": []
+  },
+  {
+    "id": "planalto:presidente-lula-assina-decreto-que-regulamenta-licenca-paternidade-e-institui-salario-paternidade",
+    "tipo": "comunicado",
+    "data": "2026-12-23",
+    "titulo": "Presidente Lula assina decreto que regulamenta licença-paternidade e institui salário-paternidade",
+    "status": "publicado",
+    "ementa": "Assinado nesta quarta-feira (23/12), ato define regras de pagamento pela Previdência Social após lei que ampliou gradualmente a duração do benefício a partir de 2027",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/presidente-lula-assina-decreto-que-regulamenta-licenca-paternidade-e-institui-salario-paternidade",
+        "coletadoEm": "2026-12-23T23:30:26.793Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
   }
 ]
