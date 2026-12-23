@@ -1,11 +1,27 @@
 [
   {
+    "id": "google-news:38fd94d8b0c4",
+    "titulo": "Trabuco anuncia equipe econômica do próximo mandato de Lula",
+    "veiculo": "G1",
+    "data": "2026-12-23T16:02:43.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNak1rR3RXSkthZEs2VWZFcTBWaVVZZ1NjMEJPdy1CMFZrNGFOeEtsM2hiWFZtLVRVTW5rS3JGQnp0VnpPQ0pWUEJ6Smo0dU5vc011X2dFLWZkMmVueEVzMjJRUlBJb1Jjd2l5UHBYQ1ZuelMzYmUwYUF5U3ppVlVLOVNpU1p1TVJma01walFTWDNTSTlBbnBuWG5QOTdPUEV4WUZ6UFFvajVvcWFCUWRPT05MT0fSAcMBQVVfeXFMTi1HaEl5VUYxSlhNdDRiYndqUWJvSXBQcDdkVGVhMldUWGktTjRVS1M0ZHpvTnR3WlBnUUx2dEpyWVFGQm9NWDZsZXZmXzYwUTZSQkEwWVRPZ1RWUU1LSnRZTWdnUWFJdzFTWl9PQW0wUXAtX1FUMUo5MXcxZTk1LWQ5cDJ1NFQ3WUNCVGxsN25SZF9ZWHB5MDhhSFc3aFgtOFhxOG5LRXBzNVkwR2RyalBra0hBaUNMbFJMRzVmUUJCbGlJ?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "agencia-brasil:b8c65e57f844",
     "titulo": "Planalto afirma que segurança para a posse de Lula está garantida",
     "veiculo": "Agência Brasil",
     "data": "2026-12-23T15:56:00.000Z",
     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida",
     "origem": "agencia-brasil"
+  },
+  {
+    "id": "google-news:600ae08606e1",
+    "titulo": "Lula descarta presidente do PCdoB no Meio Ambiente e se reúne com ex-governador do Acre",
+    "veiculo": "O GLOBO",
+    "data": "2026-12-23T15:51:10.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPanM1eW9nSEo2azNwQm5EOWR2UkpqM3VsQWZhSkZwZHZ1cUppY3h1UFRNWDhWMUhkZ3lncTBwUTFwaEJvaVJKMGk0eUU4QUg2UFBSUi1UNm03X0ZXRXNvVFpJY1hXcG1wY283b21VeWJhd2pHSUY4azRSdmoxQWdLSjlyZmt4RFZIUWtqTWtveGFJR2hReEZWR2tHbEp0ZVRlai1TX3N2Z2hYNFByRDMzVEx4STRjc1dBNkJnZU92eWIxSlFzVXJkVTBWNzExSHVfb0Y2YWY3WlN1WXpzRmJF0gHuAUFVX3lxTFBsS2gtdl9kbjBjVG41X2lZNjBLcThsVVc2bkVnZjVrdDREQ0t5S2ZPMGVITjN2bnlqc3JPdTFoTXlzU1Y3MTBoRHJpWk5tM3UwZGI1UlhLMC1CV1doR3pOTEx4dkF5WUFzcjk3RnpYSUpaUkhDTE96aHdNcHB1SjhNVHBtLTV2cmtGSFhlcDd3dm9RSnVKUTNTWmRVQmM5cUM2UDgxcVIwelAxaGZKZVNRemxrTkV6V2FYVnN5UDhlU05mc2VOcmpPNVpYV1g4QnpPZ0pHOFRkNUEzdm0xTlBDTjNZR2JOTHg5NFN1Tnc?oc=5",
+    "origem": "google-news"
   },
   {
     "id": "google-news:9815d0a5763a",
@@ -53,6 +69,14 @@
     "veiculo": "G1",
     "data": "2026-12-23T12:13:46.000Z",
     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPZDd0cWIyWjJ5MUVqd05HSzRHaEdhcUxXbWhNRXBuWDM4YmJ6UHRlaVg2QXFJNWN4SjFHOTAyQWlCcDhHb0Fvd044X1FPc2JKLWNtWDNyZ0tqS1N2c1VNeDF3LVR5V21rb285Mm1TVEc0UDA0dXd3d0F2SWRFb2V4dU40TThEaUdWODlBUTVUa2RvcnRCTl83RlkzSjlxZFk4aFZBQS1SWVpJaEMwYXVFRnZzZ21kZ05YVGV6UlExNWJvSHpRN0NOcGVSMS1KeVY4VjRXTmxSTjRaOVI5NGtaaHFkYUtMRGhkQmVTLWRDN3I4RkxDTFZ1WDktMWk1ZmEzT2VEaDZTejhRZ9IBmAJBVV95cUxNcE9MSGp4MW5tdEhVLU5IUnJXU0tDUUlIRnFkaXFLRy1qcS05cUxsWVA1bXRodFh0OEUwdXY5Ukx3cmJtelBXTWpydTRzbkFtTnlEbndSNExyUzJvUm5qV0dSbmJGR2pjRkJ6RTU1Qk1id2Y2VmlwcHk2ZENrZEhPZE9MT3BFb1RBQUMwN2pPMWdWZlZjMjdoQm5QQllRQ3NPUERJeHlrRk1obVprUG1TcFJUemQ3Y0xOMkJnSm5jaWdEeVc4blFjUlN2dF9MUGRscFktcW1PTnpuaHZsbTJkTVZrRm0zM1hhV0x5TWNGeWU5WXIyZHl4ZFVIVThwYTRHUUFFNWhQVk04bmpwQkRhQktUNFc2dmVj?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:982a75d1739a",
+    "titulo": "Operação mira grupo suspeito de planejar ataques na posse de Lula",
+    "veiculo": "SBT News",
+    "data": "2026-12-23T11:28:29.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaXFucTVBZnpteWQydE1oS24wVzhwNkZwcDg2NkRsNDJYY3dRZzhhM1pVYWhTUXFNb1FCTWR3UkJiX1AyakJyb24tRk1yTm1CWDFqSGxCRzRjdHNBT1I3dHh2YU1sbm12Mm9LNDRQVGN5VV9oVjI4b0xnSU1PcmtLZE5JT1dLUkVaQmlZM0FzdGFwMVIxV2xLM3E4RDFoTUE0WUxHMHNNTEt6UVBq?oc=5",
     "origem": "google-news"
   },
   {
