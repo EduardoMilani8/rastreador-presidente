@@ -1434,5 +1434,23 @@
     ],
     "confirmadoPor": [],
     "historico": []
+  },
+  {
+    "id": "planalto:atuacao-integrada-das-forcas-de-seguranca-antecipa-riscos-e-reforca-seguranca-da-posse-presidencial",
+    "tipo": "comunicado",
+    "data": "2026-12-23",
+    "titulo": "Atuação integrada das forças de segurança antecipa riscos e reforça segurança da posse presidencial",
+    "status": "publicado",
+    "ementa": "Operação preventiva demonstra a capacidade de resposta das instituições e reforça as medidas de proteção à população, às autoridades e às delegações",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/atuacao-integrada-das-forcas-de-seguranca-antecipa-riscos-e-reforca-seguranca-da-posse-presidencial",
+        "coletadoEm": "2026-12-23T14:50:23.386Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
   }
 ]
