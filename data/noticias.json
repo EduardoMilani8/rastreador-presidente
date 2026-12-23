@@ -1,5 +1,13 @@
 [
   {
+    "id": "google-news:d50fb35db04d",
+    "titulo": "Datafolha: Lula 3 tem a pior avaliação de fim de seus mandatos",
+    "veiculo": "Folha de S.Paulo",
+    "data": "2026-12-23T13:21:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2hQeW9lT19vaWYyZzR6YVoxanl4MW9XM1k4NkVnX1E2WmN2LWtpS3BSVlgzX0c2cjVXSjk0RTVFUkxFM2xQODZSZ2pOSl9iZFA0MlFHSnZuazhNcnZzVjF3QlhNUUNQeU9yckdZenB6RmE4ZDhnc2FMbTBLMms1dzgtcVcwN2I2UFpQWkFUNnAxZDhRREhMU1NrZG1MN2tyOC14aS0xOWw2TkFMSWxrSA?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:4e9c6325c6e1",
     "titulo": "Quaest: 47% aprovam o governo do presidente Lula; 45% desaprovam",
     "veiculo": "Estadão",
@@ -37,6 +45,14 @@
     "veiculo": "Valor Econômico",
     "data": "2026-12-23T10:18:14.000Z",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWGFFYWJoVGx4akEybkJNOVJzeFBETzI3S21fa0lBRFhVRDF1dlJ6cWEyVkZQSDB4cWxsbWlLZl9CQklwTnp1M2VPYjZtX3ZaYVlEeExqTVhLZGdIMHY2OERqdlRwVlRiVnVBaVZadG1uWFlIYTcxRlRTX2NoX1E4S1hKNDA0M3VtZEwwTWhhUmJQd3BzeVhEdkR2b3F0RzlITDZjNVZqV2VSaGVlM1dySzRfWC1kQU00VTZVdmozVVdwMlBOa2ZNUUE4SzZzUdIB3AFBVV95cUxNV215Z3Y2Q2Q1MW1rOUZJYmt5RkNPcDdOWlJ2QnVjN0RoMXQwanF3cDZwMlF6Q2xheTFtTXlhS0x5VHl5eUY5QnhSVVBaREZzdHp6bHlLd0xuTFQ3cm9wQVJFb1J4MTQ3S1EwejlMTWY4eThyWHpOUTZETDlFRHlmX25QZWtWbGRPc1J0VFhDM0swUWxSMi1mSnNmTXMwdHd2S1k2MjhmMG9TQ21Gamt5TDdwdXRDU09CVk11Z2lZWEhqTnBxUHB2bjVhZTRydmhBR0tJNVAzWS1jWXlG?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:4e99e037a4d3",
+    "titulo": "TSE admite ação de Flávio contra Lula e Alckmin por abuso de poder",
+    "veiculo": "Congresso em Foco",
+    "data": "2026-12-23T10:13:14.000Z",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU1BMbm5xNkVNRjZ4N0M2WElLbU9HQk02c1pCeXVsWWNyc3pwaFJSb1ZCR3ZxMEdJZ3JjNzNNQUJQQXpSdWpOYXZRMzZaYUloQjltV0MxR04ySXB2NjhhSlpNdHdYZ3h4T2xLQlhaVmtqbVpQS1JqcmZaUmc2b0pScXUweXB2MmNrcjJVWVpxOGFwOVJVUWVEZGlMbHhiTVludmppX2JLNGJMcVdXX2k4dTNjYnk4d3M?oc=5",
     "origem": "google-news"
   },
   {
