@@ -5,17 +5,17 @@
       "desde": "2026-12-24T06:20:22.793Z"
     },
     "dou": {
-      "ok": false,
-      "desde": "2026-12-24T06:20:22.793Z",
-      "mensagem": "2026-12-23 (edição): Error: HTTP 403; 2026-12-23 (edição extra): Error: HTTP 403; 2026-12-24 (edição): Error: HTTP 403; 2026-12-24 (edição extra): Error: HTTP 403"
+      "ok": true,
+      "desde": "2026-12-24T06:30:28.351Z"
     },
     "planalto": {
       "ok": true,
       "desde": "2026-12-24T06:20:22.793Z"
     },
     "noticias-google": {
-      "ok": true,
-      "desde": "2026-12-24T03:30:28.633Z"
+      "ok": false,
+      "desde": "2026-12-24T06:30:28.351Z",
+      "mensagem": "Error: HTTP 429"
     },
     "noticias-agencia-brasil": {
       "ok": true,
