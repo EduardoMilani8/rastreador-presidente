@@ -5,9 +5,8 @@
       "desde": "2026-12-24T15:50:19.076Z"
     },
     "dou": {
-      "ok": false,
-      "desde": "2026-12-24T20:30:23.399Z",
-      "mensagem": "2026-12-24 (edição): Error: HTTP 429"
+      "ok": true,
+      "desde": "2026-12-24T20:50:24.601Z"
     },
     "planalto": {
       "ok": true,
