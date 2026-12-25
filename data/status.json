@@ -5,8 +5,9 @@
       "desde": "2026-12-25T05:50:18.756Z"
     },
     "dou": {
-      "ok": true,
-      "desde": "2026-12-25T02:10:20.211Z"
+      "ok": false,
+      "desde": "2026-12-25T06:30:29.326Z",
+      "mensagem": "2026-12-25 (edição): Error: JSON \"params\" ausente ou inválido na página do DOU"
     },
     "planalto": {
       "ok": true,
