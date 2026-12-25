@@ -32,6 +32,14 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:4db02cebaa47",
+    "titulo": "O pronunciamento de Natal do presidente Lula",
+    "veiculo": "Jornal do Brasil",
+    "data": "2026-12-25T00:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcmM3ZDFtbU95U0Q5WjNlaU0zdUYxQlJDbGN2UVJBajBnMUVoUXZWZ2tPTVQ4WHhVaDhUODR2MHEzZzk1c0lYMTctSE04aHlLajk4Z1BUS2VmQWhOckhoLVJFVWQyMDljTmRWVUY4Ty1PMjlXRUZLUzhXVGVsY2tKYWN5YmZ5WXVqVTRFZDYyMkpEM1pLOE5mYWJBQ3lORG00ZjduRERB0gGrAUFVX3lxTE5ESHhuZkhSZnJzRXljVFY4WkNrcjVRcFBBbVdzLWtEV3d0Z1p6TEJvbFpXYkp5NHFDRnVkOGhPdVJDem50TkZObXV2UHl3Y0NQQUV6UFdueUdkWDFOQkpDVlBxZXR5QjNVaXBOcTNaUUtCZGtybzJxZnBSeHNjNV9sV0tjS21mRjE3dGlUd1d1TXJIUUFSX0FsdzRNOGVGZk5vRk8xVnUwdElMUQ?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:89dfa946870d",
     "titulo": "Em pronunciamento de Natal, Lula promete tarifa zero no transporte público e redução do preço dos alimentos",
     "veiculo": "Valor Econômico",
