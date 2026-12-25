@@ -2780,5 +2780,23 @@
     ],
     "confirmadoPor": [],
     "historico": []
+  },
+  {
+    "id": "planalto:pronunciamento-do-presidente-lula-por-ocasiao-do-natal",
+    "tipo": "comunicado",
+    "data": "2026-12-24",
+    "titulo": "Pronunciamento do presidente Lula por ocasião do Natal",
+    "status": "publicado",
+    "ementa": "Pronunciamento de fim de ano do presidente da República, Luiz Inácio Lula da Silva, em 24 de dezembro de 2026",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/pronunciamento-do-presidente-lula-por-ocasiao-do-natal",
+        "coletadoEm": "2026-12-25T00:00:27.733Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
   }
 ]
