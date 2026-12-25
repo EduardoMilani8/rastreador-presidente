@@ -2798,5 +2798,23 @@
     ],
     "confirmadoPor": [],
     "historico": []
+  },
+  {
+    "id": "planalto:brasil-envia-ajuda-humanitaria-ao-paraguai",
+    "tipo": "comunicado",
+    "data": "2026-12-25",
+    "titulo": "Brasil envia ajuda humanitária ao Paraguai",
+    "status": "publicado",
+    "ementa": "Presidente Lula determina envio de missão para auxiliar na resposta às inundações no país vizinho. Governo Federal também mobiliza recursos para atender a população de Mato Grosso do Sul",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/brasil-envia-ajuda-humanitaria-ao-paraguai",
+        "coletadoEm": "2026-12-25T23:20:22.006Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
   }
 ]
