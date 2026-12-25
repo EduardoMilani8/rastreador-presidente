@@ -5,17 +5,17 @@
       "desde": "2026-12-25T08:40:24.179Z"
     },
     "dou": {
-      "ok": true,
-      "desde": "2026-12-25T06:50:23.344Z"
+      "ok": false,
+      "desde": "2026-12-25T10:50:19.201Z",
+      "mensagem": "2026-12-24 (edição extra): Error: JSON \"params\" ausente ou inválido na página do DOU"
     },
     "planalto": {
       "ok": true,
       "desde": "2026-12-25T08:40:24.179Z"
     },
     "noticias-google": {
-      "ok": false,
-      "desde": "2026-12-25T10:40:24.414Z",
-      "mensagem": "Error: HTTP 429"
+      "ok": true,
+      "desde": "2026-12-25T10:50:19.201Z"
     },
     "noticias-agencia-brasil": {
       "ok": true,
