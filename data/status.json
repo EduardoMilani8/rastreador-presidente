@@ -5,17 +5,17 @@
       "desde": "2026-12-26T23:10:23.251Z"
     },
     "dou": {
-      "ok": true,
-      "desde": "2026-12-25T14:50:24.440Z"
+      "ok": false,
+      "desde": "2026-12-27T00:01:35.233Z",
+      "mensagem": "2026-12-25 (edição): Error: HTTP 403; 2026-12-25 (edição extra): Error: HTTP 403; 2026-12-26 (edição): Error: HTTP 403; 2026-12-26 (edição extra): Error: HTTP 403"
     },
     "planalto": {
       "ok": true,
       "desde": "2026-12-26T23:10:23.251Z"
     },
     "noticias-google": {
-      "ok": false,
-      "desde": "2026-12-26T23:59:52.673Z",
-      "mensagem": "Error: Falha ao buscar https://news.google.com/rss/search?q=Presidente%20Lula%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419: Error: HTTP 503"
+      "ok": true,
+      "desde": "2026-12-27T00:01:35.233Z"
     },
     "noticias-agencia-brasil": {
       "ok": true,
