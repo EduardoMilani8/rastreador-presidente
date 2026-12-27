@@ -1,16 +1,18 @@
 {
   "fontes": {
     "agenda": {
-      "ok": true,
-      "desde": "2026-12-27T03:30:20.918Z"
+      "ok": false,
+      "desde": "2026-12-27T05:20:35.166Z",
+      "mensagem": "2026-12-24: Error: Falha ao buscar https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-12-24: TypeError: fetch failed; 2026-12-25: Error: Falha ao buscar https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-"
     },
     "dou": {
       "ok": true,
       "desde": "2026-12-27T00:10:21.776Z"
     },
     "planalto": {
-      "ok": true,
-      "desde": "2026-12-27T03:20:22.942Z"
+      "ok": false,
+      "desde": "2026-12-27T05:20:35.166Z",
+      "mensagem": "Error: Falha ao buscar https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias: TypeError: fetch failed"
     },
     "noticias-google": {
       "ok": true,
