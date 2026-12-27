@@ -10,13 +10,13 @@
       "desde": "2026-12-27T00:10:21.776Z"
     },
     "planalto": {
-      "ok": false,
-      "desde": "2026-12-27T03:10:21.545Z",
-      "mensagem": "Error: Falha ao buscar https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias: TypeError: fetch failed"
+      "ok": true,
+      "desde": "2026-12-27T03:20:22.942Z"
     },
     "noticias-google": {
-      "ok": true,
-      "desde": "2026-12-27T00:01:35.233Z"
+      "ok": false,
+      "desde": "2026-12-27T03:20:22.942Z",
+      "mensagem": "Error: HTTP 429"
     },
     "noticias-agencia-brasil": {
       "ok": true,
