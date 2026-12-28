@@ -5,9 +5,8 @@
       "desde": "2026-12-27T18:01:03.703Z"
     },
     "dou": {
-      "ok": false,
-      "desde": "2026-12-28T18:20:23.534Z",
-      "mensagem": "2026-12-27 (edição): Error: HTTP 403; 2026-12-27 (edição extra): Error: HTTP 403; 2026-12-28 (edição): Error: HTTP 403; 2026-12-28 (edição extra): Error: HTTP 403"
+      "ok": true,
+      "desde": "2026-12-28T18:30:26.693Z"
     },
     "planalto": {
       "ok": true,
@@ -30,5 +29,5 @@
       "desde": "2026-10-28T03:00:26.582Z"
     }
   },
-  "ultimaNovidadeEm": "2026-12-28T18:20:23.534Z"
+  "ultimaNovidadeEm": "2026-12-28T18:30:26.693Z"
 }
