@@ -2818,6 +2818,23 @@
     "historico": []
   },
   {
+    "id": "planalto:carta-aberta-do-Presidente-Lula-aos-paises-membros-permanentes-do-conselho-de-seguranca-das-nacoes-unidas",
+    "tipo": "comunicado",
+    "data": "2026-12-28",
+    "titulo": "Carta Aberta do Presidente Lula aos países membros permanentes do Conselho de Segurança das Nações Unidas",
+    "status": "publicado",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/carta-aberta-do-Presidente-Lula-aos-paises-membros-permanentes-do-conselho-de-seguranca-das-nacoes-unidas",
+        "coletadoEm": "2026-12-28T22:50:25.385Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
     "id": "planalto:imprensa-internacional-destaca-festival-publico-de-500-mil-pessoas-e-brasilia-como-destino-turistico-na-cobertura-da-posse-de-lula",
     "tipo": "comunicado",
     "data": "2026-12-28",
