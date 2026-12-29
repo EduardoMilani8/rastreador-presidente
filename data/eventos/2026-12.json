@@ -3225,5 +3225,22 @@
     ],
     "confirmadoPor": [],
     "historico": []
+  },
+  {
+    "id": "planalto:telefonema-do-presidente-lula-para-o-presidente-de-cuba-miguel-diaz-canel",
+    "tipo": "comunicado",
+    "data": "2026-12-29",
+    "titulo": "Telefonema do presidente Lula para o presidente de Cuba, Miguel Díaz-Canel",
+    "status": "publicado",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/telefonema-do-presidente-lula-para-o-presidente-de-cuba-miguel-diaz-canel",
+        "coletadoEm": "2026-12-29T23:52:26.907Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
   }
 ]
