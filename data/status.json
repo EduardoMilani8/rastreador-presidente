@@ -5,9 +5,8 @@
       "desde": "2026-12-29T17:40:21.666Z"
     },
     "dou": {
-      "ok": false,
-      "desde": "2026-12-29T21:30:23.009Z",
-      "mensagem": "2026-12-28 (edição): Error: JSON \"params\" ausente ou inválido na página do DOU; 2026-12-28 (edição extra): Error: JSON \"params\" ausente ou inválido na página do DOU; 2026-12-29 (edição): Error: JSON \"params\" ausente ou inválido na página do DOU; 2026-12-29 (edição extra): Error: JSON \"params\" ausent"
+      "ok": true,
+      "desde": "2026-12-29T22:30:26.405Z"
     },
     "planalto": {
       "ok": true,
@@ -30,5 +29,5 @@
       "desde": "2026-10-28T03:00:26.582Z"
     }
   },
-  "ultimaNovidadeEm": "2026-12-29T22:20:22.636Z"
+  "ultimaNovidadeEm": "2026-12-29T22:30:26.405Z"
 }
