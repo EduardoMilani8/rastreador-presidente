@@ -5,17 +5,17 @@
       "desde": "2026-12-30T07:50:21.514Z"
     },
     "dou": {
-      "ok": false,
-      "desde": "2026-12-30T07:20:24.632Z",
-      "mensagem": "2026-12-29 (edição): Error: Falha ao buscar https://www.in.gov.br/leiturajornal?data=29-12-2026&secao=do1: TypeError: fetch failed; 2026-12-29 (edição extra): Error: Falha ao buscar https://www.in.gov.br/leiturajornal?data=29-12-2026&secao=do1e: TypeError: fetch failed; coleta interrompida depois de"
+      "ok": true,
+      "desde": "2026-12-30T11:50:23.065Z"
     },
     "planalto": {
       "ok": true,
       "desde": "2026-12-30T07:50:21.514Z"
     },
     "noticias-google": {
-      "ok": true,
-      "desde": "2026-12-30T10:10:32.896Z"
+      "ok": false,
+      "desde": "2026-12-30T11:50:23.065Z",
+      "mensagem": "Error: HTTP 429"
     },
     "noticias-agencia-brasil": {
       "ok": true,
