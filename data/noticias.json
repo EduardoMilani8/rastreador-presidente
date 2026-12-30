@@ -1,5 +1,21 @@
 [
   {
+    "id": "google-news:036c43e14b0a",
+    "titulo": "Lula segue para sua quarta posse presidencial",
+    "veiculo": "Senado",
+    "data": "2026-12-30T22:16:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUDdsMFJJX1ZjRTNqSWdwaEcwaE5OWE1DeVV6VXNNVVhMR2RjZ0t3VlZaQU1VdlgtOW1qMEVoTkxPUzlKV3A5ZnVHdG5RVktrNzR2VndWT2NjVDktMkVuaGF2SVVVOHZ3RUhydXlGZWZRVGFZdkdWZm4tTU9tRzN3bkhKMTZERGJkV1dfc2FHMWRGaGlIYldORmNoSmNPSXRGZ0E?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:859ee0de9134",
+    "titulo": "Lula anuncia João Campos como futuro ministro da Ciência e Tecnologia",
+    "veiculo": "G1",
+    "data": "2026-12-30T22:03:34.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcjREMVdtUmQ4bVhQTFU5aC05ck5Iamg3amx6Y1lXNjR3QXNETDV2TDhpNUhKU0FwVlY3dG9WR3RuLUU5aDZCTUZKTzYza0tvNVhKQ3RpQ3NqZlhZWWVRcEhoUDJsaExGXzU4a1lUeTdLV0RKdkdyQ01mODA2OFN0R2h1WmtZZmpKeXBhb1RNRUJUSFdBVzVYT05NQ3hKdVhGakpMVV9BZkZrOE5uYmprQzlYU3JqMGdxS2hJSXh6VDBWQdIB0AFBVV95cUxNaEY0TTI4dWZvZUpJZGFTTS1FMDFRRUhsOVE2dk8wc3lGSnV0YVlSSnVSRDkzTF8yWFFrQlcyNUFaS1lsSzEyVElwWTh4OF9tcXdjRktmbXNDNFA5eHZUTTRJWFpfVUI4Qmp5NXhYUEpoS080RzQxSU5YMWNFX0pkaWl4ZnV0Q0o0MFpqY0FlQkxsX051NjZ2dmotRGVPakFwSzRYcWt2SUdtQk50SXViRTdGSER6UkVmUU9aQzk0dE5hNElNRFphaXRLWVdKMlVY?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:d3fa8199ff4a",
     "titulo": "Presidente Lula e Janones falam com o Exército https://t.co/Khgz917ASC",
     "veiculo": "X",
@@ -272,12 +288,28 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:8c913c742cc0",
+    "titulo": "Lula escolhe comandante do Exército para Gabinete de Segurança Institucional",
+    "veiculo": "Folha de S.Paulo",
+    "data": "2026-12-29T22:17:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSi1zVVYzMkFrbzNsTndEWENLaWpQNjA3ejJLdHpkaElRTFd6VkJOeVJ0NVdSUFdIN0YzTnVtRUdkdnF2TGx2X1lQbi1FSV9OX0NmWWxVd2RpLTN2cEc1MExOeG41eHVPVGpUbVBjNUZQYVF3TVIxN1ZteWlIVjhtNU9yT1RMNEdtYV9ITmtUMzIzcUVKM0Q3QnU0MDBVNmFYMHRRX0NQZHlMTHlBZkthS3AwOFBTODJSRmt3UjlrZVo3elo4?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "agencia-brasil:19dfb17b10f3",
     "titulo": "Brasília terá dois pontos facultativos por causa da posse presidencial",
     "veiculo": "Agência Brasil",
     "data": "2026-12-29T22:10:00.000Z",
     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial",
     "origem": "agencia-brasil"
+  },
+  {
+    "id": "google-news:e4ae844627da",
+    "titulo": "Entenda por que a posse presidencial mudou de data",
+    "veiculo": "Portal da Câmara dos Deputados",
+    "data": "2026-12-29T20:56:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVXhWR3VyaTVtOThQbU1ZT3NwbmZ2Z3IwUkZ3aHdPNHFCZDNDVHFzbHVqR3Y2VWR1ZWlnSzhTOWp1VlVSbGhtV2pvdUFHSjU0LURpS1ZjV3lBWmNQT3J1NXNmSW5MNU1fZTZmQVZZV1RhY20waFFoa2swb00tMkthYnBxMTJNQ0F3RUNfOG5FYk5wNExoZ3VnZg?oc=5",
+    "origem": "google-news"
   },
   {
     "id": "google-news:4c932c5faa13",
