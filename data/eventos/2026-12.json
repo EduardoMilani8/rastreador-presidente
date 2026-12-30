@@ -3436,5 +3436,23 @@
     ],
     "confirmadoPor": [],
     "historico": []
+  },
+  {
+    "id": "planalto:pagina-especial-reune-orientacoes-para-quem-vai-acompanhar-a-posse-presidencial-em-brasilia",
+    "tipo": "comunicado",
+    "data": "2026-12-30",
+    "titulo": "Página especial reúne orientações para quem vai acompanhar a Posse Presidencial em Brasília",
+    "status": "publicado",
+    "ementa": "Horários, acessos, acessibilidade, segurança e serviços disponíveis na Esplanada dos Ministérios em 5 de janeiro estão em um único endereço",
+    "fontes": [
+      {
+        "nome": "comunicado-planalto",
+        "rotulo": "Planalto (governo)",
+        "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/pagina-especial-reune-orientacoes-para-quem-vai-acompanhar-a-posse-presidencial-em-brasilia",
+        "coletadoEm": "2026-12-30T23:00:21.707Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
   }
 ]
