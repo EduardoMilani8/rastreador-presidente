@@ -3326,5 +3326,115 @@
     ],
     "confirmadoPor": [],
     "historico": []
+  },
+  {
+    "id": "dou:decreto-n-13.222-de-29-de-dezembro-de-2026-753311121",
+    "tipo": "ato",
+    "data": "2026-12-30",
+    "titulo": "DECRETO Nº 13.222, DE 29 DE DEZEMBRO DE 2026",
+    "status": "publicado",
+    "ementa": "Altera o Decreto nº 12.142, de 19 de agosto de 2024, e o Decreto nº 12.457, de 19 de maio de 2025, para prorrogar os prazos de remanejamento, em caráter temporário, de cargos em comissão e funções de confiança para a Assessoria Especial do Presidente da República e para o Gabinete Pessoal do Presidente da República.",
+    "datasAto": {
+      "assinatura": "2026-12-29",
+      "publicacao": "2026-12-30"
+    },
+    "fontes": [
+      {
+        "nome": "dou",
+        "rotulo": "Diário Oficial da União",
+        "url": "https://www.in.gov.br/web/dou/-/decreto-n-13.222-de-29-de-dezembro-de-2026-753311121",
+        "coletadoEm": "2026-12-30T06:10:20.889Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
+    "id": "dou:lei-n-15.618-de-29-de-dezembro-de-2026-753320771",
+    "tipo": "ato",
+    "data": "2026-12-30",
+    "titulo": "LEI Nº 15.618, DE 29 DE DEZEMBRO DE 2026",
+    "status": "publicado",
+    "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre os padrões de segurança e de saúde dos motoristas profissionais em relação às características construtivas e técnicas dos veículos por eles conduzidos.",
+    "datasAto": {
+      "assinatura": "2026-12-29",
+      "publicacao": "2026-12-30"
+    },
+    "fontes": [
+      {
+        "nome": "dou",
+        "rotulo": "Diário Oficial da União",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.618-de-29-de-dezembro-de-2026-753320771",
+        "coletadoEm": "2026-12-30T06:10:20.889Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
+    "id": "dou:lei-n-15.619-de-29-de-dezembro-de-2026-753318123",
+    "tipo": "ato",
+    "data": "2026-12-30",
+    "titulo": "LEI Nº 15.619, DE 29 DE DEZEMBRO DE 2026",
+    "status": "publicado",
+    "ementa": "Altera as Leis nºs 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), e 13.812, de 16 de março de 2019, para estabelecer a obrigatoriedade de alerta imediato em caso de desaparecimento de criança, de adolescente...",
+    "datasAto": {
+      "assinatura": "2026-12-29",
+      "publicacao": "2026-12-30"
+    },
+    "fontes": [
+      {
+        "nome": "dou",
+        "rotulo": "Diário Oficial da União",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.619-de-29-de-dezembro-de-2026-753318123",
+        "coletadoEm": "2026-12-30T06:10:20.889Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
+    "id": "dou:lei-n-15.620-de-29-de-dezembro-de-2026-753319118",
+    "tipo": "ato",
+    "data": "2026-12-30",
+    "titulo": "LEI Nº 15.620, DE 29 DE DEZEMBRO DE 2026",
+    "status": "publicado",
+    "ementa": "Acrescenta o § 3º ao art. 8º da Lei nº 14.620, de 13 de julho de 2023, para estabelecer prioridade, no acesso ao Programa Minha Casa, Minha Vida, às famílias que tenham criança ou adolescente com câncer.",
+    "datasAto": {
+      "assinatura": "2026-12-29",
+      "publicacao": "2026-12-30"
+    },
+    "fontes": [
+      {
+        "nome": "dou",
+        "rotulo": "Diário Oficial da União",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.620-de-29-de-dezembro-de-2026-753319118",
+        "coletadoEm": "2026-12-30T06:10:20.889Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
+    "id": "dou:lei-n-15.621-de-29-de-dezembro-de-2026-753324142",
+    "tipo": "ato",
+    "data": "2026-12-30",
+    "titulo": "LEI Nº 15.621, DE 29 DE DEZEMBRO DE 2026",
+    "status": "publicado",
+    "ementa": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina daFédération Internationale de Football Association(FIFA) 2027 na República Federativa do Brasil.",
+    "datasAto": {
+      "assinatura": "2026-12-29",
+      "publicacao": "2026-12-30"
+    },
+    "fontes": [
+      {
+        "nome": "dou",
+        "rotulo": "Diário Oficial da União",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.621-de-29-de-dezembro-de-2026-753324142",
+        "coletadoEm": "2026-12-30T06:10:20.889Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
   }
 ]
