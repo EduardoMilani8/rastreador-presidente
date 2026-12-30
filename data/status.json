@@ -9,8 +9,9 @@
       "desde": "2026-12-30T02:10:21.271Z"
     },
     "planalto": {
-      "ok": true,
-      "desde": "2026-12-29T09:10:23.468Z"
+      "ok": false,
+      "desde": "2026-12-30T03:30:27.175Z",
+      "mensagem": "Error: Falha ao buscar https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias: TypeError: fetch failed"
     },
     "noticias-google": {
       "ok": true,
