@@ -1,8 +1,9 @@
 {
   "fontes": {
     "agenda": {
-      "ok": true,
-      "desde": "2026-12-31T06:20:20.028Z"
+      "ok": false,
+      "desde": "2026-12-31T07:30:28.450Z",
+      "mensagem": "2026-12-28: Error: Falha ao buscar https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica-lula/agenda-do-presidente-da-republica/2026-12-28: TypeError: fetch failed"
     },
     "dou": {
       "ok": true,
