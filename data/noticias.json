@@ -1,5 +1,13 @@
 [
   {
+    "id": "agencia-brasil:0d6f908d896f",
+    "titulo": "Lula diz que buscará posto para Marina Silva a nível internacional",
+    "veiculo": "Agência Brasil",
+    "data": "2026-12-31T00:45:00.000Z",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
+    "origem": "agencia-brasil"
+  },
+  {
     "id": "google-news:5d26b215e154",
     "titulo": "Lula anuncia equipe de 41 ministros para o quarto mandato",
     "veiculo": "Agência Brasil",
@@ -53,6 +61,14 @@
     "veiculo": "Instagram",
     "data": "2026-12-30T22:55:16.000Z",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DZVFKVzhCRE45WVRCTEw3V2QtN0hmejMwaW9TUHM2MzF0M2RWQ3ViaFBoNXkxeEZLMHRQeVREUk54TnlRSlN1MFIwSGUzbjlMcVE?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:7ecad98ae267",
+    "titulo": "Janja diz que 170 delegações estrangeiras confirmaram presença na posse de Lula",
+    "veiculo": "G1",
+    "data": "2026-12-30T22:54:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNb1hEYmV1V0ZqU2kxZmFCQ3RtTl9zV3JoUGpHRHBQMEtlM1FreHZUWmZBQXVhNno3ckJtNlBLRjRMWW94ZXRSektXSXp0ZkJSOEpxMVRpZ0F1WEtWblIzaF93MEN4OHlsLWQwWDNpdWVwdlBDOXpzWExVZmk3dWNRdXEzRlhDUzNUTDNXek9Ca2V6RW03dkpvZmd5YkJJTkJCazNrQkJSblY0MHRWUnEwOUVZLW9EWGFQNm52aTZ5MG1kSmFCOEs1MERHakkzRTDSAd4BQVVfeXFMTVJGWExKdWRmMm8xRFI1WlpCbkQ5Y3hLX25aa3lLcjV3NmdlUHlaRVAwS2JSLU9KWEFzVVE4a2xBX3VVeTA5aGVsZjJuYVhhV0xXVzR1ajFlc3BWUlIwb3M4MzE4REVma1BGZDBPT0JZeWN2dGVIU2Raa1ZWYlpubW1Qd2Zjb25WZDY4ak5oRE12TzdobG5yaWRGTmRKZ1hkQ25Mb183X1RmWmE2UHk1QU5NQ2dORXNlUlN2ZXFEVi1QbUd2U1hxTHQ4VWdleHRVVm56cTVhb0s5OFdJQllB?oc=5",
     "origem": "google-news"
   },
   {
