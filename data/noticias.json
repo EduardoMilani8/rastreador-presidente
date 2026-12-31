@@ -1,5 +1,13 @@
 [
   {
+    "id": "google-news:5d26b215e154",
+    "titulo": "Lula anuncia equipe de 41 ministros para o quarto mandato",
+    "veiculo": "Agência Brasil",
+    "data": "2026-12-31T00:02:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTlFoMHJTTHRURDByMGc1amllbWVkVERleVQ1R05mVUlRQlRYSTFiMzBEVFU4ZndfbF9sbmV0NjlOd2lEdzZCaE5WbnFEbkxIV3VGSkp2YnY1d29KamExaVNCOVhyeVExWl80UERId1JBdEFjYTkzRjVyby00Wm43YjVlMDZxZjdEdzN3TUhjaDZFeEFTYU9VMzN6NEZGTWsxRDNINnBhMUJmeXhPUERVOWpsWmlNRlZyRkVPME9QSG1RYTNhNnBCcFJtQ0NVaG5H?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:525b96daa07c",
     "titulo": "Presidente Lula anuncia funcionamento de dez novos campi de IFs — Ministério da Educação",
     "veiculo": "Governo Federal",
@@ -48,6 +56,14 @@
     "origem": "google-news"
   },
   {
+    "id": "google-news:25cb445d6945",
+    "titulo": "Presidente Lula confirma recondução de ministra Fernanda Machiaveli no Desenvolvimento Agrário",
+    "veiculo": "www.gov.br",
+    "data": "2026-12-30T22:38:27.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcjNxMXlVSjZST1NzV1JaS2lNRVI1Mi1IMlZLRFlrd2tKX0cwb1V2NEtqeVpQVVZwSWlmNUFWLXAtR2FXc2FrRkZfYnNOR2xyOHMxaWJOaUEzZkVCM1dvdzhvdE8zX1RXUFNzRy1ZUVRFcV9QX1NDSlkxdnFxZ1RGaDd3MEgwaWp3R0Vrd0RCRDFsV2JqUmJ4MXpvMFllR25BUE1oNEVHcTdTMmVoMkQzTWZreDAxY2I3dTczel9JbzJSdW84SVptM09YUi1aX01nZHRFeDBwRQ?oc=5",
+    "origem": "google-news"
+  },
+  {
     "id": "google-news:5710feff7c41",
     "titulo": "Uma centena de delegações estrangeiras deve estar presente na posse de Lula — Rádio Senado",
     "veiculo": "Senado",
@@ -61,6 +77,14 @@
     "veiculo": "G1",
     "data": "2026-12-30T22:24:24.000Z",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRWtfUHQ3cTNxbl9mWGtJV21PLWhRU0JlOFA1Ynl6R1hHUUd0THRpWWtVTjZQOHUtaDhlTmtDeml0RVZKMTNONDVQX1RFdk4ycXJzZmZsSkk4SFNVeEQydnNWWlVPSVBCV0ZuZXNuZDZrMkxwM0NmNV9NZXJTemNsRmNVUkJsNEZVUXZVYVF3Nmh4TTVjNW1SazBXcGMzbnNMRVF1NGphYTBxTzZYeDJYNUVZbEl0TTJGaUZ6MkpkT3V6UlJ4M09lc1pYSXBFd211eERuQmtXQdIB5gFBVV95cUxNY1VmQ1VHbmFMYUZuOXpxckJ0aDNOSS1JTmNJdnlXdWtHTUVweC0xTFNZemZ1d2pnQzBtZG9xc3g5bTBRUTNRakNKSmR6Qmc1d2Z2N3lHMWh4VE9FNnBZLVFmQzRCMTk4eHB0QVNxNUVxN1BmTlBjRFdnM2k4U0drS0dhdjZkWlVFRUVJY2x4UDdfUDFfdzlCVlVhX2hCQjNSZ0QzUVF1RjR1MHBSY0VYWmtma0F1dS1UaE5EUHhSVVVqcHBDVFBsOGNBUGJfMlZ2SDktd0V5T3NrZE5uMEpRVmxvQkg5dw?oc=5",
+    "origem": "google-news"
+  },
+  {
+    "id": "google-news:a68f2e4ba00c",
+    "titulo": "Lula reduz número de mulheres no Ministério no quarto mandato",
+    "veiculo": "O GLOBO",
+    "data": "2026-12-30T22:21:21.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzMtWjRGMVN4TlJWS1Zka1lERk43X3lsNlhnTzVERGVnVjA4dUhqRGY0LXd2Q2t2bmRfVHNRNkpQTEdISFNEQjIyRHZQMWlONUNFNURQYkN4NzRmb3hlU0REcktqX1NnUnZhNFY1dkZTbllhSS1vS1lsVExjWlpxalR1ZW9oWkJKdzcwN3h1R0tDNElxVHFpMTZvZXhPRURCMnJtTmFEUzlEc3dIY3NITmx1c0NQQmM1QjlNWNIBywFBVV95cUxNZmJ0Z2pmUGNuM2Q1UHczWE9MTFZyTzh5REwzX01zSnpUcGVZV2RzSU5wQXFILTNwY01XYW05ZWMyN001ZUFBUGFzZ3BtZnVtMkpRcWdPeWREajl1dVNRRGpqVWVIZmUwbndqX204RkJnZm5EamZiM01xc3ZrRU9TZUswbHFYdklYZGFINVpfWHlvazNDbkROVHJneG1aUGdwWnFCb0lwUERicGxNYnQ3WVF2UmxpYVB1U0ZjZXdYN25Ub05OWW0xdUdpRQ?oc=5",
     "origem": "google-news"
   },
   {
