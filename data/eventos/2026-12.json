@@ -3550,6 +3550,72 @@
     "historico": []
   },
   {
+    "id": "dou:decreto-n-13.225-de-30-de-dezembro-de-2026-753676802",
+    "tipo": "ato",
+    "data": "2026-12-31",
+    "titulo": "DECRETO Nº 13.225, DE 30 DE DEZEMBRO DE 2026",
+    "status": "publicado",
+    "ementa": "Regulamenta a Lei nº 15.471, de 20 de julho de 2026, que institui a Estratégia Nacional de Saúde do Complexo Econômico-Industrial da Saúde.",
+    "datasAto": {
+      "assinatura": "2026-12-30",
+      "publicacao": "2026-12-31"
+    },
+    "fontes": [
+      {
+        "nome": "dou",
+        "rotulo": "Diário Oficial da União",
+        "url": "https://www.in.gov.br/web/dou/-/decreto-n-13.225-de-30-de-dezembro-de-2026-753676802",
+        "coletadoEm": "2026-12-31T09:20:22.548Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
+    "id": "dou:decreto-n-13.226-de-30-de-dezembro-de-2026-753673452",
+    "tipo": "ato",
+    "data": "2026-12-31",
+    "titulo": "DECRETO Nº 13.226, DE 30 DE DEZEMBRO DE 2026",
+    "status": "publicado",
+    "ementa": "Altera o Decreto nº 5.059, de 30 de abril de 2004, o Decreto nº 5.060, de 30 de abril de 2004, e o Decreto nº 13.134, de 9 de outubro de 2026, para dispor sobre as alíquotas das contribuições incidentes sobre a gasolina e o etanol hidratado combustível.",
+    "datasAto": {
+      "assinatura": "2026-12-30",
+      "publicacao": "2026-12-31"
+    },
+    "fontes": [
+      {
+        "nome": "dou",
+        "rotulo": "Diário Oficial da União",
+        "url": "https://www.in.gov.br/web/dou/-/decreto-n-13.226-de-30-de-dezembro-de-2026-753673452",
+        "coletadoEm": "2026-12-31T09:20:22.548Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
+    "id": "dou:lei-complementar-n-243-de-30-de-dezembro-de-2026-753660789",
+    "tipo": "ato",
+    "data": "2026-12-31",
+    "titulo": "LEI COMPLEMENTAR Nº 243, DE 30 DE DEZEMBRO DE 2026",
+    "status": "publicado",
+    "ementa": "Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País.",
+    "datasAto": {
+      "assinatura": "2026-12-30",
+      "publicacao": "2026-12-31"
+    },
+    "fontes": [
+      {
+        "nome": "dou",
+        "rotulo": "Diário Oficial da União",
+        "url": "https://www.in.gov.br/web/dou/-/lei-complementar-n-243-de-30-de-dezembro-de-2026-753660789",
+        "coletadoEm": "2026-12-31T09:20:22.548Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
     "id": "dou:lei-n-15.622-de-30-de-dezembro-de-2026-753634692",
     "tipo": "ato",
     "data": "2026-12-31",
@@ -3566,6 +3632,28 @@
         "rotulo": "Diário Oficial da União",
         "url": "https://www.in.gov.br/web/dou/-/lei-n-15.622-de-30-de-dezembro-de-2026-753634692",
         "coletadoEm": "2026-12-31T06:10:40.751Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
+    "id": "dou:medida-provisoria-n-1.412-de-30-de-dezembro-de-2026-753673373",
+    "tipo": "ato",
+    "data": "2026-12-31",
+    "titulo": "MEDIDA PROVISÓRIA Nº 1.412, DE 30 DE DEZEMBRO DE 2026",
+    "status": "publicado",
+    "ementa": "Altera a Lei Complementar nº 235, de 27 de agosto de 2026, para dispor sobre a apuração e o rateio da subvenção econômica aos produtores e às cooperativas de produtores de etanol hidratado e sobre o compartilhamento de dados e documentos fiscais para essa finalidade.",
+    "datasAto": {
+      "assinatura": "2026-12-30",
+      "publicacao": "2026-12-31"
+    },
+    "fontes": [
+      {
+        "nome": "dou",
+        "rotulo": "Diário Oficial da União",
+        "url": "https://www.in.gov.br/web/dou/-/medida-provisoria-n-1.412-de-30-de-dezembro-de-2026-753673373",
+        "coletadoEm": "2026-12-31T09:20:22.548Z"
       }
     ],
     "confirmadoPor": [],
