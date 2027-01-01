@@ -3638,6 +3638,34 @@
     "historico": []
   },
   {
+    "id": "dou:lei-n-15.623-de-31-de-dezembro-de-2026-753688461",
+    "tipo": "ato",
+    "data": "2026-12-31",
+    "titulo": "LEI Nº 15.623, DE 31 DE DEZEMBRO DE 2026",
+    "status": "publicado",
+    "ementa": "Dispõe sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2027 e dá providências.",
+    "datasAto": {
+      "assinatura": "2026-12-31",
+      "publicacao": "2026-12-31"
+    },
+    "fontes": [
+      {
+        "nome": "dou",
+        "rotulo": "Diário Oficial da União",
+        "url": "https://www.in.gov.br/web/dou/-/lei-n-15.623-de-31-de-dezembro-de-2026-753688461",
+        "coletadoEm": "2027-01-01T01:50:39.405Z"
+      },
+      {
+        "nome": "texto-planalto",
+        "rotulo": "Planalto (texto do ato)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15623.htm",
+        "coletadoEm": "2027-01-01T01:50:39.405Z"
+      }
+    ],
+    "confirmadoPor": [],
+    "historico": []
+  },
+  {
     "id": "dou:medida-provisoria-n-1.412-de-30-de-dezembro-de-2026-753673373",
     "tipo": "ato",
     "data": "2026-12-31",
