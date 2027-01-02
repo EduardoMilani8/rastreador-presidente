@@ -5,8 +5,9 @@
       "desde": "2027-01-02T00:30:21.121Z"
     },
     "dou": {
-      "ok": true,
-      "desde": "2027-01-02T13:10:16.101Z"
+      "ok": false,
+      "desde": "2027-01-02T13:20:17.300Z",
+      "mensagem": "2027-01-01 (edição): Error: Falha ao buscar https://www.in.gov.br/leiturajornal?data=01-01-2027&secao=do1: TimeoutError: The operation was aborted due to timeout"
     },
     "planalto": {
       "ok": true,
