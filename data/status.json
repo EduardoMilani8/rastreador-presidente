@@ -5,16 +5,18 @@
       "desde": "2027-01-02T00:30:21.121Z"
     },
     "dou": {
-      "ok": true,
-      "desde": "2027-01-02T06:20:32.310Z"
+      "ok": false,
+      "desde": "2027-01-02T07:20:16.108Z",
+      "mensagem": "2027-01-01 (edição): Error: Falha ao buscar https://www.in.gov.br/leiturajornal?data=01-01-2027&secao=do1: Error: HTTP 502"
     },
     "planalto": {
       "ok": true,
       "desde": "2027-01-02T00:30:21.121Z"
     },
     "noticias-google": {
-      "ok": true,
-      "desde": "2027-01-02T06:40:15.226Z"
+      "ok": false,
+      "desde": "2027-01-02T07:20:16.108Z",
+      "mensagem": "Error: HTTP 429"
     },
     "noticias-agencia-brasil": {
       "ok": true,
