@@ -5,8 +5,9 @@
       "desde": "2027-01-02T00:30:21.121Z"
     },
     "dou": {
-      "ok": true,
-      "desde": "2027-01-02T03:30:22.857Z"
+      "ok": false,
+      "desde": "2027-01-02T03:40:15.347Z",
+      "mensagem": "2027-01-01 (edição): Error: Falha ao buscar https://www.in.gov.br/leiturajornal?data=01-01-2027&secao=do1: Error: HTTP 502"
     },
     "planalto": {
       "ok": true,
