@@ -5,8 +5,9 @@
       "desde": "2027-01-02T00:30:21.121Z"
     },
     "dou": {
-      "ok": true,
-      "desde": "2027-01-02T09:30:19.577Z"
+      "ok": false,
+      "desde": "2027-01-02T09:40:17.147Z",
+      "mensagem": "2027-01-01 (edição): Error: Falha ao buscar https://www.in.gov.br/leiturajornal?data=01-01-2027&secao=do1: TypeError: fetch failed; 2027-01-01 (edição extra): Error: Falha ao buscar https://www.in.gov.br/leiturajornal?data=01-01-2027&secao=do1e: TypeError: fetch failed; coleta interrompida depois de"
     },
     "planalto": {
       "ok": true,
